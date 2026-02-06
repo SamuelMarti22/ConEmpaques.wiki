@@ -6,3 +6,12 @@ In this space we will present the evidence and results obtained from the weeklie
 - Sprint 3
 
 # Sprint 0
+
+<details>
+<summary>Weekly 1: 30/01</summary>
+hablamos
+</details>
+<details>
+<summary>Weekly 2: 06/02</summary>
+hablamos
+</details>

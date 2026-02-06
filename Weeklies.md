@@ -10,7 +10,7 @@ In this space we will present the evidence and results obtained from the weeklie
 <details>
 <summary>Weekly 1: January 30</summary>
 In this first meeting, we contacted and visited the company Con Empaques SAS in person, and we were able to listen to and identify their current problems, allowing us to begin proposing a possible solution.
-![WhatsApp Image 2026-02-05 at 2 58 57 PM](https://github.com/user-attachments/assets/10328a6f-3608-48db-b8d9-76fc67ff47a8)
+[WhatsApp Image 2026-02-05 at 2 58 57 PM](https://github.com/user-attachments/assets/10328a6f-3608-48db-b8d9-76fc67ff47a8)
 </details>
 <details>
 <summary>Weekly 2: February 06</summary>

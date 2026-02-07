@@ -66,6 +66,10 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 
 * **Alcance**
 
+El alcance del proyecto contempla el desarrollo completo de la solución propuesta. Este incluye la implementación de los módulos de gestión de domiciliarios, gestión de puntos de entrega, creación y asignación de rutas óptimas de entrega, así como el seguimiento en tiempo real de los pedidos tanto por parte del trabajador logístico como del cliente.
+
+Adicionalmente, el sistema contará con un dashboard informativo dirigido a los trabajadores logísticos y a los administradores de la aplicación, el cual permitirá llevar un seguimiento de los pedidos realizados, pendientes y no completados, facilitando la toma de decisiones y el control del proceso logístico.
+
 * **Dimensiones del sistema y Requisitos no funcionales**
 
 * **Modelado del dominio**

@@ -26,7 +26,7 @@ In this section we will be assembling the different deliverables from the differ
 <details>
 <summary><strong>Sección 1: Generalidades del proyecto</strong> </summary>
 
-**Descripción del problema y su solución software**
+* **Descripción del problema y su solución software**
 
 En ConEmpaques S.A.S. se ha identificado que, para la entrega de sus productos —principalmente en zonas aledañas del país—, existen retrasos e incertidumbre en el proceso de envío y entrega, debido a que la empresa depende completamente de un servicio de transporte externo.
 

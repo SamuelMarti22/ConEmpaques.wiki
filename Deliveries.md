@@ -24,7 +24,7 @@ In this section we will be assembling the different deliverables from the differ
 <details>
 <summary> Ver contenido </summary>
 <details>
-<summary><strong>Sección 1: Generalidades del proyecto*</strong> </summary>
+<summary><strong>Sección 1: Generalidades del proyecto</strong> </summary>
 
 **Descripción del problema y su solución software**
 
@@ -78,6 +78,7 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 ## Diseño de Interfaces
 
 <details>
+
 **Prototipo**
 
 **Prueba prototipo**

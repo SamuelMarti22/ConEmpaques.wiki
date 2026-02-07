@@ -46,7 +46,7 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 **Requisitos funcionales**
 
 **Análisis de la competencia**
-
+</details>
 <details>
 <summary> ### Sección 3: User Story Mapping y Backlog del Producto </summary>
 

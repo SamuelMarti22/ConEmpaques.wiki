@@ -37,3 +37,11 @@ In this section we will be assembling the different deliverables from the differ
 **Requisitos funcionales**
 
 **Análisis de la competencia**
+
+### Sección 3: User Story Mapping y Backlog del Producto
+
+**Story Mapping**
+
+**Backlog**
+
+**Sprint 1 Planning**

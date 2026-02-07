@@ -118,6 +118,26 @@ Adicionalmente, el sistema contará con un dashboard informativo dirigido a los 
 
 * **Dimensiones del sistema y Requisitos no funcionales**
 
+En este apartado se describen los **requisitos no funcionales** del sistema, los cuales definen las condiciones de rendimiento, capacidad, seguridad, usabilidad, disponibilidad y escalabilidad que la solución debe cumplir para garantizar una operación eficiente y confiable.
+
+| ID | Categoría | Descripción |
+|----|----------|-------------|
+| RNF01 | Rendimiento / Tiempos esperados | El sistema deberá responder a cualquier consulta del estado de un pedido en un tiempo no mayor a 3 segundos bajo condiciones normales de operación. |
+| RNF02 | Rendimiento / Tiempos esperados | La actualización de la ubicación del repartidor en el mapa deberá reflejarse para el cliente y el logístico en un tiempo no mayor a 2:00 minutos. |
+| RNF03 | Capacidad / Cantidad de usuarios | El sistema deberá soportar hasta 20 usuarios concurrentes, distribuidos entre clientes, encargados de logística y repartidores. |
+| RNF04 | Capacidad / Cantidad de usuarios | El sistema deberá permitir la gestión simultánea de hasta 30 pedidos activos sin degradar el rendimiento. |
+| RNF05 | Peticiones por segundo | El sistema deberá ser capaz de manejar hasta 40 peticiones por segundo, considerando consultas de estado, actualización de ubicación y generación de rutas. |
+| RNF06 | Disponibilidad / Fiabilidad | El sistema deberá tener una disponibilidad mínima del 95% mensual. |
+| RNF07 | Disponibilidad / Fiabilidad | En caso de falla, el sistema deberá poder recuperar la información de pedidos activos sin pérdida de datos críticos. |
+| RNF08 | Usabilidad / UX | Un usuario nuevo (cliente o repartidor) deberá poder realizar una acción básica (consultar pedido o seguir ruta) sin capacitación previa. |
+| RNF09 | Usabilidad / UX | Las acciones principales del sistema no deberán requerir más de 3 interacciones para completarse. |
+| RNF10 | Seguridad | El sistema deberá implementar autenticación de usuarios mediante credenciales únicas. |
+| RNF11 | Seguridad | La información de ubicación y pedidos deberá transmitirse mediante comunicación cifrada (HTTPS). |
+| RNF12 | Seguridad | Solo un administrador o encargado de logística podrá acceder al dashboard y reportes globales del sistema. |
+| RNF13 | Compatibilidad / Interoperabilidad | El sistema deberá ser accesible desde navegadores web modernos (Chrome, Edge, Firefox). |
+| RNF14 | Compatibilidad / Interoperabilidad | El sistema deberá contar con una interfaz web responsiva, usable desde dispositivos móviles, tabletas y computadores sin pérdida de funcionalidad crítica. |
+| RNF15 | Escalabilidad | El sistema deberá permitir incrementar el número de usuarios y pedidos sin necesidad de rediseñar completamente la arquitectura. |
+
 * **Modelado del dominio**
 
 * **Descripción de los componentes**

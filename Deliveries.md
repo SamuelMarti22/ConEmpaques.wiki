@@ -32,3 +32,8 @@ In this section we will be assembling the different deliverables from the differ
 **Descripción del proceso de interacción**
 
 **Glorasio de Términos** 
+
+### Sección 2: Determinación de Necesidades
+**Requisitos funcionales**
+
+**Análisis de la competencia**

@@ -78,7 +78,7 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 ## Diseño de Interfaces
 
 <details>
-
+<summary> Ver contenido </summary>
 **Prototipo**
 
 **Prueba prototipo**

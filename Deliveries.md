@@ -74,7 +74,9 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 
 **Diagrama de componentes del sistema**
 </details>
+
 ## Diseño de Interfaces
+
 <details>
 **Prototipo**
 

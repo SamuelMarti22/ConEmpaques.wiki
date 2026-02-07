@@ -38,6 +38,11 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 
 * **Público objetivo y contexto**
 
+En el siguiente diagrama de contexto se puede apreciar el flujo de información entre el sistema y los actores externos involucrados.
+
+<img width="869" height="860" alt="image" src="https://github.com/user-attachments/assets/a0a63367-6c9b-4836-80f6-7597591d3931" />
+
+
 * **Descripción del proceso de interacción**
 
 En el siguiente diagrama de casos de uso se representan las interacciones entre los distintos roles (actores) y las funcionalidades del sistema.

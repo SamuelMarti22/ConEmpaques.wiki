@@ -45,3 +45,21 @@ In this section we will be assembling the different deliverables from the differ
 **Backlog**
 
 **Sprint 1 Planning**
+
+## Diseño de la Arquitectura
+
+**Alcance**
+
+**Dimensiones del sistema y Requisitos no funcionales**
+
+**Modelado del dominio**
+
+**Descripción de los componentes**
+
+**Diagrama de componentes del sistema**
+
+## Diseño de Interfaces
+
+**Prototipo**
+
+**Prueba prototipo**

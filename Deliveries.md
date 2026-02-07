@@ -32,7 +32,7 @@ En ConEmpaques S.A.S. se ha identificado que, para la entrega de sus productos �
 
 Como solución, se ha propuesto la implementación de un sistema propio de envíos, en el cual ConEmpaques cuente con sus propios domiciliarios y sea independiente en la entrega de sus productos. No obstante, esta independencia implica una gestión logística amplia y compleja, que puede convertirse en un reto significativo para la empresa.
 
-Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que permita gestionar de manera eficiente toda la logística asociada al proceso de entrega. Este sistema contará con funcionalidades como la gestión de domiciliarios, gestión de puntos de entrega, creación de rutas óptimas y seguimiento en tiempo real de los pedidos, con el fin de brindar mayor control a la empresa y mayor seguridad y confianza a los clientes respecto al estado y tiempo estimado de entrega de sus pedidos.
+Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que permita gestionar de manera eficiente toda la logística asociada al proceso de entrega. Este sistema contará con funcionalidades como la gestión de domiciliarios, gestión de puntos de entrega, creación de rutas óptimas y seguimiento en tiempo real de los pedidos, con el fin de brindar mayor control a la empresa y mayor seguridad y confianza a los clientes respecto al estado y tiempo estimado de entrega de sus pedidos. Además, crearemos un dashboard para los trabajadores logísticos y administradores de la aplicación, para llevar un seguimiento de los pedidos hechos, pendientes y no completados.
 
 * **Personas y roles del proyecto**
 

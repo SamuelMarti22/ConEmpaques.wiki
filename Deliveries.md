@@ -78,8 +78,6 @@ Para mayor claridad utilizaremos los siguientes terminos dentro de la realizaci�
 
 * **Análisis de la competencia**
 
-</details>
-
 Como parte de la actividad, se identificaron **tres aplicaciones** que presentan funcionalidades similares a las que se planean implementar en el proyecto. Para cada una se analizó la empresa que la ofrece, su modelo de costos y los principales aspectos que permiten comparar y diferenciar estas soluciones frente a la propuesta planteada.
 
 | Criterio | Google Maps | Rappi | Shipday |
@@ -91,6 +89,8 @@ Como parte de la actividad, se identificaron **tres aplicaciones** que presentan
 | **Seguridad** | Cifrado de datos, control de accesos y anonimización de información para proteger los datos personales. | Tokenización de pagos, autenticación segura, cifrado de extremo a extremo y detección de fraudes. | Uso de APIs seguras, autenticación por tokens, cifrado de comunicaciones y control de acceso. |
 | **Rendimiento** | Alto rendimiento y disponibilidad, soporta millones de usuarios simultáneos con actualizaciones en tiempo real. | Plataforma estable incluso en horas pico, optimizando tiempos de carga y procesamiento. | Rendimiento escalable para gestionar múltiples entregas y comercios simultáneamente. |
 | **Factor Diferencial** | Generación de rutas logísticas con múltiples destinos definidos por el encargado de logística, superando la navegación punto a punto. | Gestión interna de entregas sin intermediarios, con construcción automática de rutas y repartidores propios. | Adaptación específica a la operación empresarial, permitiendo definir múltiples destinos, generar rutas automáticas y ofrecer visibilidad del pedido. |
+
+</details>
 
 <details>
 

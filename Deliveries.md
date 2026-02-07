@@ -47,6 +47,20 @@ En el siguiente diagrama de casos de uso se representan las interacciones entre 
 
 
 * **Glorasio de Términos** 
+
+Para mayor claridad utilizaremos los siguientes terminos dentro de la realización del proyecto
+
+Administrador: Propietario de la empresa Con Empaques S.A.S. encargado de la toma de decisiones estratégicas y administrativas relacionadas con la operación y el crecimiento de la empresa.
+
+Logístico: Empleado encargado de planificar, coordinar y supervisar los procesos logísticos de Con Empaques S.A.S., incluyendo la preparación y organización de las distribuciones.
+
+Repartidores: Personal contratado para realizar la distribución de los productos, efectuando las entregas en las direcciones previamente establecidas.
+
+Puntos de entrega: Lugares o direcciones específicas donde se realiza la entrega de los productos a los clientes.
+
+Cluster (Ruta de distribución): Conjunto de puntos de entrega agrupados estratégicamente para conformar la ruta que seguirá un repartidor, con el fin de optimizar tiempos y recursos.
+
+Tracking (Seguimiento): Funcionalidad que permite el seguimiento en tiempo real de los repartidores durante su recorrido de distribución, brindando información sobre ubicación, avance y estado de las entregas.
 </details>
 <details>
 <summary><strong>Sección 2: Determinación de Necesidades</strong></summary>

@@ -54,6 +54,9 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 
 * **Story Mapping**
 
+<img width="815" height="906" alt="image" src="https://github.com/user-attachments/assets/244e632a-d8c2-42f0-803b-ea69a6a1379b" />
+
+
 * **Backlog**
 
 * **Sprint 1 Planning**

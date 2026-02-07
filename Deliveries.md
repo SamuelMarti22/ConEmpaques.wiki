@@ -23,8 +23,12 @@ In this section we will be assembling the different deliverables from the differ
 
 ## Definición del Producto
 ### Sección 1: Generalidades del proyecto
-**Descripción del problema y su solución software** 
-**Personas y roles del proyecto** 
-**Público objetivo y contexto** 
-**Descripción del proceso de interacción** 
+**Descripción del problema y su solución software**
+
+**Personas y roles del proyecto**
+
+**Público objetivo y contexto**
+
+**Descripción del proceso de interacción**
+
 **Glorasio de Términos** 

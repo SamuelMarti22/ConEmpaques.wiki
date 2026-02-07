@@ -34,29 +34,29 @@ Como solución, se ha propuesto la implementación de un sistema propio de enví
 
 Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que permita gestionar de manera eficiente toda la logística asociada al proceso de entrega. Este sistema contará con funcionalidades como la gestión de domiciliarios, gestión de puntos de entrega, creación de rutas óptimas y seguimiento en tiempo real de los pedidos, con el fin de brindar mayor control a la empresa y mayor seguridad y confianza a los clientes respecto al estado y tiempo estimado de entrega de sus pedidos.
 
-**Personas y roles del proyecto**
+* **Personas y roles del proyecto**
 
-**Público objetivo y contexto**
+* **Público objetivo y contexto**
 
-**Descripción del proceso de interacción**
+* **Descripción del proceso de interacción**
 
-**Glorasio de Términos** 
+* **Glorasio de Términos** 
 </details>
 <details>
 <summary><strong>Sección 2: Determinación de Necesidades</strong></summary>
 
-**Requisitos funcionales**
+* **Requisitos funcionales**
 
-**Análisis de la competencia**
+* **Análisis de la competencia**
 </details>
 <details>
 <summary><strong>Sección 3: User Story Mapping y Backlog del Producto</strong></summary>
 
-**Story Mapping**
+* **Story Mapping**
 
-**Backlog**
+* **Backlog**
 
-**Sprint 1 Planning**
+* **Sprint 1 Planning**
 </details>
 </details>
 
@@ -64,15 +64,15 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 <details>
 <summary>Ver contenido</summary>
 
-**Alcance**
+* **Alcance**
 
-**Dimensiones del sistema y Requisitos no funcionales**
+* **Dimensiones del sistema y Requisitos no funcionales**
 
-**Modelado del dominio**
+* **Modelado del dominio**
 
-**Descripción de los componentes**
+* **Descripción de los componentes**
 
-**Diagrama de componentes del sistema**
+* **Diagrama de componentes del sistema**
 </details>
 
 ## Diseño de Interfaces
@@ -80,7 +80,7 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 <details>
 <summary> Ver contenido </summary>
 
-**Prototipo**
+* **Prototipo**
 
-**Prueba prototipo**
+* **Prueba prototipo**
 </details>

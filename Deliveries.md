@@ -8,3 +8,23 @@ In this section we will be assembling the different deliverables from the differ
 ---
 
 # Sprint 0
+
+✔ Acuerdos con el cliente.
+
+✔ Evidencias de las ceremonias.
+
+✔ Definición del Producto.
+
+✔ Diseño de la Arquitectura.
+
+✔ Mockups de las Interfaces de la aplicación a construir.
+
+✔ Sustentación (hay sustentación para clientes, y para los profesores).
+
+## Definición del Producto
+### Sección 1: Generalidades del proyecto
+#### Descripción del problema y su solución software:
+#### Personas y roles del proyecto
+#### Público objetivo y contexto
+#### Descripción del proceso de interacción
+#### Glorasio de Términos

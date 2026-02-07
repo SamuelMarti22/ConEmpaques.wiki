@@ -23,7 +23,7 @@ In this section we will be assembling the different deliverables from the differ
 <details>
 <summary> ## Definición del Producto </summary>
 <details>
-<summary> ### Sección 1: Generalidades del proyecto </summary>
+<summary> **Sección 1: Generalidades del proyecto** </summary>
 
 **Descripción del problema y su solución software**
 
@@ -41,7 +41,7 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 **Glorasio de Términos** 
 </details>
 <details>
-<summary> ### Sección 2: Determinación de Necesidades </summary>
+<summary>### Sección 2: Determinación de Necesidades</summary>
 
 **Requisitos funcionales**
 

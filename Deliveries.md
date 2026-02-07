@@ -20,10 +20,11 @@ In this section we will be assembling the different deliverables from the differ
 ✔ Mockups de las Interfaces de la aplicación a construir.
 
 ✔ Sustentación (hay sustentación para clientes, y para los profesores).
+## Definición del Producto
 <details>
-<summary> ## Definición del Producto </summary>
+<summary> Ver contenido </summary>
 <details>
-<summary> **Sección 1: Generalidades del proyecto** </summary>
+<summary><strong>Sección 1: Generalidades del proyecto*</strong> </summary>
 
 **Descripción del problema y su solución software**
 

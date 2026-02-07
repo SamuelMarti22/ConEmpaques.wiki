@@ -77,8 +77,23 @@ Para mayor claridad utilizaremos los siguientes terminos dentro de la realizaci�
 * **Requisitos funcionales**
 
 * **Análisis de la competencia**
+
 </details>
+
+Como parte de la actividad, se identificaron **tres aplicaciones** que presentan funcionalidades similares a las que se planean implementar en el proyecto. Para cada una se analizó la empresa que la ofrece, su modelo de costos y los principales aspectos que permiten comparar y diferenciar estas soluciones frente a la propuesta planteada.
+
+| Criterio | Google Maps | Rappi | Shipday |
+|--------|------------|-------|---------|
+| **Funcionalidad** | Permite agregar puntos de interés y marcar una ruta hacia ellos, indicando paso a paso cómo llegar usando distintos medios de transporte. | Gestión de pedidos en tiempo real, asignación de repartidores, seguimiento y pagos integrados. | Optimización de rutas, seguimiento de pedidos y asignación automática de entregas. |
+| **UX** | Capacidad de utilizar la aplicación con el menor esfuerzo cognitivo posible. | Agiliza los tiempos de decisión del usuario y facilita la realización de pedidos. | Interfaz orientada a negocios, con paneles de control y visualización de entregas. |
+| **Tecnologías** | TypeScript, frameworks internos, TensorFlow, gRPC, C++. | React, Next.js, Kotlin, Node.js, Java, Google Maps API. | React, Node.js, Python, Google Maps API. |
+| **Modelo de Negocios (Costos)** | Modelo freemium: gratuita para usuarios finales, monetiza mediante publicidad, servicios premium y análisis de datos agregados. | Comisiones por pedido, suscripciones (Rappi Prime), publicidad interna y servicios financieros para usuarios y comercios. | Suscripción mensual para empresas, con planes según número de entregas, funcionalidades y nivel de soporte. |
+| **Seguridad** | Cifrado de datos, control de accesos y anonimización de información para proteger los datos personales. | Tokenización de pagos, autenticación segura, cifrado de extremo a extremo y detección de fraudes. | Uso de APIs seguras, autenticación por tokens, cifrado de comunicaciones y control de acceso. |
+| **Rendimiento** | Alto rendimiento y disponibilidad, soporta millones de usuarios simultáneos con actualizaciones en tiempo real. | Plataforma estable incluso en horas pico, optimizando tiempos de carga y procesamiento. | Rendimiento escalable para gestionar múltiples entregas y comercios simultáneamente. |
+| **Factor Diferencial** | Generación de rutas logísticas con múltiples destinos definidos por el encargado de logística, superando la navegación punto a punto. | Gestión interna de entregas sin intermediarios, con construcción automática de rutas y repartidores propios. | Adaptación específica a la operación empresarial, permitiendo definir múltiples destinos, generar rutas automáticas y ofrecer visibilidad del pedido. |
+
 <details>
+
 <summary><strong>Sección 3: User Story Mapping y Backlog del Producto</strong></summary>
 
 * **Story Mapping**

@@ -40,6 +40,12 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 
 * **Descripción del proceso de interacción**
 
+En el siguiente diagrama de casos de uso se representan las interacciones entre los distintos roles (actores) y las funcionalidades del sistema.
+
+<img width="888" height="695" alt="image" src="https://github.com/user-attachments/assets/d66f9a01-8fb0-40c7-a34e-9773a5524285" />
+
+
+
 * **Glorasio de Términos** 
 </details>
 <details>

@@ -60,8 +60,9 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 </details>
 </details>
 
+## Diseño de la Arquitectura
 <details>
-<summary> <span style="font-size: 1.25em; font-weight: bold;"> Diseño de la Arquitectura</span> </summary>
+<summary>Ver contenido</summary>
 
 **Alcance**
 
@@ -73,9 +74,9 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 
 **Diagrama de componentes del sistema**
 </details>
-
 ## Diseño de Interfaces
-
+<details>
 **Prototipo**
 
 **Prueba prototipo**
+</details>

@@ -20,11 +20,18 @@ In this section we will be assembling the different deliverables from the differ
 ✔ Mockups de las Interfaces de la aplicación a construir.
 
 ✔ Sustentación (hay sustentación para clientes, y para los profesores).
+<details>
+<summary> ## Definición del Producto </summary>
+<details>
+<summary> ### Sección 1: Generalidades del proyecto </summary>
 
-## Definición del Producto
-### Sección 1: Generalidades del proyecto
 **Descripción del problema y su solución software**
 
+En ConEmpaques S.A.S. se ha identificado que, para la entrega de sus productos —principalmente en zonas aledañas del país—, existen retrasos e incertidumbre en el proceso de envío y entrega, debido a que la empresa depende completamente de un servicio de transporte externo.
+
+Como solución, se ha propuesto la implementación de un sistema propio de envíos, en el cual ConEmpaques cuente con sus propios domiciliarios y sea independiente en la entrega de sus productos. No obstante, esta independencia implica una gestión logística amplia y compleja, que puede convertirse en un reto significativo para la empresa.
+
+Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que permita gestionar de manera eficiente toda la logística asociada al proceso de entrega. Este sistema contará con funcionalidades como la gestión de domiciliarios, gestión de puntos de entrega, creación de rutas óptimas y seguimiento en tiempo real de los pedidos, con el fin de brindar mayor control a la empresa y mayor seguridad y confianza a los clientes respecto al estado y tiempo estimado de entrega de sus pedidos.
 **Personas y roles del proyecto**
 
 **Público objetivo y contexto**
@@ -32,19 +39,25 @@ In this section we will be assembling the different deliverables from the differ
 **Descripción del proceso de interacción**
 
 **Glorasio de Términos** 
+</details>
+<details>
+<summary> ### Sección 2: Determinación de Necesidades </summary>
 
-### Sección 2: Determinación de Necesidades
 **Requisitos funcionales**
 
 **Análisis de la competencia**
 
-### Sección 3: User Story Mapping y Backlog del Producto
+<details>
+<summary> ### Sección 3: User Story Mapping y Backlog del Producto </summary>
 
 **Story Mapping**
 
 **Backlog**
 
 **Sprint 1 Planning**
+</details>
+</details>
+
 
 ## Diseño de la Arquitectura
 

@@ -44,6 +44,9 @@ En el siguiente diagrama de casos de uso se representan las interacciones entre 
 
 <img width="888" height="695" alt="image" src="https://github.com/user-attachments/assets/d66f9a01-8fb0-40c7-a34e-9773a5524285" />
 
+En el siguiente diagrama de actividades se representa el flujo de acciones y decisiones que describen el comportamiento del sistema durante la ejecución del proceso.
+
+<img width="1111" height="740" alt="image" src="https://github.com/user-attachments/assets/003cf8aa-1856-41ca-9d35-486bf780d8e1" />
 
 
 * **Glorasio de Términos** 

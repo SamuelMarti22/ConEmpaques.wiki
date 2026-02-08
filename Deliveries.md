@@ -36,6 +36,14 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 
 * **Personas y roles del proyecto**
 
+| Nombre         | Correo                    | Rol                | Foto |
+|----------------|---------------------------|--------------------|------|
+| David Alejandro Gutierrez Leal    | dagutierrl@eafit.edu.co     | Desarrollador y Tester     | 
+![WhatsApp Image 2026-02-06 at 10 06 14 PM(1)](https://github.com/user-attachments/assets/0f5829e3-0552-4c0a-826d-8732ad07ea8b) |
+| Laura Andrea Castrillón Fajardo   | carlos.perez@ejemplo.com  | Desarrolladora y Diseñadora      | ![](https://via.placeholder.com/60) |
+| Laura Martínez | laura.martinez@ejemplo.com| Diseñadora UX/UI   | ![](https://via.placeholder.com/60) |
+| Juan Rodríguez | juan.rodriguez@ejemplo.com| Analista de datos  | ![](https://via.placeholder.com/60) |
+
 * **Público objetivo y contexto**
 
 En el siguiente diagrama de contexto se puede apreciar el flujo de información entre el sistema y los actores externos involucrados.

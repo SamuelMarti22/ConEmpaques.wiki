@@ -41,9 +41,7 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 | David Alejandro Gutierrez Leal    | dagutierrl@eafit.edu.co     | Desarrollador y Tester     | ![WhatsApp Image 2026-02-06 at 10 06 14 PM(1)](https://github.com/user-attachments/assets/0f5829e3-0552-4c0a-826d-8732ad07ea8b) |
 | Laura Andrea Castrillón Fajardo   | lacastrilf@eafit.edu.co  | Desarrolladora y Diseñadora      | ![WhatsApp Image 2026-02-08 at 6 51 29 PM](https://github.com/user-attachments/assets/03b11cf8-de94-42d4-b3c5-ac3f2f62196c) |
 | Samuel Martínez Arteaga | smartinea1@eafit.edu.co | Desarrollador y SCRUM Master | ![WhatsApp Image 2026-02-08 at 6 51 29 PM(1)](https://github.com/user-attachments/assets/50dfa35d-32ac-441e-8d9e-6dadd62e66b0) |
-| Jesús David Benítez Sierra | jesusbenite
-[con empaques logo .pdf](https://github.com/user-attachments/files/25188321/con.empaques.logo.pdf)
-z@conempaques.com | Product Owner  |  |
+| Jesús David Benítez Sierra | jesusbenitez@conempaques.com | Product Owner  | [con empaques logo .pdf](https://github.com/user-attachments/files/25188321/con.empaques.logo.pdf) |
 
 * **Público objetivo y contexto**
 

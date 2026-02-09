@@ -38,11 +38,10 @@ Para abordar esta necesidad, se propone el desarrollo de un aplicativo web que p
 
 | Nombre         | Correo                    | Rol                | Foto |
 |----------------|---------------------------|--------------------|------|
-| David Alejandro Gutierrez Leal    | dagutierrl@eafit.edu.co     | Desarrollador y Tester     | 
-![WhatsApp Image 2026-02-06 at 10 06 14 PM(1)](https://github.com/user-attachments/assets/0f5829e3-0552-4c0a-826d-8732ad07ea8b) |
-| Laura Andrea Castrillón Fajardo   | carlos.perez@ejemplo.com  | Desarrolladora y Diseñadora      | ![](https://via.placeholder.com/60) |
-| Laura Martínez | laura.martinez@ejemplo.com| Diseñadora UX/UI   | ![](https://via.placeholder.com/60) |
-| Juan Rodríguez | juan.rodriguez@ejemplo.com| Analista de datos  | ![](https://via.placeholder.com/60) |
+| David Alejandro Gutierrez Leal    | dagutierrl@eafit.edu.co     | Desarrollador y Tester     | ![WhatsApp Image 2026-02-06 at 10 06 14 PM(1)](https://github.com/user-attachments/assets/0f5829e3-0552-4c0a-826d-8732ad07ea8b) |
+| Laura Andrea Castrillón Fajardo   | lacastrilf@eafit.edu.co  | Desarrolladora y Diseñadora      | ![WhatsApp Image 2026-02-08 at 6 51 29 PM](https://github.com/user-attachments/assets/03b11cf8-de94-42d4-b3c5-ac3f2f62196c) |
+| Samuel Martínez Arteaga | smartinea1@eafit.edu.co | Desarrollador y SCRUM Master | ![WhatsApp Image 2026-02-08 at 6 51 29 PM(1)](https://github.com/user-attachments/assets/50dfa35d-32ac-441e-8d9e-6dadd62e66b0) |
+| Jesús | | Product Owner  | ![](https://via.placeholder.com/60) |
 
 * **Público objetivo y contexto**
 

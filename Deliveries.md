@@ -60,6 +60,7 @@ En el siguiente diagrama de actividades se representa el flujo de acciones y dec
 
 <img width="1111" height="740" alt="image" src="https://github.com/user-attachments/assets/003cf8aa-1856-41ca-9d35-486bf780d8e1" />
 
+https://lauraacastrillon.atlassian.net/wiki/x/A4C2Ag
 
 * **Glorasio de Términos** 
 

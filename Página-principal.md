@@ -66,5 +66,5 @@ Para mayor claridad utilizaremos los siguientes terminos dentro de la realizaci�
 
 **Cluster (Ruta de distribución):** Conjunto de puntos de entrega agrupados estratégicamente para conformar la ruta que seguirá un repartidor, con el fin de optimizar tiempos y recursos.
 
-Tracking (Seguimiento): Funcionalidad que permite el seguimiento en tiempo real de los repartidores durante su recorrido de distribución, brindando información sobre ubicación, avance y estado de las entregas.
+**Tracking (Seguimiento):** Funcionalidad que permite el seguimiento en tiempo real de los repartidores durante su recorrido de distribución, brindando información sobre ubicación, avance y estado de las entregas.
 

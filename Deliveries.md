@@ -155,6 +155,11 @@ El siguiente diagrama de clases representa la estructura del sistema, mostrando 
 * **Descripción de los componentes**
 
 * **Diagrama de componentes del sistema**
+
+El siguiente componente es un diagrama de arquitectura, donde se puede ver físicamente las comunicaciones que habrán entre componentes 
+
+<img width="1612" height="916" alt="image" src="https://github.com/user-attachments/assets/4e55bd50-abbc-4e1f-888d-1c1a60e90fd2" />
+
 </details>
 
 ## Diseño de Interfaces

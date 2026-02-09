@@ -147,6 +147,10 @@ En este apartado se describen los **requisitos no funcionales** del sistema, los
 
 * **Modelado del dominio**
 
+El siguiente diagrama de clases representa la estructura del sistema, mostrando las principales entidades, sus atributos y los métodos que permiten gestionar la información.
+
+<img width="1009" height="930" alt="image" src="https://github.com/user-attachments/assets/34e3dd53-2a36-436f-b5fb-3deec9c9949d" />
+
 * **Descripción de los componentes**
 
 * **Diagrama de componentes del sistema**

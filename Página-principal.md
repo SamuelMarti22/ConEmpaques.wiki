@@ -14,7 +14,7 @@ Este repositorio contiene la documentación técnica, el diseño de la arquitect
 
 El proyecto está desarrollado utilizando un stack moderno orientado a aplicaciones web escalables y de tiempo real.
 
-#### Frontend
+### Frontend
 
 **React:** Librería principal para la construcción de interfaces de usuario dinámicas e interactivas.
 
@@ -22,7 +22,7 @@ El proyecto está desarrollado utilizando un stack moderno orientado a aplicacio
 
 **MapBox** API: Integración de mapas interactivos para la visualización de rutas, puntos de entrega y seguimiento de pedidos.
 
-#### Backend
+### Backend
 
 **Node.js:** Entorno de ejecución utilizado para la lógica del servidor y la gestión de peticiones.
 
@@ -30,7 +30,7 @@ El proyecto está desarrollado utilizando un stack moderno orientado a aplicacio
 
 **Socket.io:** Comunicación en tiempo real para el seguimiento de pedidos y la actualización de estados.
 
-#### Microservicios y APIs
+### Microservicios y APIs
 
 **Microservicio de Routing:** Servicio independiente encargado del cálculo de rutas óptimas y reconocimiento de puntos.
 
@@ -38,13 +38,13 @@ El proyecto está desarrollado utilizando un stack moderno orientado a aplicacio
 
 **OpenStreetMap API:** Fuente de datos geográficos para el cálculo de rutas.
 
-#### Bases de Datos
+### Bases de Datos
 
 **MySQL:** Base de datos relacional para la gestión estructurada de usuarios, pedidos y configuraciones.
 
 **MongoDB:** Base de datos no relacional para el manejo de datos flexibles y de alta frecuencia, como eventos de tracking.
 
-#### Infraestructura
+### Infraestructura
 
 **AWS:** Plataforma de nube utilizada para el despliegue y alojamiento del sistema.
 

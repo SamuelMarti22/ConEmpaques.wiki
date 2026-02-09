@@ -156,9 +156,19 @@ El siguiente diagrama de clases representa la estructura del sistema, mostrando 
 
 * **Diagrama de componentes del sistema**
 
-El siguiente componente es un diagrama de arquitectura, donde se puede ver físicamente las comunicaciones que habrán entre componentes 
+La siguiente figura es un diagrama de arquitectura, donde se puede ver físicamente las comunicaciones que habrán entre componentes.
 
 <img width="1612" height="600" alt="image" src="https://github.com/user-attachments/assets/4e55bd50-abbc-4e1f-888d-1c1a60e90fd2" />
+
+El sistema estará alojado en un servidor de AWS, lo que permite contar con una infraestructura confiable y escalable acorde al tipo de aplicación propuesta.
+
+El frontend se desarrollará utilizando React, el cual se encargará de renderizar toda la parte visual de la aplicación, incluyendo el mapa interactivo proporcionado por la API de MapBox, herramienta que facilita la visualización y gestión de mapas dinámicos para los usuarios del sistema.
+
+Para el backend se utilizará Node.js, estructurado en distintos módulos encargados de la gestión del seguimiento de pedidos en tiempo real, el enrutamiento y la gestión de usuarios. El módulo de tracking hará uso de Socket.io, permitiendo una comunicación en tiempo real más fluida y eficiente entre el servidor y los clientes.
+
+Adicionalmente, se contará con un microservicio independiente de routing, el cual se encargará del reconocimiento de puntos y la generación de rutas óptimas utilizando herramientas y algoritmos especializados. Este microservicio se separa del backend principal debido a la alta carga computacional y al nivel de concurrencia que puede llegar a manejar, lo que favorece la escalabilidad y el rendimiento del sistema.
+
+Por último, las bases de datos se desplegarán en contenedores Docker dentro del mismo servidor, ya que el proyecto no requiere un volumen elevado de datos ni altos niveles de concurrencia. Esta decisión permite una gestión más sencilla, mayor control del entorno y facilidad de despliegue, acorde al alcance del proyecto.
 
 </details>
 

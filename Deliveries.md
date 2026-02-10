@@ -110,6 +110,10 @@ Como parte de la actividad, se identificaron **tres aplicaciones** que presentan
 
 * **Backlog**
 
+En el siguiente link encontrarán el backlog del proyecto, separado por épicas y con las historias de usuario repartidas
+
+https://github.com/users/SamuelMarti22/projects/10/views/1 
+
 * **Sprint 1 Planning**
 </details>
 </details>

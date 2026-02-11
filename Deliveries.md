@@ -153,8 +153,6 @@ https://github.com/users/SamuelMarti22/projects/10/views/1
 
 * **Sprint 1 Planning**
 
-# Historias de Usuario del Sistema
-
 | Épica | ID | Historia de Usuario | Criterios de Aceptación | Tareas | Estimación | Responsable |
 |-------|----|---------------------|--------------------------|--------|------------|-------------|
 | E1 | HU-01 | Como usuario del sistema quiero visualizar un mapa interactivo de la ciudad para poder ubicar pedidos, rutas y entregas de forma clara. | - El sistema muestra un mapa interactivo al ingresar al aplicativo.<br>- El mapa carga correctamente la zona de operación. | - Integrar la API de mapas (Google Maps, Leaflet u OpenStreetMap).<br>- Configurar la vista inicial centrada en la zona de operación.<br>- Implementar carga del mapa al iniciar la aplicación.<br>- Realizar pruebas de carga y visualización en distintos dispositivos. | M |  |

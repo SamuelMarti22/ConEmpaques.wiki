@@ -58,9 +58,9 @@ En el siguiente diagrama de casos de uso se representan las interacciones entre 
 
 En el siguiente diagrama de actividades se representa el flujo de acciones y decisiones que describen el comportamiento del sistema durante la ejecución del proceso.
 
-<img width="1111" height="740" alt="image" src="https://github.com/user-attachments/assets/003cf8aa-1856-41ca-9d35-486bf780d8e1" />
+<img width="1200" height="1000" alt="Diagrama de actividades" src="https://github.com/user-attachments/assets/4f32205c-03b0-4467-8052-8fcdb0509980" />
 
-https://lauraacastrillon.atlassian.net/wiki/x/A4C2Ag
+(Si alguna de las imágenes no se llega a apreciar muy bien, pueden darle click derecho y abrir en otra pestaña, donde podrán hacer zoom a la imagen)
 
 * **Glorasio de Términos** 
 
@@ -236,41 +236,35 @@ El siguiente diagrama de clases representa la estructura del sistema, mostrando 
 
 * **Descripción de los componentes**
 
-Módulo de enrutamiento: ecolecta los puntos de entrega asociados a los pedidos, los agrupa según criterios geográficos y operativos, y define el orden en el que un repartidor debe realizar las entregas.
+* Módulo de enrutamiento: Recolecta los puntos de entrega asociados a los pedidos, los agrupa según criterios geográficos y operativos, y define el orden en el que un repartidor debe realizar las entregas.
 
 El módulo no calcula directamente las rutas sobre el mapa, sino que actúa como intermediario entre la lógica del negocio y el microservicio de ruteo. Para ello, solicita al microservicio los recorridos óptimos entre puntos específicos y recolecta la información para generar la ruta final que será enviada al sistema de visualización y seguimiento. Tecnologías: Node.js y Google OR-Tools
 
 
 
-El microservicio de ruteo: es un servicio interno e independiente encargado exclusivamente del procesamiento del mapa y del cálculo de rutas. Gestiona la información cartográfica de la ciudad, la transforma en un grafo vial y ejecuta algoritmos especializados para determinar los recorridos óptimos entre puntos geográficos.
+* El microservicio de ruteo: es un servicio interno e independiente encargado exclusivamente del procesamiento del mapa y del cálculo de rutas. Gestiona la información cartográfica de la ciudad, la transforma en un grafo vial y ejecuta algoritmos especializados para determinar los recorridos óptimos entre puntos geográficos.
 
 El microservicio realiza una fase de preprocesamiento del mapa para optimizar el rendimiento de las consultas, que permite a otros componentes del sistema solicitar rutas, distancias y tiempos estimados. Tecnologías: OpenStreet, OSRM, algoritmos: A*, Contraction Hierarchies
 
 
 
-El módulo de tracking es el encargado de realizar el seguimiento del proceso de distribución de los productos una vez estos han salido a ruta. Su función principal es brindar visibilidad y control sobre el estado de los repartidores y las entregas, permitiendo a la empresa y a los clientes conocer en tiempo real el avance de cada pedido.
+* El módulo de tracking es el encargado de realizar el seguimiento del proceso de distribución de los productos una vez estos han salido a ruta. Su función principal es brindar visibilidad y control sobre el estado de los repartidores y las entregas, permitiendo a la empresa y a los clientes conocer en tiempo real el avance de cada pedido.
 
 Este módulo recopila información básica de ubicación de los repartidores durante su recorrido, la asocia con los puntos de entrega asignados y permite identificar el estado de cada entrega (en camino, entregado o con novedad). De esta manera, se reduce la incertidumbre durante la distribución y se mejora la capacidad de respuesta ante retrasos o incidentes. Tecnologias: Node.js, [socket.io](http://socket.io/), GPS del dispositivo movil, Caché en memoria - Redis
 
 
 
-El módulo de métricas tiene como objetivo consolidar y visualizar la información generada durante los procesos de distribución, presentando resúmenes claros y comprensibles sobre los viajes realizados. A través de un dashboard, este módulo permite analizar indicadores como tiempos de entrega, cantidad de pedidos atendidos, cumplimiento de rutas y desempeño general de los repartidores.
+* El módulo de métricas tiene como objetivo consolidar y visualizar la información generada durante los procesos de distribución, presentando resúmenes claros y comprensibles sobre los viajes realizados. A través de un dashboard, este módulo permite analizar indicadores como tiempos de entrega, cantidad de pedidos atendidos, cumplimiento de rutas y desempeño general de los repartidores.
 
 La información mostrada se obtiene a partir de los datos recolectados por los módulos de enrutamiento y tracking, permitiendo a la empresa evaluar la eficiencia de la operación logística, identificar posibles retrasos y apoyar la toma de decisiones estratégicas orientadas a la mejora continua del servicio. Tecnologías: Node.js y React
 
 
 
-El módulo de usuarios es el encargado de la administración de las personas que interactúan con el sistema, garantizando un acceso controlado y seguro a las funcionalidades de la plataforma. Este módulo gestiona el registro, autenticación y autorización de los distintos roles definidos en el sistema, como administradores, personal logístico y repartidores. Tecnologías: React, MySQL, Node.js, JWT
+* El módulo de usuarios es el encargado de la administración de las personas que interactúan con el sistema, garantizando un acceso controlado y seguro a las funcionalidades de la plataforma. Este módulo gestiona el registro, autenticación y autorización de los distintos roles definidos en el sistema, como administradores, personal logístico y repartidores. Tecnologías: React, MySQL, Node.js, JWT
 
 **Diagrama de Componentes**
 
 ![WhatsApp Image 2026-02-10 at 11 29 24 PM](https://github.com/user-attachments/assets/dc47013e-6748-4913-8b39-ec898831fc4a)
-
-**Diagrama de actividades**
-
-<img width="1200" height="1000" alt="Diagrama de actividades" src="https://github.com/user-attachments/assets/4f32205c-03b0-4467-8052-8fcdb0509980" />
-
-(Si alguna de las imágenes no se llega a apreciar muy bien, pueden darle click derecho y abrir en otra pestaña, donde podrán hacer zoom a la imagen)
 
 * **Diagrama de componentes del sistema**
 

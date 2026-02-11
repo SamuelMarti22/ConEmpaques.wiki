@@ -293,5 +293,14 @@ Por último, las bases de datos se desplegarán en contenedores Docker dentro de
 
 * **Prototipo**
 
+<img width="1548" height="945" alt="image" src="https://github.com/user-attachments/assets/b576bbbc-8fae-4a0c-a141-c88dde21c61d" />
+
+<img width="1548" height="945" alt="image" src="https://github.com/user-attachments/assets/578d5ab8-39cb-48b0-9619-3fe3f3bf8d21" />
+
+<img width="1548" height="677" alt="image" src="https://github.com/user-attachments/assets/91f2e45d-2d05-4241-801c-51ca5537afc4" />
+
+<img width="1548" height="801" alt="image" src="https://github.com/user-attachments/assets/61f4479e-cd68-49c5-8095-638b61aed5d6" />
+
+
 * **Prueba prototipo**
 </details>

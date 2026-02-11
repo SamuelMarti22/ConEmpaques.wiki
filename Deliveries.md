@@ -303,4 +303,8 @@ Por último, las bases de datos se desplegarán en contenedores Docker dentro de
 
 
 * **Prueba prototipo**
+
+<img width="1600" height="811" alt="image" src="https://github.com/user-attachments/assets/a17702b2-8ef0-49aa-bfbd-e4c9581f99d9" />
+
+Se realizo una reunion virtual con el representante de Con Empaques SAS para validar los prototipos
 </details>

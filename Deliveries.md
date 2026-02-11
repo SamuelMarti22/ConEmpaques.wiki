@@ -84,6 +84,43 @@ Para mayor claridad utilizaremos los siguientes terminos dentro de la realizaci�
 
 * **Requisitos funcionales**
 
+| Épica | ID   | Requisito |
+|-------|------|------------|
+| E1 | RF01 | El sistema debe mostrar un mapa interactivo con la zona de operación definida. |
+| E1 | RF02 | El sistema debe representar los pedidos como marcadores diferenciables visualmente. |
+| E1 | RF03 | El sistema debe visualizar rutas activas sobre el mapa mostrando su recorrido completo. |
+| E1 | RF04 | El sistema debe permitir consultar y reconstruir rutas históricas. |
+| E2 | RF05 | El sistema debe permitir registrar y editar puntos de entrega. |
+| E2 | RF06 | El sistema debe convertir automáticamente direcciones en coordenadas geográficas válidas y validar su consistencia. |
+| E2 | RF07 | Los puntos de entrega deben almacenarse de forma estructurada para su uso en la generación de rutas. |
+| E2 | RF08 | El sistema debe mostrar y actualizar en tiempo real el estado de cada punto de entrega (pendiente, en proceso, entregado). |
+| E3 | RF09 | El sistema debe permitir registrar, editar y eliminar repartidores. |
+| E3 | RF10 | El sistema no debe permitir eliminar repartidores con entregas o rutas activas. |
+| E3 | RF11 | El sistema debe permitir definir horarios activos para los repartidores. |
+| E3 | RF12 | El sistema debe mostrar y permitir asignar únicamente repartidores disponibles y en horario activo. |
+| E3 | RF13 | Al asignar una entrega o ruta, el repartidor debe cambiar automáticamente su estado a “en entrega”. |
+| E4 | RF14 | El sistema debe distribuir los puntos de entrega entre repartidores disponibles evitando sobrecargas. |
+| E4 | RF15 | El sistema debe generar rutas optimizadas que minimicen la distancia total considerando múltiples puntos de entrega. |
+| E4 | RF16 | Cada ruta generada debe asociarse a un único repartidor activo. |
+| E4 | RF17 | El sistema debe almacenar las rutas generadas con el orden correspondiente de sus puntos de entrega. |
+| E6 | RF18 | El sistema debe permitir visualizar en tiempo real la ubicación actual del repartidor en el mapa. |
+| E6 | RF19 | El sistema debe actualizar automáticamente el progreso de la ruta conforme el repartidor complete entregas. |
+| E6 | RF20 | El sistema debe notificar cambios relevantes en el estado de los pedidos. |
+| E7 | RF21 | El sistema debe proporcionar al repartidor la secuencia ordenada de entregas asignadas. |
+| E7 | RF22 | El sistema debe permitir al repartidor visualizar su ruta optimizada desde un dispositivo móvil. |
+| E7 | RF23 | El sistema debe permitir marcar manualmente un pedido como entregado. |
+| E8 | RF24 | El sistema debe permitir al personal logístico visualizar el estado actual de cada repartidor (disponible, en entrega, inactivo). |
+| E8 | RF25 | El sistema debe permitir identificar en el mapa la ubicación de los repartidores activos. |
+| E8 | RF26 | El sistema debe permitir supervisar el avance de las rutas en ejecución. |
+| E9 | RF27 | El sistema debe generar métricas relacionadas con tiempos de entrega y cumplimiento de rutas. |
+| E9 | RF28 | El sistema debe permitir consultar el historial de entregas realizadas por cada repartidor. |
+| E9 | RF29 | El sistema debe permitir visualizar estadísticas agregadas para análisis administrativo. |
+| E10 | RF30 | El sistema debe permitir el registro e inicio de sesión de usuarios. |
+| E10 | RF31 | El sistema debe gestionar roles diferenciados (administrador, logístico, repartidor). |
+| E10 | RF32 | El sistema debe restringir el acceso a funcionalidades según el rol del usuario autenticado. |
+| E10 | RF33 | El sistema debe proteger la información sensible mediante mecanismos de autenticación segura. |
+
+
 * **Análisis de la competencia**
 
 Como parte de la actividad, se identificaron **tres aplicaciones** que presentan funcionalidades similares a las que se planean implementar en el proyecto. Para cada una se analizó la empresa que la ofrece, su modelo de costos y los principales aspectos que permiten comparar y diferenciar estas soluciones frente a la propuesta planteada.

@@ -85,16 +85,16 @@ Para mayor claridad utilizaremos los siguientes terminos dentro de la realizaci�
 * **Requisitos funcionales**
 
 **Épicas:**
-E1 Visualización del mapa.
-E2 Gestión logística de pedidos.
-E3 Gestión de repartidores.
-E4 Generación y optimización de rutas.
-E5 Supervisión de rutas.
-E6 Seguimiento de pedidos en tiempo real.
-E7 Navegación del repartidor.
-E8 Monitoreo de repartidores.
-E9 Métricas e historial.
-E10 Autenticación y control de acceso.
+- E1 Visualización del mapa.  
+- E2 Gestión logística de pedidos.  
+- E3 Gestión de repartidores.  
+- E4 Generación y optimización de rutas.  
+- E5 Supervisión de rutas.  
+- E6 Seguimiento de pedidos en tiempo real.  
+- E7 Navegación del repartidor.  
+- E8 Monitoreo de repartidores.  
+- E9 Métricas e historial.  
+- E10 Autenticación y control de acceso.
 
 | Épica | ID   | Requisito |
 |-------|------|------------|

@@ -155,7 +155,9 @@ Como parte de la actividad, se identificaron **tres aplicaciones** que presentan
 
 * **Story Mapping**
 
-<img width="815" height="906" alt="image" src="https://github.com/user-attachments/assets/cb2ff7d6-fb4c-4cec-bc65-c40ab732bcb8" />
+<img width="800" height="900" alt="Story Telling" src="https://github.com/user-attachments/assets/e832e14a-597c-4eff-b432-bff187572076" />
+
+(Para verlo de mejor manera, se puede abrir la imagen en una pestaña aparte y hacerle zoom)
 
 * **Backlog**
 

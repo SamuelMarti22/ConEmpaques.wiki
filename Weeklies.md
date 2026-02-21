@@ -28,6 +28,12 @@ This week we presented an optimal and practical solution to the company, explain
 This week we presented an optimal and practical solution to the company, explaining the idea and receiving their approval. We also successfully defined the technical, structural, and architectural aspects of the solution, making good progress on the first deliverable and beginning to plan sprint 1.
 
 </details>
+</details>
 
+---
 
+# Sprint 1
+
+<details>
+<summary>Reuniones del Sprint 1</summary>
 </details>

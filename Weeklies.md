@@ -6,7 +6,7 @@ In this space we will present the evidence and results obtained from the weeklie
 - Sprint 3
 
 # Sprint 0
-
+<details>
 <details>
 <summary>Weekly 1: January 30</summary>
 In this first meeting, we contacted and visited the company Con Empaques SAS in person, and we were able to listen to and identify their current problems, allowing us to begin proposing a possible solution.

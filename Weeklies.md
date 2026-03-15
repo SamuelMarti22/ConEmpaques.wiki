@@ -39,7 +39,7 @@ During this Sprint 0, we clarified the problem we wanted to solve and the soluti
 <summary>Reuniones del Sprint 1</summary>
 <details>
 <summary>Weekly 4: February 20</summary>
-In this first meeting, we contacted and visited the company Con Empaques SAS in person, and we were able to listen to and identify their current problems, allowing us to begin proposing a possible solution.
+In this first meeting of Sprint 1, we were able to showcase the progress each of us had made. Almost all of it was related to researching the technologies and algorithms needed to address our problem.
 
 </details>
 <details>

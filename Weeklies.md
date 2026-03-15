@@ -41,27 +41,47 @@ During this Sprint 0, we clarified the problem we wanted to solve and the soluti
 <summary>Weekly 4: February 20</summary>
 In this first meeting of Sprint 1, we were able to showcase the progress each of us had made. Almost all of it was related to researching the technologies and algorithms needed to address our problem.
 
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| The product requirements have been reviewed. | I need to practice using the MapBox, Turf, and D3 tools.| Become familiar with the tools and start developing functional requirements.|
+| **Laura Andrea Castrillón Fajardo**| Researched tool, ran proof-of-concept tests, and progressed on delivery part.| Some proofs of concept were more difficult to understand.| Fulfill system requirements and define Django structure.
+| **Samuel Martínez Arteaga**| I was able to make progress with the research into the different technologies we need for the management of the interactive map.| There are no problems with the investigation. | I hope to have defined the tools we will use in the interactive map.
+
 </details>
 <details>
 <summary>Weekly 5: February 27</summary>
-In this first meeting, we contacted and visited the company Con Empaques SAS in person, and we were able to listen to and identify their current problems, allowing us to begin proposing a possible solution.
 
-![WhatsApp Image 2026-02-05 at 2 58 57 PM](https://github.com/user-attachments/assets/10328a6f-3608-48db-b8d9-76fc67ff47a8)
+This week we were able to share the results of our research and begin developing our application
+
+| Member| What work did you complete last week?| Are you facing any problems or issues?| What have you planned for this week?|
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| The product requirements have been reviewed. | I need to practice using the MapBox, Turf, and D3 tools.| Become familiar with the tools and start developing functional requirements.|
+| **Laura Andrea Castrillón Fajardo**| Researched tool, ran proof-of-concept tests, and progressed on delivery part.| Some proofs of concept were more difficult to understand.| Fulfill system requirements and define Django structure.
+| **Samuel Martínez Arteaga**| We finally decided that the tool for visualizing the map would be MapBox, and I researched its documentation to learn how to use it.| The MapBox tool is quite extensive with many features, however I have been able to learn its main operation. | This week I plan to begin implementing the interactive map using MapBox.
 
 </details>
 <details>
 <summary>Weekly 6: March 6</summary>
-In this first meeting, we contacted and visited the company Con Empaques SAS in person, and we were able to listen to and identify their current problems, allowing us to begin proposing a possible solution.
 
-![WhatsApp Image 2026-02-05 at 2 58 57 PM](https://github.com/user-attachments/assets/10328a6f-3608-48db-b8d9-76fc67ff47a8)
+This week we shared the coding progress we've made, without any major problems at this early stage.
+
+| Member| What work did you complete last week?| Are you facing any problems or issues?| What have you planned for this week?|
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| The product requirements have been reviewed. | I need to practice using the MapBox, Turf, and D3 tools.| Become familiar with the tools and start developing functional requirements.|
+| **Laura Andrea Castrillón Fajardo**| Researched tool, ran proof-of-concept tests, and progressed on delivery part.| Some proofs of concept were more difficult to understand.| Fulfill system requirements and define Django structure.
+| **Samuel Martínez Arteaga**| This week I managed to implement the interactive map using the MapBox API, providing visual support for routes and delivery points in the future.| There were no major problems with this implementation. | This week I plan to start showing the drop-off points on the map.
 
 </details>
 
 <details>
 <summary>Weekly 7: March 13</summary>
-In this first meeting, we contacted and visited the company Con Empaques SAS in person, and we were able to listen to and identify their current problems, allowing us to begin proposing a possible solution.
 
-![WhatsApp Image 2026-02-05 at 2 58 57 PM](https://github.com/user-attachments/assets/10328a6f-3608-48db-b8d9-76fc67ff47a8)
+This week we shared our code progress and how we can collaborate on our already implemented features.
 
+| Member| What work did you complete last week?| Are you facing any problems or issues?| What have you planned for this week?|
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| The product requirements have been reviewed. | I need to practice using the MapBox, Turf, and D3 tools.| Become familiar with the tools and start developing functional requirements.|
+| **Laura Andrea Castrillón Fajardo**| Researched tool, ran proof-of-concept tests, and progressed on delivery part.| Some proofs of concept were more difficult to understand.| Fulfill system requirements and define Django structure.
+| **Samuel Martínez Arteaga**| This week I managed to capture and illustrate the delivery points on the interactive map, creating the visual part and exposing those points to the backend.| There were no problems with the implementation. | This week I'm going to get a little ahead on the work for Delivery 1.
 </details>
 </details>

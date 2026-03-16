@@ -349,9 +349,11 @@ Se realizo una reunion virtual con el representante de Con Empaques SAS para val
 La empresa HYT ofrece soluciones tecnológicas innovadoras orientadas a resolver problemáticas específicas de distintos públicos y sectores, mediante el desarrollo de software a la medida y servicios de consultoría especializada.
 
 * **Fundadores/Equipos de gestión**
+
 Nombre | Rol | Experiencias / habilidades
 -- | -- | --
-David Alejandro Gutierrez Leal | Desarrollador y Tester |  
+David Alejandro Gutierrez Leal | Desarrollador y Tester |  Desarrollador de software con habilidades en la planeación, diseño y despliegue de soluciones tecnológicas. Cuento con conocimientos en diversos lenguajes de programación como Java, C++, Python, PHP, TypeScript y JavaScript. Tengo experiencia trabajando con frameworks y herramientas de desarrollo como Laravel, Django, Node.js y React. Me caracterizo por mis
+habilidades de liderazgo, resolución de problemas y toma de decisiones, así como por mi capacidad para trabajar tanto de forma colaborativa como independiente.
 Laura Andrea Castrillón Fajardo | Desarrolladora y Diseñadora |  
 Samuel Martínez Arteaga | Desarrollador y SCRUM Master |  
 
@@ -386,9 +388,96 @@ Ser una firma de consultoría reconocida por transformar necesidades empresarial
 
 * **Investigación de mercado**
 
+La empresa de consultoría realiza un análisis del mercado empresarial para identificar oportunidades de crecimiento y necesidades específicas de las organizaciones.
+
+1. Tendencias del mercado
+
+Actualmente, las empresas buscan mejorar su competitividad mediante:
+
+- Transformación digital.
+
+- Optimización de procesos.
+
+- Análisis de datos para la toma de decisiones.
+
+- Implementación de estrategias sostenibles.
+
+Esto genera una alta demanda de servicios de asesoría especializada.
+
+2. Demanda
+
+Existe una creciente necesidad de consultoría en:
+
+- Pequeñas y medianas empresas (PYMES) que requieren estructuración y mejora organizacional.
+
+- Empresas en expansión que necesitan planificación estratégica.
+
+- Negocios que enfrentan cambios tecnológicos o económicos.
+
+3. Clientes objetivo
+
+El mercado objetivo está compuesto por:
+
+- Empresas de distintos sectores (comercial, industrial, tecnológico y servicios).
+
+- Emprendedores que buscan estructurar correctamente su negocio.
+
+- Organizaciones que desean mejorar su rentabilidad y eficiencia.
+
+4. Competencia
+
+Se identifican:
+
+- Firmas consultoras consolidadas.
+
+- Consultores independientes.
+
+- Empresas que ofrecen servicios similares de forma especializada (marketing, finanzas, talento humano, etc.).
+
+La diferenciación se basará en la calidad del servicio, personalización de soluciones y experiencia profesional.
+
+5. Factores económicos y externos
+
+Factores como la inflación, cambios en regulaciones, avances tecnológicos y situación económica del país influyen en la demanda de servicios de consultoría.
+
 * **Segmentación del Mercado**
 
+En términos demográficos, el mercado se dirige principalmente a pequeñas y medianas empresas (PYMES), startups tecno lógicas y organizaciones en proceso de transformación digital.
+
+Desde la perspectiva geográfica, se priorizan empresas ubicadas en entornos urbanos y metropolitanos donde la movilidad y la distribución representan un desafío operativo constante.
+
+En cuanto a intereses y comportamiento, el público objetivo está conformado por organizaciones que buscan optimizar procesos, reducir costos operativos, mejorar tiempos de respuesta y adoptar soluciones tecnológicas innovadoras para fortalecer su competitividad.
+
 * **Clientes Objetivo**
+
+- Empresas que busquen un software para solucionar un problema interno
+
+- Empresas que quieran posicionarse en el mundo digital con un aplicativo web
+
+- Empresas que quieran actualizar el software con el que trabajan
+
+- Pequeños emprendedores que quieran posicionarse en el mundo digital con un aplicativo web
+
+* **Análisis de Competencia**
+
+Competidor | Tipo | Fortalezas | Debilidades
+-- | -- | -- | --
+Freightos | Directa | Plataforma global SaaS especializada en logística y cotización de fletes; amplia red internacional. | Enfoque en comercio internacional; limitada personalización local.
+Globant | Directa | Alta capacidad tecnológica, desarrollo a medida, prestigio internacional. | Costos elevados; orientado principalmente a grandes empresas.
+Accenture | Directa | Consultoría estratégica y tecnológica integral; respaldo corporativo sólido. | Procesos complejos y alta inversión requerida.
+Logistaas | Directa | Sistema TMS en la nube especializado en freight forwarders. | Enfoque de nicho; menor cobertura fuera del sector logístico tradicional.
+TMS.IA / Rose Rocket | Directa | Automatización de rutas y seguimiento en tiempo real; modelo SaaS moderno. | Personalización limitada frente a soluciones totalmente a medida.
+Shipday | Directa | Implementación rápida, monitoreo en tiempo real y gestión eficiente de entregas. | Funcionalidades más limitadas frente a plataformas logísticas más robustas.
+Moovit | Directa | Especialización en transporte público; cálculo eficiente de rutas. | No ofrece personalización empresarial; depende de datos públicos.
+Rappi | Indirecta | Infraestructura de entregas consolidada; solución inmediata sin inversión tecnológica. | Dependencia externa y costos por comisión; menor control operativo.
+Google Maps | Indirecta (Directa en Metroverso) | Gratuito, masivo y fácil de usar para planificación de rutas. | No es un sistema logístico integral; carece de gestión avanzada.
+Servientrega | Indirecta | Amplia cobertura nacional y experiencia en transporte. | Tercerización total; menor control estratégico del proceso.
+Uber / DiDi | Indirecta | Alternativa rápida de movilidad privada. | No optimiza transporte público ni procesos logísticos internos.
+Wix | Indirecta | Bajo costo y facilidad para crear soluciones digitales básicas. | No especializado en logística ni consultoría tecnológica avanzada.
+SAP | Indirecta | Sistema empresarial robusto e integral con módulos logísticos. | Implementación costosa y compleja; requiere alta inversión y tiempo.
+
+El análisis evidencia una oportunidad clara para desarrollar una solución que integre personalización estratégica con tecnología accesible, combinando optimización logística y movilidad en un mismo ecosistema. A diferencia de los SaaS estandarizados, podría ofrecer mayor flexibilidad, y a diferencia de las grandes consultoras, sin costo alguno, permitiendo además un mayor control operativo que la tercerización total. Esto la posiciona como una alternativa equilibrada entre personalización, eficiencia y control estratégico.
+
 </details>
 
 <details>
@@ -396,7 +485,17 @@ Ser una firma de consultoría reconocida por transformar necesidades empresarial
 
 * **Descripción del Producto/Servicio**
 
+HYT es una empresa de consultoría tecnológica que ofrece servicios de análisis, diseño e implementación de soluciones digitales orientadas a mejorar procesos empresariales. Su oferta principal incluye consultoría tecnológica, desarrollo de software a medida y mantenimiento o actualización de sistemas existentes. A través de estos servicios, la empresa busca apoyar a organizaciones que necesitan digitalizar procesos, optimizar operaciones internas o implementar herramientas tecnológicas que respondan a necesidades específicas de su negocio.
+
+Dentro de su portafolio inicial, HYT desarrolla también soluciones tecnológicas propias que sirven como base para proyectos de consultoría y adaptación a distintos clientes. Una de estas soluciones se encuentra en fase de Producto Mínimo Viable (MVP) y está orientada a la planificación y gestión de rutas de entrega para empresas que realizan procesos de distribución. Esta herramienta permite registrar direcciones de entrega, organizar pedidos, generar rutas optimizadas entre múltiples destinos y visualizar estimaciones de tiempo de recorrido mediante una interfaz web de administración.
+
+El desarrollo del MVP busca resolver un problema frecuente en empresas que gestionan sus entregas de manera manual o dependen completamente de servicios externos de transporte, lo cual puede generar retrasos, poca visibilidad sobre los recorridos y dificultades para planificar la distribución de forma eficiente.
+
 * **Propuesta de Valor**
+
+La propuesta de valor de HYT consiste en ofrecer consultoría tecnológica y desarrollo de soluciones digitales personalizadas que permitan a las empresas resolver problemas operativos mediante el uso estratégico de la tecnología. Muchas organizaciones, especialmente pequeñas y medianas empresas, enfrentan dificultades para implementar herramientas tecnológicas adecuadas debido a los altos costos de grandes consultoras o a la falta de acompañamiento especializado. HYT busca cerrar esa brecha mediante un servicio cercano, flexible y adaptado a las necesidades reales de cada cliente.
+
+A través del análisis de procesos empresariales y el desarrollo de software a medida, la empresa diseña soluciones que permiten optimizar la eficiencia operativa, mejorar la planificación de actividades y facilitar la transformación digital de las organizaciones. De esta manera, HYT no solo ofrece desarrollo de software, sino también acompañamiento estratégico para que las empresas puedan utilizar la tecnología como un factor de mejora en su competitividad y crecimiento.
 
 </details>
 

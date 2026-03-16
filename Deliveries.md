@@ -522,6 +522,17 @@ A través del análisis de procesos empresariales y el desarrollo de software a 
 
 * **Estándares de nombramiento**
 
+Elemento | Convención
+-- | --
+Variables | camelCase
+Funciones | camelCase
+Clases | PascalCase
+Interfases | PascalCase
+Types | PascalCase
+Enum | PascalCase
+Constantes Globales | UPPER_SNAKE_CASE
+Archivos | camelCase
+
 * **Análisis estático de código**
 
 </details>

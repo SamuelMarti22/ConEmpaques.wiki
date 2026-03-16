@@ -346,7 +346,38 @@ Se realizo una reunion virtual con el representante de Con Empaques SAS para val
 
 * **Descripción del Negocio**
 
-* **Misión y Visión**
+La empresa HYT ofrece soluciones tecnológicas innovadoras orientadas a resolver problemáticas específicas de distintos públicos y sectores, mediante el desarrollo de software a la medida y servicios de consultoría especializada.
+
+* **Fundadores/Equipos de gestión**
+Nombre | Rol | Experiencias / habilidades
+-- | -- | --
+David Alejandro Gutierrez Leal | Desarrollador y Tester |  
+Laura Andrea Castrillón Fajardo | Desarrolladora y Diseñadora |  
+Samuel Martínez Arteaga | Desarrollador y SCRUM Master |  
+
+* **Historia y antecedentes**
+
+En la universidad, los fundadores se conocen y al trabajar juntos ven el valor que tiene su equipo y el software que producen. De esa manera crean MetroVerso, siendo el primer producto comercial. Después trabajaron con una empresa llamada ConEmpaques, sacaron su segundo producto. Y con esta base HYT comienza como una consultora de software, para seguir desarrollando software de calidad, creando soluciones a empresas y emprendedores pequeños.
+
+* **Misión** 
+
+Prestar un servicio personalizado y humano a cada empresa y emprendedor que llegue, dando soporte, mantenimiento y procurando el mejor producto de software para el crecimiento de nuestros clientes.
+
+* **Visión**
+
+Ser una firma de consultoría reconocida por transformar necesidades empresariales en soluciones tecnológicas innovadoras, generando eficiencia, competitividad y crecimiento sostenible para nuestros clientes.
+
+* **Valores**
+
+- Honestidad
+
+- Diligencia
+
+- Eficacia
+
+- Cercanía
+
+- Atención (Estar atentos a nuestros clientes, tanto en el proceso de la creación de software como después de entregado el producto)
 
 </details>
 

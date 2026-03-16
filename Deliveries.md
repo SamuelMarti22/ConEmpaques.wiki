@@ -320,4 +320,80 @@ Se realizo una reunion virtual con el representante de Con Empaques SAS para val
 <details>
 <summary> Sprint 1 </summary>
 
+# Sprint 1
+
+✔ Producto Software, con la funcionalidad comprometida para el Sprint 1.
+
+✔ Actualización de los documentos de las entregas pasadas (solo si se considera necesario).
+
+✔ Backlog al día (¡Es necesario ir cerrando los Sprints!).
+
+✔ Evidencias de las ceremonias.
+
+✔ Primera versión del Caso de Negocio.
+
+✔ Pruebas Funcionales Manuales diseñadas y ejecutadas para el Sprint 1.
+
+✔ Implementación de los elementos de Calidad del Software.
+
+✔ Sustentación (hay sustentación para clientes, y para los profesores).
+
+## Primera versión del Caso de Negocio
+<details>
+<summary>Ver Contenido </summary>
+<details>
+<summary> <b>Sección 1: Descripción del Negocio</b> </summary>
+
+* **Descripción del Negocio**
+
+* **Misión y Visión**
+
+</details>
+
+<details>
+<summary> <b>Sección 2: Análisis del Mercado</b> </summary>
+
+* **Investigación de mercado**
+
+* **Segmentación del Mercado**
+
+* **Clientes Objetivo**
+</details>
+
+<details>
+<summary> <b>Sección 3: Producto o Servicio</b> </summary>
+
+* **Descripción del Producto/Servicio**
+
+* **Propuesta de Valor**
+
+</details>
+
+</details>
+
+## Diseño de casos de Pruebas Funcionales
+
+<details>
+<summary>Ver Contenido </summary>
+
+### Casos de Pruebas (CP)
+
+* **Casos de Pruebas**
+
+* **Ejecución de Pruebas y Reporte de Errores**
+
+* **Conexión HUCP-Errores**
+</details>
+
+## Calidad del Software
+
+<details>
+<summary> Ver Contenido </summary>
+
+* **Estándares de nombramiento**
+
+* **Análisis estático de código**
+
+</details>
+
 </details>

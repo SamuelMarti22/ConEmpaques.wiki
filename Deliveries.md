@@ -352,8 +352,7 @@ La empresa HYT ofrece soluciones tecnológicas innovadoras orientadas a resolver
 
 Nombre | Rol | Experiencias / habilidades
 -- | -- | --
-David Alejandro Gutierrez Leal | Desarrollador y Tester |  Desarrollador de software con habilidades en la planeación, diseño y despliegue de soluciones tecnológicas. Cuento con conocimientos en diversos lenguajes de programación como Java, C++, Python, PHP, TypeScript y JavaScript. Tengo experiencia trabajando con frameworks y herramientas de desarrollo como Laravel, Django, Node.js y React. Me caracterizo por mis
-habilidades de liderazgo, resolución de problemas y toma de decisiones, así como por mi capacidad para trabajar tanto de forma colaborativa como independiente.
+David Alejandro Gutierrez Leal | Desarrollador y Tester |  Desarrollador de software con habilidades en la planeación, diseño y despliegue de soluciones tecnológicas. Cuento con conocimientos en diversos lenguajes de programación como Java, C++, Python, PHP, TypeScript y JavaScript. Tengo experiencia trabajando con frameworks y herramientas de desarrollo como Laravel, Django, Node.js y React. Me caracterizo por mis habilidades de liderazgo, resolución de problemas y toma de decisiones, así como por mi capacidad para trabajar tanto de forma colaborativa como independiente.
 Laura Andrea Castrillón Fajardo | Desarrolladora y Diseñadora |  
 Samuel Martínez Arteaga | Desarrollador y SCRUM Master |  
 

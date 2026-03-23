@@ -507,10 +507,50 @@ A través del análisis de procesos empresariales y el desarrollo de software a 
 
 * **Casos de Pruebas**
 
+**HU-01**  
+Como usuario del sistema quiero visualizar un mapa interactivo de la ciudad para poder ubicar pedidos, rutas y entregas de forma clara.
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | Carga inicial del mapa | Dado que ingreso al sistema, cuando se carga la aplicación, entonces el mapa se muestra automáticamente | Mapa visible en pantalla | [ ] |
+| CP-02 | Visualización de mapa interactivo | Dado el mapa cargado, cuando interactúo (zoom, mover), entonces responde correctamente | Interacción fluida | [ ] |
+| CP-03 | Centrado en zona de operación | Dado que el mapa carga, cuando inicia, entonces se centra en la zona definida | Ubicación correcta | [ ] |
+| CP-04 | Carga correcta en distintos dispositivos | Dado diferentes dispositivos (PC, móvil), cuando abro la app, entonces el mapa se adapta correctamente | Visualización responsive | [ ] |
+| CP-05 | Manejo de error de carga | Dado un fallo en la API de mapas, cuando intento cargar el mapa, entonces se muestra un mensaje de error | Error controlado | [ ] |
+| CP-06 | Preprocesamiento del mapa | Dado el inicio de la aplicación, cuando se carga el mapa, entonces se ejecutan configuraciones previas correctamente | Mapa listo para uso | [ ] |
+| CP-07 | Rendimiento de carga | Dado el acceso al sistema, cuando carga el mapa, entonces el tiempo de carga es aceptable | Carga sin retrasos notables | [ ] |
+
+**HU-02**  
+Como logístico quiero visualizar los pedidos como marcadores en el mapa para identificar sus ubicaciones de entrega.
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | Visualizar marcadores de pedidos | Dado que existen pedidos, cuando cargo el mapa, entonces se muestran como marcadores | Marcadores visibles en el mapa | [ ] |
+| CP-02 | Marcadores con direcciones válidas | Dadas direcciones válidas, cuando se renderizan, entonces los marcadores se ubican correctamente | Ubicación correcta | [ ] |
+| CP-03 | Diferenciación visual de pedidos | Dado múltiples pedidos, cuando se muestran, entonces se diferencian visualmente (iconos/colores) | Marcadores diferenciados | [ ] |
+| CP-04 | Manejo de direcciones inválidas | Dada una dirección inválida, cuando se intenta mostrar, entonces se maneja el error | Marcador no mostrado o error controlado | [ ] |
+| CP-05 | Actualización dinámica de marcadores | Dado un cambio en pedidos, cuando se actualiza el mapa, entonces los marcadores se refrescan | Datos actualizados | [ ] |
+| CP-06 | Interacción con marcadores | Dado un marcador, cuando hago clic, entonces muestra información del pedido | Información visible | [ ] |
+| CP-07 | Rendimiento con múltiples pedidos | Dado un alto número de pedidos, cuando se cargan, entonces el mapa responde correctamente | Sin degradación notable | [ ] |
+
+**HU-03**  
+Como logístico quiero agregar y modificar puntos de entrega con la información necesaria para planificar correctamente las rutas de distribución.
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | Crear punto de entrega válido | Dado datos completos (dirección y pedido), cuando registro un punto, entonces se guarda correctamente | Punto creado en BD | [ ] |
+| CP-02 | Crear punto con datos incompletos | Dado datos faltantes, cuando intento registrar, entonces se rechaza | Error de validación | [ ] |
+| CP-03 | Editar punto de entrega | Dado un punto existente, cuando modifico sus datos, entonces se actualiza correctamente | Datos actualizados | [ ] |
+| CP-04 | Persistencia tras edición | Dado un punto editado, cuando consulto la BD, entonces los cambios se reflejan | Datos consistentes | [ ] |
+| CP-05 | Conversión de dirección a coordenadas | Dada una dirección válida, cuando se procesa, entonces se convierte a coordenadas | Coordenadas generadas | [ ] |
+| CP-06 | Validar formato de coordenadas | Dadas coordenadas generadas, cuando se almacenan, entonces cumplen formato unificado | Formato correcto | [ ] |
+| CP-07 | Manejo de coordenadas inválidas | Dada una dirección inválida, cuando se procesa, entonces se detecta el error | Error controlado | [ ] |
+| CP-08 | Agrupación de puntos | Dado un conjunto de puntos, cuando se agrupan, entonces se organizan por zona/proximidad | Agrupación correcta | [ ] |
+| CP-09 | Integración con generación de rutas | Dado puntos válidos, cuando se envían al algoritmo, entonces se procesan correctamente | Datos listos para rutas | [ ] |
+| CP-10 | Edición refleja en rutas | Dado un punto modificado, cuando se recalculan rutas, entonces se actualiza la planificación | Rutas actualizadas | [ ] |
+
 **HU-04**  
 Como logístico quiero gestionar los repartidores del sistema (crear, eliminar y actualizar) para mantener actualizada la operación de distribución.
-
-## Casos de Prueba (CP)
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
@@ -525,31 +565,80 @@ Como logístico quiero gestionar los repartidores del sistema (crear, eliminar y
 **HU-05**  
 Como logístico quiero definir los horarios activos de los repartidores para controlar su disponibilidad operativa.
 
-## Casos de Prueba (CP)
-
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-08 | Crear horario válido | Dado un repartidor, cuando creo un horario con datos válidos, entonces se registra correctamente | Horario creado en BD | [ ] |
-| CP-09 | Crear horario solapado | Dado un repartidor con horario existente, cuando intento crear otro en la misma franja, entonces se rechaza | Error de solapamiento | [ ] |
-| CP-10 | Asignar horario activo | Dado un horario válido, cuando se marca como activo, entonces el repartidor queda disponible | Repartidor activo | [ ] |
-| CP-11 | Asignar horario inactivo | Dado un horario válido, cuando se marca como inactivo, entonces no puede recibir asignaciones | Repartidor inactivo | [ ] |
-| CP-12 | Asignación con repartidor activo | Dado un repartidor activo, cuando intento asignarle una ruta, entonces la asignación es permitida | Asignación exitosa | [ ] |
-| CP-13 | Asignación con repartidor inactivo | Dado un repartidor inactivo, cuando intento asignarle una ruta, entonces se bloquea | No se permite asignación | [ ] |
-| CP-14 | Persistencia de horario | Dado la creación de un horario, cuando consulto la base de datos, entonces los datos coinciden | Datos correctos en BD | [ ] |
+| CP-01 | Crear horario válido | Dado un repartidor, cuando creo un horario con datos válidos, entonces se registra correctamente | Horario creado en BD | [ ] |
+| CP-02 | Crear horario solapado | Dado un repartidor con horario existente, cuando intento crear otro en la misma franja, entonces se rechaza | Error de solapamiento | [ ] |
+| CP-03 | Asignar horario activo | Dado un horario válido, cuando se marca como activo, entonces el repartidor queda disponible | Repartidor activo | [ ] |
+| CP-04 | Asignar horario inactivo | Dado un horario válido, cuando se marca como inactivo, entonces no puede recibir asignaciones | Repartidor inactivo | [ ] |
+| CP-05 | Asignación con repartidor activo | Dado un repartidor activo, cuando intento asignarle una ruta, entonces la asignación es permitida | Asignación exitosa | [ ] |
+| CP-06 | Asignación con repartidor inactivo | Dado un repartidor inactivo, cuando intento asignarle una ruta, entonces se bloquea | No se permite asignación | [ ] |
+| CP-07 | Persistencia de horario | Dado la creación de un horario, cuando consulto la base de datos, entonces los datos coinciden | Datos correctos en BD | [ ] |
 
 **HU-06**  
 Como logístico quiero visualizar la asignación de rutas a los repartidores para poder consultar qué rutas tiene cada uno y ver su recorrido en el mapa.
 
-## Casos de Prueba (CP)
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | Visualizar lista de repartidores con rutas | Dado que existen rutas asignadas, cuando ingreso al módulo, entonces veo la lista de repartidores con sus rutas | Lista visible correctamente | [ ] |
+| CP-02 | Seleccionar repartidor | Dado una lista de repartidores, cuando selecciono uno, entonces se muestran sus detalles | Información cargada | [ ] |
+| CP-03 | Mostrar ruta en mapa | Dado un repartidor con ruta asignada, cuando lo selecciono, entonces se visualiza su ruta en el mapa | Ruta dibujada correctamente | [ ] |
+| CP-04 | Cambiar entre repartidores | Dado varios repartidores, cuando selecciono otro, entonces el mapa actualiza la ruta | Ruta actualizada | [ ] |
+| CP-05 | Visualización sin repartidores con ruta asignada | Dado que no hay repartidores con rutas asignadas, cuando accedo al módulo, entonces se muestra mensaje informativo | Mensaje de “no hay rutas asignadas” | [ ] |
+| CP-06 | Persistencia de rutas | Dado rutas asignadas, cuando consulto backend/BD, entonces coinciden con lo mostrado | Datos consistentes | [ ] |
+
+**HU-07**  
+Como logístico quiero que el sistema distribuya los puntos de entrega entre los repartidores disponibles para balancear la carga de trabajo.
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-16 | Visualizar lista de repartidores con rutas | Dado que existen rutas asignadas, cuando ingreso al módulo, entonces veo la lista de repartidores con sus rutas | Lista visible correctamente | [ ] |
-| CP-17 | Seleccionar repartidor | Dado una lista de repartidores, cuando selecciono uno, entonces se muestran sus detalles | Información cargada | [ ] |
-| CP-18 | Mostrar ruta en mapa | Dado un repartidor con ruta asignada, cuando lo selecciono, entonces se visualiza su ruta en el mapa | Ruta dibujada correctamente | [ ] |
-| CP-29 | Cambiar entre repartidores | Dado varios repartidores, cuando selecciono otro, entonces el mapa actualiza la ruta | Ruta actualizada | [ ] |
-| CP-21 | Visualización sin repartidores con ruta asignada | Dado que no hay repartidores con rutas asignadas, cuando accedo al módulo, entonces se muestra mensaje informativo | Mensaje de “no hay rutas asignadas” | [ ] |
-| CP-22 | Persistencia de rutas | Dado rutas asignadas, cuando consulto backend/BD, entonces coinciden con lo mostrado | Datos consistentes | [ ] |
+| CP-01 | Distribución de puntos | Dado un conjunto de puntos y repartidores disponibles, cuando se ejecuta la distribución, entonces se asignan puntos a cada repartidor | Puntos distribuidos correctamente | [ ] |
+| CP-02 | Balance de carga | Dado múltiples repartidores, cuando se distribuyen los puntos, entonces ninguno queda sobrecargado | Carga equilibrada | [ ] |
+| CP-03 | Solo repartidores activos | Dado repartidores activos e inactivos, cuando se distribuye, entonces solo los activos reciben puntos | Asignación válida | [ ] |
+| CP-04 | Sin repartidores disponibles | Dado que no hay repartidores activos, cuando se intenta distribuir, entonces se maneja correctamente | Mensaje o validación | [ ] |
+| CP-05 | Distribución con pocos puntos | Dado pocos puntos y varios repartidores, cuando se distribuye, entonces se asignan de forma coherente | Distribución lógica | [ ] |
+| CP-06 | Persistencia de distribución | Dada una distribución realizada, cuando consulto la base de datos, entonces se guarda correctamente | Datos consistentes | [ ] |
+| CP-07 | Recalcular distribución | Dado cambios en puntos o repartidores, cuando se recalcula, entonces se actualiza correctamente | Nueva distribución válida | [ ] |
+
+**HU-08**  
+Como logístico quiero que el sistema genere rutas optimizadas para cada repartidor para reducir la distancia recorrida.
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | Generación de rutas | Dado un conjunto de puntos y repartidores, cuando ejecuto el algoritmo, entonces se genera una ruta por repartidor | Rutas generadas | [ ] |
+| CP-02 | Minimización de distancia | Dado múltiples rutas posibles, cuando se optimiza, entonces se selecciona la de menor distancia | Distancia reducida | [ ] |
+| CP-03 | Rutas por repartidor | Dado varios repartidores asignados, cuando se generan rutas, entonces cada uno tiene su propia ruta | Una ruta por repartidor | [ ] |
+| CP-04 | Generación con múltiples puntos | Dado múltiples puntos de entrega, cuando se genera la ruta, entonces incluye todos los puntos | Ruta completa | [ ] |
+| CP-05 | Sin puntos de entrega | Dado que no hay puntos, cuando se genera la ruta, entonces se maneja correctamente | Mensaje o validación | [ ] |
+| CP-06 | Consistencia de rutas | Dado rutas generadas, cuando se consultan, entonces los puntos coinciden con la asignación | Datos consistentes | [ ] |
+| CP-07 | Rendimiento del algoritmo | Dado un alto número de puntos, cuando se ejecuta, entonces responde en tiempo aceptable | Tiempo adecuado | [ ] |
+| CP-08 | Reoptimización | Dado cambios en puntos o repartidores, cuando se recalcula, entonces se actualizan las rutas | Nuevas rutas optimizadas | [ ] |
+
+**HU-09**  
+Como logístico quiero que el sistema asigne automáticamente una ruta a cada repartidor para organizar la distribución.
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | Asignar ruta a repartidor | Dada una ruta generada y un repartidor disponible, cuando se asigna, entonces queda asociada correctamente | Ruta asignada al repartidor | [ ] |
+| CP-02 | Persistencia de asignación | Dada una asignación realizada, cuando consulto la base de datos, entonces se registra correctamente | Datos consistentes en BD | [ ] |
+| CP-03 | Repartidor con ruta activa | Dado un repartidor con ruta activa, cuando intento asignar otra, entonces se bloquea | No se permite nueva asignación | [ ] |
+| CP-04 | Asignación múltiple a diferentes repartidores | Dadas varias rutas y repartidores, cuando se asignan, entonces cada uno recibe solo una ruta | Asignación correcta | [ ] |
+| CP-05 | Asignación sin repartidor disponible | Dado que no hay repartidores disponibles, cuando intento asignar, entonces se maneja correctamente | Mensaje o validación | [ ] |
+| CP-06 | Integridad ruta-repartidor | Dada una asignación, cuando se consulta, entonces la relación es correcta | Relación válida | [ ] |
+| CP-07 | Reasignación de ruta | Dada una ruta asignada, cuando se cambia de repartidor, entonces se actualiza correctamente | Nueva asignación válida | [ ] |
+
+**HU-10**  
+Como sistema quiero guardar los puntos que componen cada ruta para mantener trazabilidad de la distribución.
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | Guardar puntos de ruta | Dada una ruta generada, cuando se almacenan sus puntos, entonces quedan registrados en la base de datos | Puntos guardados correctamente | [ ] |
+| CP-02 | Guardar múltiples puntos | Dada una ruta con varios puntos, cuando se guardan, entonces todos quedan asociados a la ruta | Todos los puntos persistidos | [ ] |
+| CP-03 | Validar orden de puntos | Dada una ruta con secuencia definida, cuando se almacenan los puntos, entonces se conserva el orden | Orden correcto en BD | [ ] |
+| CP-04 | Recuperar puntos ordenados | Dada una ruta almacenada, cuando consulto sus puntos, entonces se devuelven en el orden correcto | Puntos ordenados | [ ] |
+| CP-05 | Ruta sin puntos | Dada una ruta vacía, cuando intento guardarla, entonces el sistema lo maneja correctamente | Mensaje o validación | [ ] |
+| CP-06 | Persistencia en base de datos | Dada una ruta con puntos guardados, cuando consulto la BD, entonces los datos coinciden | Datos consistentes | [ ] |
+| CP-07 | Asociación correcta ruta-puntos | Dado múltiples rutas, cuando guardo puntos, entonces cada punto pertenece a su ruta correspondiente | Relación correcta | [ ] |
 
 * **Ejecución de Pruebas y Reporte de Errores**
 

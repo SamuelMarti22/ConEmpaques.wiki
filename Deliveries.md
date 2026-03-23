@@ -507,6 +507,23 @@ A través del análisis de procesos empresariales y el desarrollo de software a 
 
 ### Casos de Pruebas (CP)
 
+**HU-01**  
+Como logístico quiero gestionar los repartidores del sistema (crear, eliminar y actualizar) para mantener actualizada la operación de distribución.
+
+---
+
+## Casos de Prueba (CP)
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | Crear repartidor válido | Dado datos válidos, cuando registro un repartidor, entonces se guarda correctamente | Repartidor creado en BD | [ ] |
+| CP-02 | Crear repartidor inválido | Dado datos inválidos, cuando intento registrar, entonces se rechaza | Mensaje de error | [ ] |
+| CP-03 | Actualizar repartidor | Dado un repartidor existente, cuando actualizo datos válidos, entonces se guardan cambios | Datos actualizados | [ ] |
+| CP-04 | Actualizar inválido | Dado datos inválidos, cuando intento actualizar, entonces se rechaza | Error de validación | [ ] |
+| CP-05 | Eliminar sin entregas | Dado un repartidor sin entregas, cuando elimino, entonces se elimina | Eliminación exitosa | [ ] |
+| CP-06 | Eliminar con entregas | Dado un repartidor con entregas activas, cuando elimino, entonces se bloquea | No se elimina | [ ] |
+| CP-07 | Persistencia | Dado una operación de creación/actualización, cuando consulto BD, entonces los datos coinciden | Datos correctos | [ ] |
+
 * **Casos de Pruebas**
 
 * **Ejecución de Pruebas y Reporte de Errores**

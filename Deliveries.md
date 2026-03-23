@@ -505,12 +505,10 @@ A través del análisis de procesos empresariales y el desarrollo de software a 
 <details>
 <summary>Ver Contenido </summary>
 
-### Casos de Pruebas (CP)
+* **Casos de Pruebas**
 
-**HU-01**  
+**HU-04**  
 Como logístico quiero gestionar los repartidores del sistema (crear, eliminar y actualizar) para mantener actualizada la operación de distribución.
-
----
 
 ## Casos de Prueba (CP)
 
@@ -524,7 +522,34 @@ Como logístico quiero gestionar los repartidores del sistema (crear, eliminar y
 | CP-06 | Eliminar con entregas | Dado un repartidor con entregas activas, cuando elimino, entonces se bloquea | No se elimina | [ ] |
 | CP-07 | Persistencia | Dado una operación de creación/actualización, cuando consulto BD, entonces los datos coinciden | Datos correctos | [ ] |
 
-* **Casos de Pruebas**
+**HU-05**  
+Como logístico quiero definir los horarios activos de los repartidores para controlar su disponibilidad operativa.
+
+## Casos de Prueba (CP)
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-08 | Crear horario válido | Dado un repartidor, cuando creo un horario con datos válidos, entonces se registra correctamente | Horario creado en BD | [ ] |
+| CP-09 | Crear horario solapado | Dado un repartidor con horario existente, cuando intento crear otro en la misma franja, entonces se rechaza | Error de solapamiento | [ ] |
+| CP-10 | Asignar horario activo | Dado un horario válido, cuando se marca como activo, entonces el repartidor queda disponible | Repartidor activo | [ ] |
+| CP-11 | Asignar horario inactivo | Dado un horario válido, cuando se marca como inactivo, entonces no puede recibir asignaciones | Repartidor inactivo | [ ] |
+| CP-12 | Asignación con repartidor activo | Dado un repartidor activo, cuando intento asignarle una ruta, entonces la asignación es permitida | Asignación exitosa | [ ] |
+| CP-13 | Asignación con repartidor inactivo | Dado un repartidor inactivo, cuando intento asignarle una ruta, entonces se bloquea | No se permite asignación | [ ] |
+| CP-14 | Persistencia de horario | Dado la creación de un horario, cuando consulto la base de datos, entonces los datos coinciden | Datos correctos en BD | [ ] |
+
+**HU-06**  
+Como logístico quiero visualizar la asignación de rutas a los repartidores para poder consultar qué rutas tiene cada uno y ver su recorrido en el mapa.
+
+## Casos de Prueba (CP)
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-16 | Visualizar lista de repartidores con rutas | Dado que existen rutas asignadas, cuando ingreso al módulo, entonces veo la lista de repartidores con sus rutas | Lista visible correctamente | [ ] |
+| CP-17 | Seleccionar repartidor | Dado una lista de repartidores, cuando selecciono uno, entonces se muestran sus detalles | Información cargada | [ ] |
+| CP-18 | Mostrar ruta en mapa | Dado un repartidor con ruta asignada, cuando lo selecciono, entonces se visualiza su ruta en el mapa | Ruta dibujada correctamente | [ ] |
+| CP-29 | Cambiar entre repartidores | Dado varios repartidores, cuando selecciono otro, entonces el mapa actualiza la ruta | Ruta actualizada | [ ] |
+| CP-21 | Visualización sin repartidores con ruta asignada | Dado que no hay repartidores con rutas asignadas, cuando accedo al módulo, entonces se muestra mensaje informativo | Mensaje de “no hay rutas asignadas” | [ ] |
+| CP-22 | Persistencia de rutas | Dado rutas asignadas, cuando consulto backend/BD, entonces coinciden con lo mostrado | Datos consistentes | [ ] |
 
 * **Ejecución de Pruebas y Reporte de Errores**
 

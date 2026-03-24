@@ -578,11 +578,8 @@ Como logístico quiero visualizar la asignación de rutas a los repartidores par
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
 | CP-01 | Visualizar lista de repartidores con rutas | Dado que existen rutas asignadas, cuando ingreso al módulo, entonces veo la lista de repartidores con sus rutas | Lista visible correctamente | [ ] |
-| CP-02 | Seleccionar repartidor | Dado una lista de repartidores, cuando selecciono uno, entonces se muestran sus detalles | Información cargada | [ ] |
-| CP-03 | Mostrar ruta en mapa | Dado un repartidor con ruta asignada, cuando lo selecciono, entonces se visualiza su ruta en el mapa | Ruta dibujada correctamente | [ ] |
-| CP-04 | Cambiar entre repartidores | Dado varios repartidores, cuando selecciono otro, entonces el mapa actualiza la ruta | Ruta actualizada | [ ] |
-| CP-05 | Visualización sin repartidores con ruta asignada | Dado que no hay repartidores con rutas asignadas, cuando accedo al módulo, entonces se muestra mensaje informativo | Mensaje de “no hay rutas asignadas” | [ ] |
-| CP-06 | Persistencia de rutas | Dado rutas asignadas, cuando consulto backend/BD, entonces coinciden con lo mostrado | Datos consistentes | [ ] |
+| CP-02 | Mostrar ruta en mapa | Dado un repartidor con ruta asignada, cuando lo selecciono, entonces se visualiza su ruta en el mapa | Ruta dibujada correctamente | [ ] |
+| CP-03 | Visualización sin repartidores con ruta asignada | Dado que no hay repartidores con rutas asignadas, cuando accedo al módulo, entonces se muestra mensaje informativo | Mensaje de “no hay rutas asignadas” | [ ] |
 
 **HU-07**  
 Como logístico quiero que el sistema distribuya los puntos de entrega entre los repartidores disponibles para balancear la carga de trabajo.

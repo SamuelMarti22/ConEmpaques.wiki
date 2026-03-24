@@ -567,9 +567,9 @@ Como logístico quiero definir los horarios activos de los repartidores para con
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Crear horario válido | Dado un repartidor, cuando creo un horario con datos válidos, entonces se registra correctamente | Horario creado en BD | [ ] |
-| CP-02 | Crear horario solapado | Dado un repartidor con horario existente, cuando intento crear otro en la misma franja, entonces se rechaza | Error de solapamiento | [ ] |
-| CP-03 | Eliminación de horario | Dado un horario existente, cuando intento eliminarlo, entonces el sistema elimina el registro correctamente | Horario eliminado | [ ] |
+| CP-01 | Crear horario válido | Dado un repartidor, cuando creo un horario con datos válidos, entonces se registra correctamente | Horario creado en BD | [✔] |
+| CP-02 | Crear horario solapado | Dado un repartidor con horario existente, cuando intento crear otro en la misma franja, entonces se rechaza | Error de solapamiento | [✔] |
+| CP-03 | Eliminación de horario | Dado un horario existente, cuando intento eliminarlo, entonces el sistema elimina el registro correctamente | Horario eliminado | [✔] |
 
 
 **HU-06**  
@@ -577,9 +577,9 @@ Como logístico quiero visualizar la asignación de rutas a los repartidores par
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Visualizar lista de repartidores con rutas | Dado que existen rutas asignadas, cuando ingreso al módulo, entonces veo la lista de repartidores con sus rutas | Lista visible correctamente | [ ] |
-| CP-02 | Mostrar ruta en mapa | Dado un repartidor con ruta asignada, cuando lo selecciono, entonces se visualiza su ruta en el mapa | Ruta dibujada correctamente | [ ] |
-| CP-03 | Visualización sin repartidores con ruta asignada | Dado que no hay repartidores con rutas asignadas, cuando accedo al módulo, entonces se muestra mensaje informativo | Mensaje de “no hay rutas asignadas” | [ ] |
+| CP-01 | Visualizar lista de repartidores con rutas | Dado que existen rutas asignadas, cuando ingreso al módulo, entonces veo la lista de repartidores con sus rutas | Lista visible correctamente | [✔] |
+| CP-02 | Mostrar ruta en mapa | Dado un repartidor con ruta asignada, cuando lo selecciono, entonces se visualiza su ruta en el mapa | Ruta dibujada correctamente | [✔] |
+| CP-03 | Visualización sin repartidores con ruta asignada | Dado que no hay repartidores con rutas asignadas, cuando accedo al módulo, entonces se muestra mensaje informativo | Mensaje de “no hay rutas asignadas” | [✔] |
 
 **HU-07**  
 Como logístico quiero que el sistema distribuya los puntos de entrega entre los repartidores disponibles para balancear la carga de trabajo.

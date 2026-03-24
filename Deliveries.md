@@ -512,13 +512,13 @@ Como usuario del sistema quiero visualizar un mapa interactivo de la ciudad para
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Carga inicial del mapa | Dado que ingreso al sistema, cuando se carga la aplicación, entonces el mapa se muestra automáticamente | Mapa visible en pantalla | [ ] |
-| CP-02 | Visualización de mapa interactivo | Dado el mapa cargado, cuando interactúo (zoom, mover), entonces responde correctamente | Interacción fluida | [ ] |
-| CP-03 | Centrado en zona de operación | Dado que el mapa carga, cuando inicia, entonces se centra en la zona definida | Ubicación correcta | [ ] |
-| CP-04 | Carga correcta en distintos dispositivos | Dado diferentes dispositivos (PC, móvil), cuando abro la app, entonces el mapa se adapta correctamente | Visualización responsive | [ ] |
-| CP-05 | Manejo de error de carga | Dado un fallo en la API de mapas, cuando intento cargar el mapa, entonces se muestra un mensaje de error | Error controlado | [ ] |
-| CP-06 | Preprocesamiento del mapa | Dado el inicio de la aplicación, cuando se carga el mapa, entonces se ejecutan configuraciones previas correctamente | Mapa listo para uso | [ ] |
-| CP-07 | Rendimiento de carga | Dado el acceso al sistema, cuando carga el mapa, entonces el tiempo de carga es aceptable | Carga sin retrasos notables | [ ] |
+| CP-01 | Carga inicial del mapa | Dado que ingreso al sistema, cuando se carga la aplicación, entonces el mapa se muestra automáticamente | Mapa visible en pantalla | [✔] |
+| CP-02 | Visualización de mapa interactivo | Dado el mapa cargado, cuando interactúo (zoom, mover), entonces responde correctamente | Interacción fluida | [✔] |
+| CP-03 | Centrado en zona de operación | Dado que el mapa carga, cuando inicia, entonces se centra en la zona definida | Ubicación correcta | [✔] |
+| CP-04 | Carga correcta en distintos dispositivos | Dado diferentes dispositivos (PC, móvil), cuando abro la app, entonces el mapa se adapta correctamente | Visualización responsive | [✔] |
+| CP-05 | Manejo de error de carga | Dado un fallo en la API de mapas, cuando intento cargar el mapa, entonces se muestra un mensaje de error | Error controlado | [✔] |
+| CP-06 | Preprocesamiento del mapa | Dado el inicio de la aplicación, cuando se carga el mapa, entonces se ejecutan configuraciones previas correctamente | Mapa listo para uso | [✔] |
+| CP-07 | Rendimiento de carga | Dado el acceso al sistema, cuando carga el mapa, entonces el tiempo de carga es aceptable | Carga sin retrasos notables | [✔] |
 
 **HU-02**  
 Como logístico quiero visualizar los pedidos como marcadores en el mapa para identificar sus ubicaciones de entrega.
@@ -635,6 +635,10 @@ Como sistema quiero guardar los puntos que componen cada ruta para mantener traz
 | CP-07 | Asociación correcta ruta-puntos | Dado múltiples rutas, cuando guardo puntos, entonces cada punto pertenece a su ruta correspondiente | Relación correcta | [ ] |
 
 * **Ejecución de Pruebas y Reporte de Errores**
+
+### HU-01 
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d5ad2a3f-8934-474d-811d-a1e7cfbe2e9a" />
 
 ### HU-04 CRUD Repartidores – Evidencia
 ![hu4](https://github.com/user-attachments/assets/9b45bafd-87ce-43a5-bc73-c92eccfca114)

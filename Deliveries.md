@@ -525,29 +525,29 @@ Como logístico quiero visualizar los pedidos como marcadores en el mapa para id
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Visualizar marcadores de pedidos | Dado que existen pedidos, cuando cargo el mapa, entonces se muestran como marcadores | Marcadores visibles en el mapa | [ ] |
-| CP-02 | Marcadores con direcciones válidas | Dadas direcciones válidas, cuando se renderizan, entonces los marcadores se ubican correctamente | Ubicación correcta | [ ] |
-| CP-03 | Diferenciación visual de pedidos | Dado múltiples pedidos, cuando se muestran, entonces se diferencian visualmente (iconos/colores) | Marcadores diferenciados | [ ] |
-| CP-04 | Manejo de direcciones inválidas | Dada una dirección inválida, cuando se intenta mostrar, entonces se maneja el error | Marcador no mostrado o error controlado | [ ] |
-| CP-05 | Actualización dinámica de marcadores | Dado un cambio en pedidos, cuando se actualiza el mapa, entonces los marcadores se refrescan | Datos actualizados | [ ] |
-| CP-06 | Interacción con marcadores | Dado un marcador, cuando hago clic, entonces muestra información del pedido | Información visible | [ ] |
-| CP-07 | Rendimiento con múltiples pedidos | Dado un alto número de pedidos, cuando se cargan, entonces el mapa responde correctamente | Sin degradación notable | [ ] |
+| CP-01 | Visualizar marcadores de pedidos | Dado que existen pedidos, cuando cargo el mapa, entonces se muestran como marcadores | Marcadores visibles en el mapa | [✔] |
+| CP-02 | Marcadores con direcciones válidas | Dadas direcciones válidas, cuando se renderizan, entonces los marcadores se ubican correctamente | Ubicación correcta | [✔] |
+| CP-03 | Diferenciación visual de pedidos | Dado múltiples pedidos, cuando se muestran, entonces se diferencian visualmente (iconos/colores) | Marcadores diferenciados | [✔] |
+| CP-04 | Manejo de direcciones inválidas | Dada una dirección inválida, cuando se intenta mostrar, entonces se maneja el error | Marcador no mostrado o error controlado | [✔] |
+| CP-05 | Actualización dinámica de marcadores | Dado un cambio en pedidos, cuando se actualiza el mapa, entonces los marcadores se refrescan | Datos actualizados | [✔] |
+| CP-06 | Interacción con marcadores | Dado un marcador, cuando hago clic, entonces muestra información del pedido | Información visible | [✔] |
+| CP-07 | Rendimiento con múltiples pedidos | Dado un alto número de pedidos, cuando se cargan, entonces el mapa responde correctamente | Sin degradación notable | [✔] |
 
 **HU-03**  
 Como logístico quiero agregar y modificar puntos de entrega con la información necesaria para planificar correctamente las rutas de distribución.
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Crear punto de entrega válido | Dado datos completos (dirección y pedido), cuando registro un punto, entonces se guarda correctamente | Punto creado en BD | [ ] |
-| CP-02 | Crear punto con datos incompletos | Dado datos faltantes, cuando intento registrar, entonces se rechaza | Error de validación | [ ] |
-| CP-03 | Editar punto de entrega | Dado un punto existente, cuando modifico sus datos, entonces se actualiza correctamente | Datos actualizados | [ ] |
-| CP-04 | Persistencia tras edición | Dado un punto editado, cuando consulto la BD, entonces los cambios se reflejan | Datos consistentes | [ ] |
-| CP-05 | Conversión de dirección a coordenadas | Dada una dirección válida, cuando se procesa, entonces se convierte a coordenadas | Coordenadas generadas | [ ] |
-| CP-06 | Validar formato de coordenadas | Dadas coordenadas generadas, cuando se almacenan, entonces cumplen formato unificado | Formato correcto | [ ] |
-| CP-07 | Manejo de coordenadas inválidas | Dada una dirección inválida, cuando se procesa, entonces se detecta el error | Error controlado | [ ] |
-| CP-08 | Agrupación de puntos | Dado un conjunto de puntos, cuando se agrupan, entonces se organizan por zona/proximidad | Agrupación correcta | [ ] |
-| CP-09 | Integración con generación de rutas | Dado puntos válidos, cuando se envían al algoritmo, entonces se procesan correctamente | Datos listos para rutas | [ ] |
-| CP-10 | Edición refleja en rutas | Dado un punto modificado, cuando se recalculan rutas, entonces se actualiza la planificación | Rutas actualizadas | [ ] |
+| CP-01 | Crear punto de entrega válido | Dado datos completos (dirección y pedido), cuando registro un punto, entonces se guarda correctamente | Punto creado en BD | [✔] |
+| CP-02 | Crear punto con datos incompletos | Dado datos faltantes, cuando intento registrar, entonces se rechaza | Error de validación | [✔] |
+| CP-03 | Editar punto de entrega | Dado un punto existente, cuando modifico sus datos, entonces se actualiza correctamente | Datos actualizados | [✔] |
+| CP-04 | Persistencia tras edición | Dado un punto editado, cuando consulto la BD, entonces los cambios se reflejan | Datos consistentes | [✔] |
+| CP-05 | Conversión de dirección a coordenadas | Dada una dirección válida, cuando se procesa, entonces se convierte a coordenadas | Coordenadas generadas | [✔] |
+| CP-06 | Validar formato de coordenadas | Dadas coordenadas generadas, cuando se almacenan, entonces cumplen formato unificado | Formato correcto | [✔] |
+| CP-07 | Manejo de coordenadas inválidas | Dada una dirección inválida, cuando se procesa, entonces se detecta el error | Error controlado | [✔] |
+| CP-08 | Agrupación de puntos | Dado un conjunto de puntos, cuando se agrupan, entonces se organizan por zona/proximidad | Agrupación correcta | [✔] |
+| CP-09 | Integración con generación de rutas | Dado puntos válidos, cuando se envían al algoritmo, entonces se procesan correctamente | Datos listos para rutas | [✔] |
+| CP-10 | Edición refleja en rutas | Dado un punto modificado, cuando se recalculan rutas, entonces se actualiza la planificación | Rutas actualizadas | [✔] |
 
 **HU-04**  
 Como logístico quiero gestionar los repartidores del sistema (crear, eliminar y actualizar) para mantener actualizada la operación de distribución.
@@ -636,9 +636,13 @@ Como sistema quiero guardar los puntos que componen cada ruta para mantener traz
 
 * **Ejecución de Pruebas y Reporte de Errores**
 
-### HU-01 
+### HU-01 Mapa interactivo - Evidencia
 
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d5ad2a3f-8934-474d-811d-a1e7cfbe2e9a" />
+
+### HU-02 Visualización de puntos en el mapa Interactivo y HU-03 Agregar y modificar puntos de Entrega - Evidencia
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/5328f84b-b1e0-4e9d-8ea4-e2386d096107" />
 
 ### HU-04 CRUD Repartidores – Evidencia
 ![hu4](https://github.com/user-attachments/assets/9b45bafd-87ce-43a5-bc73-c92eccfca114)

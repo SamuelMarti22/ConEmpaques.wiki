@@ -642,6 +642,11 @@ Como sistema quiero guardar los puntos que componen cada ruta para mantener traz
 
 * **Ejecución de Pruebas y Reporte de Errores**
 
+### HU-04 – Gestión de Repartidores (CRUD) – Evidencia de Ejecución
+![hu4](https://github.com/user-attachments/assets/7bee5997-a0cc-43ee-8ddc-4274a97ab129)
+
+
+
 * **Conexión HUCP-Errores**
 </details>
 

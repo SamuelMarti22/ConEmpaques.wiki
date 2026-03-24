@@ -639,6 +639,13 @@ Como sistema quiero guardar los puntos que componen cada ruta para mantener traz
 
 * **Ejecución de Pruebas y Reporte de Errores**
 
+### HU-04 CRUD Repartidores – Evidencia
+![hu4](https://github.com/user-attachments/assets/9b45bafd-87ce-43a5-bc73-c92eccfca114)
+
+### HU-05 Definir horarios activos de repartidores – Evidencia
+![hu5](https://github.com/user-attachments/assets/ce6c3f52-c016-4a82-a0ef-82cc78521614)
+
+
 * **Conexión HUCP-Errores**
 </details>
 

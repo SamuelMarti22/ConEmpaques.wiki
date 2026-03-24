@@ -642,6 +642,10 @@ Como sistema quiero guardar los puntos que componen cada ruta para mantener traz
 ### HU-05 Definir horarios activos de repartidores – Evidencia
 ![hu5](https://github.com/user-attachments/assets/ce6c3f52-c016-4a82-a0ef-82cc78521614)
 
+### HU-06 Visualización de la asignación de las rutas a los repartidores – Evidencia
+![hu6](https://github.com/user-attachments/assets/2ccf3d6d-80c1-496e-98df-9e911f1c56ef)
+
+
 
 * **Conexión HUCP-Errores**
 </details>

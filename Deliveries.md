@@ -569,11 +569,8 @@ Como logístico quiero definir los horarios activos de los repartidores para con
 |----|--------|----------|--------------------|--------|
 | CP-01 | Crear horario válido | Dado un repartidor, cuando creo un horario con datos válidos, entonces se registra correctamente | Horario creado en BD | [ ] |
 | CP-02 | Crear horario solapado | Dado un repartidor con horario existente, cuando intento crear otro en la misma franja, entonces se rechaza | Error de solapamiento | [ ] |
-| CP-03 | Asignar horario activo | Dado un horario válido, cuando se marca como activo, entonces el repartidor queda disponible | Repartidor activo | [ ] |
-| CP-04 | Asignar horario inactivo | Dado un horario válido, cuando se marca como inactivo, entonces no puede recibir asignaciones | Repartidor inactivo | [ ] |
-| CP-05 | Asignación con repartidor activo | Dado un repartidor activo, cuando intento asignarle una ruta, entonces la asignación es permitida | Asignación exitosa | [ ] |
-| CP-06 | Asignación con repartidor inactivo | Dado un repartidor inactivo, cuando intento asignarle una ruta, entonces se bloquea | No se permite asignación | [ ] |
-| CP-07 | Persistencia de horario | Dado la creación de un horario, cuando consulto la base de datos, entonces los datos coinciden | Datos correctos en BD | [ ] |
+| CP-03 | Eliminación de horario | Dado un horario existente, cuando intento eliminarlo, entonces el sistema elimina el registro correctamente | Horario eliminado | [ ] |
+
 
 **HU-06**  
 Como logístico quiero visualizar la asignación de rutas a los repartidores para poder consultar qué rutas tiene cada uno y ver su recorrido en el mapa.

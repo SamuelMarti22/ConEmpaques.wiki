@@ -554,13 +554,13 @@ Como logístico quiero gestionar los repartidores del sistema (crear, eliminar y
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Crear repartidor válido | Dado datos válidos, cuando registro un repartidor, entonces se guarda correctamente | Repartidor creado en BD | [ ] |
-| CP-02 | Crear repartidor inválido | Dado datos inválidos, cuando intento registrar, entonces se rechaza | Mensaje de error | [ ] |
-| CP-03 | Actualizar repartidor | Dado un repartidor existente, cuando actualizo datos válidos, entonces se guardan cambios | Datos actualizados | [ ] |
-| CP-04 | Actualizar inválido | Dado datos inválidos, cuando intento actualizar, entonces se rechaza | Error de validación | [ ] |
-| CP-05 | Eliminar sin entregas | Dado un repartidor sin entregas, cuando elimino, entonces se elimina | Eliminación exitosa | [ ] |
-| CP-06 | Eliminar con entregas | Dado un repartidor con entregas activas, cuando elimino, entonces se bloquea | No se elimina | [ ] |
-| CP-07 | Persistencia | Dado una operación de creación/actualización, cuando consulto BD, entonces los datos coinciden | Datos correctos | [ ] |
+| CP-01 | Crear repartidor válido | Dado datos válidos, cuando registro un repartidor, entonces se guarda correctamente | Repartidor creado en BD | [✔] |
+| CP-02 | Crear repartidor inválido | Dado datos inválidos, cuando intento registrar, entonces se rechaza | Mensaje de error | [✔] |
+| CP-03 | Actualizar repartidor | Dado un repartidor existente, cuando actualizo datos válidos, entonces se guardan cambios | Datos actualizados | [✔] |
+| CP-04 | Actualizar inválido | Dado datos inválidos, cuando intento actualizar, entonces se rechaza | Error de validación | [✔] |
+| CP-05 | Eliminar sin entregas | Dado un repartidor sin entregas, cuando elimino, entonces se elimina | Eliminación exitosa | [✔] |
+| CP-06 | Eliminar con entregas | Dado un repartidor con entregas activas, cuando elimino, entonces se bloquea | No se elimina | [✔] |
+| CP-07 | Persistencia | Dado una operación de creación/actualización, cuando consulto BD, entonces los datos coinciden | Datos correctos | [✔] |
 
 **HU-05**  
 Como logístico quiero definir los horarios activos de los repartidores para controlar su disponibilidad operativa.
@@ -641,11 +641,6 @@ Como sistema quiero guardar los puntos que componen cada ruta para mantener traz
 | CP-07 | Asociación correcta ruta-puntos | Dado múltiples rutas, cuando guardo puntos, entonces cada punto pertenece a su ruta correspondiente | Relación correcta | [ ] |
 
 * **Ejecución de Pruebas y Reporte de Errores**
-
-### HU-04 – Gestión de Repartidores (CRUD) – Evidencia de Ejecución
-![hu4](https://github.com/user-attachments/assets/7bee5997-a0cc-43ee-8ddc-4274a97ab129)
-
-
 
 * **Conexión HUCP-Errores**
 </details>

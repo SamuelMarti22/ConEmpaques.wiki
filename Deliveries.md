@@ -586,53 +586,53 @@ Como logístico quiero que el sistema distribuya los puntos de entrega entre los
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Distribución de puntos | Dado un conjunto de puntos y repartidores disponibles, cuando se ejecuta la distribución, entonces se asignan puntos a cada repartidor | Puntos distribuidos correctamente | [ ] |
-| CP-02 | Balance de carga | Dado múltiples repartidores, cuando se distribuyen los puntos, entonces ninguno queda sobrecargado | Carga equilibrada | [ ] |
-| CP-03 | Solo repartidores activos | Dado repartidores activos e inactivos, cuando se distribuye, entonces solo los activos reciben puntos | Asignación válida | [ ] |
-| CP-04 | Sin repartidores disponibles | Dado que no hay repartidores activos, cuando se intenta distribuir, entonces se maneja correctamente | Mensaje o validación | [ ] |
-| CP-05 | Distribución con pocos puntos | Dado pocos puntos y varios repartidores, cuando se distribuye, entonces se asignan de forma coherente | Distribución lógica | [ ] |
-| CP-06 | Persistencia de distribución | Dada una distribución realizada, cuando consulto la base de datos, entonces se guarda correctamente | Datos consistentes | [ ] |
-| CP-07 | Recalcular distribución | Dado cambios en puntos o repartidores, cuando se recalcula, entonces se actualiza correctamente | Nueva distribución válida | [ ] |
+| CP-01 | Distribución de puntos | Dado un conjunto de puntos y repartidores disponibles, cuando se ejecuta la distribución, entonces se asignan puntos a cada repartidor | Puntos distribuidos correctamente | [✔ ] |
+| CP-02 | Balance de carga | Dado múltiples repartidores, cuando se distribuyen los puntos, entonces ninguno queda sobrecargado | Carga equilibrada | [✔ ] |
+| CP-03 | Solo repartidores activos | Dado repartidores activos e inactivos, cuando se distribuye, entonces solo los activos reciben puntos | Asignación válida | [✔ ] |
+| CP-04 | Sin repartidores disponibles | Dado que no hay repartidores activos, cuando se intenta distribuir, entonces se maneja correctamente | Mensaje o validación | [✔ ] |
+| CP-05 | Distribución con pocos puntos | Dado pocos puntos y varios repartidores, cuando se distribuye, entonces se asignan de forma coherente | Distribución lógica | [✔ ] |
+| CP-06 | Persistencia de distribución | Dada una distribución realizada, cuando consulto la base de datos, entonces se guarda correctamente | Datos consistentes | [✔ ] |
+| CP-07 | Recalcular distribución | Dado cambios en puntos o repartidores, cuando se recalcula, entonces se actualiza correctamente | Nueva distribución válida | [✔ ] |
 
 **HU-08**  
 Como logístico quiero que el sistema genere rutas optimizadas para cada repartidor para reducir la distancia recorrida.
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Generación de rutas | Dado un conjunto de puntos y repartidores, cuando ejecuto el algoritmo, entonces se genera una ruta por repartidor | Rutas generadas | [ ] |
-| CP-02 | Minimización de distancia | Dado múltiples rutas posibles, cuando se optimiza, entonces se selecciona la de menor distancia | Distancia reducida | [ ] |
-| CP-03 | Rutas por repartidor | Dado varios repartidores asignados, cuando se generan rutas, entonces cada uno tiene su propia ruta | Una ruta por repartidor | [ ] |
-| CP-04 | Generación con múltiples puntos | Dado múltiples puntos de entrega, cuando se genera la ruta, entonces incluye todos los puntos | Ruta completa | [ ] |
-| CP-05 | Sin puntos de entrega | Dado que no hay puntos, cuando se genera la ruta, entonces se maneja correctamente | Mensaje o validación | [ ] |
-| CP-06 | Consistencia de rutas | Dado rutas generadas, cuando se consultan, entonces los puntos coinciden con la asignación | Datos consistentes | [ ] |
-| CP-07 | Rendimiento del algoritmo | Dado un alto número de puntos, cuando se ejecuta, entonces responde en tiempo aceptable | Tiempo adecuado | [ ] |
-| CP-08 | Reoptimización | Dado cambios en puntos o repartidores, cuando se recalcula, entonces se actualizan las rutas | Nuevas rutas optimizadas | [ ] |
+| CP-01 | Generación de rutas | Dado un conjunto de puntos y repartidores, cuando ejecuto el algoritmo, entonces se genera una ruta por repartidor | Rutas generadas | [✔ ] |
+| CP-02 | Minimización de distancia | Dado múltiples rutas posibles, cuando se optimiza, entonces se selecciona la de menor distancia | Distancia reducida | [✔ ] |
+| CP-03 | Rutas por repartidor | Dado varios repartidores asignados, cuando se generan rutas, entonces cada uno tiene su propia ruta | Una ruta por repartidor | [✔ ] |
+| CP-04 | Generación con múltiples puntos | Dado múltiples puntos de entrega, cuando se genera la ruta, entonces incluye todos los puntos | Ruta completa | [✔ ] |
+| CP-05 | Sin puntos de entrega | Dado que no hay puntos, cuando se genera la ruta, entonces se maneja correctamente | Mensaje o validación | [✔ ] |
+| CP-06 | Consistencia de rutas | Dado rutas generadas, cuando se consultan, entonces los puntos coinciden con la asignación | Datos consistentes | [✔ ] |
+| CP-07 | Rendimiento del algoritmo | Dado un alto número de puntos, cuando se ejecuta, entonces responde en tiempo aceptable | Tiempo adecuado | [ ✔] |
+| CP-08 | Reoptimización | Dado cambios en puntos o repartidores, cuando se recalcula, entonces se actualizan las rutas | Nuevas rutas optimizadas | [✔ ] |
 
 **HU-09**  
 Como logístico quiero que el sistema asigne automáticamente una ruta a cada repartidor para organizar la distribución.
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Asignar ruta a repartidor | Dada una ruta generada y un repartidor disponible, cuando se asigna, entonces queda asociada correctamente | Ruta asignada al repartidor | [ ] |
-| CP-02 | Persistencia de asignación | Dada una asignación realizada, cuando consulto la base de datos, entonces se registra correctamente | Datos consistentes en BD | [ ] |
-| CP-03 | Repartidor con ruta activa | Dado un repartidor con ruta activa, cuando intento asignar otra, entonces se bloquea | No se permite nueva asignación | [ ] |
-| CP-04 | Asignación múltiple a diferentes repartidores | Dadas varias rutas y repartidores, cuando se asignan, entonces cada uno recibe solo una ruta | Asignación correcta | [ ] |
-| CP-05 | Asignación sin repartidor disponible | Dado que no hay repartidores disponibles, cuando intento asignar, entonces se maneja correctamente | Mensaje o validación | [ ] |
-| CP-06 | Integridad ruta-repartidor | Dada una asignación, cuando se consulta, entonces la relación es correcta | Relación válida | [ ] |
-| CP-07 | Reasignación de ruta | Dada una ruta asignada, cuando se cambia de repartidor, entonces se actualiza correctamente | Nueva asignación válida | [ ] |
+| CP-01 | Asignar ruta a repartidor | Dada una ruta generada y un repartidor disponible, cuando se asigna, entonces queda asociada correctamente | Ruta asignada al repartidor | [✔ ] |
+| CP-02 | Persistencia de asignación | Dada una asignación realizada, cuando consulto la base de datos, entonces se registra correctamente | Datos consistentes en BD | [✔ ] |
+| CP-03 | Repartidor con ruta activa | Dado un repartidor con ruta activa, cuando intento asignar otra, entonces se bloquea | No se permite nueva asignación | [✔ ] |
+| CP-04 | Asignación múltiple a diferentes repartidores | Dadas varias rutas y repartidores, cuando se asignan, entonces cada uno recibe solo una ruta | Asignación correcta | [✔ ] |
+| CP-05 | Asignación sin repartidor disponible | Dado que no hay repartidores disponibles, cuando intento asignar, entonces se maneja correctamente | Mensaje o validación | [✔ ] |
+| CP-06 | Integridad ruta-repartidor | Dada una asignación, cuando se consulta, entonces la relación es correcta | Relación válida | [✔ ] |
+| CP-07 | Reasignación de ruta | Dada una ruta asignada, cuando se cambia de repartidor, entonces se actualiza correctamente | Nueva asignación válida | [✔ ] |
 
 **HU-10**  
 Como sistema quiero guardar los puntos que componen cada ruta para mantener trazabilidad de la distribución.
 
 | ID | Nombre | Escenario | Resultado Esperado | Estado |
 |----|--------|----------|--------------------|--------|
-| CP-01 | Guardar puntos de ruta | Dada una ruta generada, cuando se almacenan sus puntos, entonces quedan registrados en la base de datos | Puntos guardados correctamente | [ ] |
-| CP-02 | Guardar múltiples puntos | Dada una ruta con varios puntos, cuando se guardan, entonces todos quedan asociados a la ruta | Todos los puntos persistidos | [ ] |
-| CP-03 | Validar orden de puntos | Dada una ruta con secuencia definida, cuando se almacenan los puntos, entonces se conserva el orden | Orden correcto en BD | [ ] |
-| CP-04 | Recuperar puntos ordenados | Dada una ruta almacenada, cuando consulto sus puntos, entonces se devuelven en el orden correcto | Puntos ordenados | [ ] |
-| CP-05 | Ruta sin puntos | Dada una ruta vacía, cuando intento guardarla, entonces el sistema lo maneja correctamente | Mensaje o validación | [ ] |
-| CP-06 | Persistencia en base de datos | Dada una ruta con puntos guardados, cuando consulto la BD, entonces los datos coinciden | Datos consistentes | [ ] |
-| CP-07 | Asociación correcta ruta-puntos | Dado múltiples rutas, cuando guardo puntos, entonces cada punto pertenece a su ruta correspondiente | Relación correcta | [ ] |
+| CP-01 | Guardar puntos de ruta | Dada una ruta generada, cuando se almacenan sus puntos, entonces quedan registrados en la base de datos | Puntos guardados correctamente | [✔ ] |
+| CP-02 | Guardar múltiples puntos | Dada una ruta con varios puntos, cuando se guardan, entonces todos quedan asociados a la ruta | Todos los puntos persistidos | [✔ ] |
+| CP-03 | Validar orden de puntos | Dada una ruta con secuencia definida, cuando se almacenan los puntos, entonces se conserva el orden | Orden correcto en BD | [✔ ] |
+| CP-04 | Recuperar puntos ordenados | Dada una ruta almacenada, cuando consulto sus puntos, entonces se devuelven en el orden correcto | Puntos ordenados | [✔ ] |
+| CP-05 | Ruta sin puntos | Dada una ruta vacía, cuando intento guardarla, entonces el sistema lo maneja correctamente | Mensaje o validación | [✔ ] |
+| CP-06 | Persistencia en base de datos | Dada una ruta con puntos guardados, cuando consulto la BD, entonces los datos coinciden | Datos consistentes | [✔ ] |
+| CP-07 | Asociación correcta ruta-puntos | Dado múltiples rutas, cuando guardo puntos, entonces cada punto pertenece a su ruta correspondiente | Relación correcta | [✔ ] |
 
 * **Ejecución de Pruebas y Reporte de Errores**
 

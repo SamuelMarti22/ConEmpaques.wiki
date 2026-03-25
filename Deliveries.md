@@ -653,7 +653,15 @@ Como sistema quiero guardar los puntos que componen cada ruta para mantener traz
 ### HU-06 Visualización de la asignación de las rutas a los repartidores – Evidencia
 ![hu6](https://github.com/user-attachments/assets/2ccf3d6d-80c1-496e-98df-9e911f1c56ef)
 
+### HU-07 Distribución puntos de entrega y HU-08 Generación de rutas  – Evidencia
+Link a los videos de las pruebas:
+- Insuficiencia de capacidad de los repartidores: https://drive.google.com/file/d/1d52yM2UE5lwpZ_URobZ9TeP_yN-oDJ-k/view?usp=sharing
+- Puntos no asignados: https://drive.google.com/file/d/1mzt-3cu6tUgnkiWKEtoiCLY93JCu25aJ/view?usp=sharing
+- Repartidores no asignados: https://drive.google.com/file/d/1ZmUa847307Nr3UNPlRP8H9f4rnYPvnOG/view?usp=sharing
 
+### HU-09 Asignacion de rutas a los repartidores y HU-10 Guardado de puntos de una ruta
+Link al video de prueba.
+- Latencia a mayores puntos y guardado de puntos: https://drive.google.com/file/d/10-Y1_EUYn-4BBTg-F5QeHuDr6-qoKVl6/view?usp=sharing
 
 * **Conexión HUCP-Errores**
 </details>

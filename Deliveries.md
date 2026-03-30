@@ -687,6 +687,12 @@ Archivos | camelCase
 
 * **Análisis estático de código**
 
+Para garantizar la calidad y consistencia del código, en este proyecto utilizamos **SLint** como herramienta de análisis estático.
+
+SLint permite identificar errores potenciales, problemas de estilo y malas prácticas antes de ejecutar la aplicación, ayudando a mantener un código más limpio, legible y mantenible.
+
+Su uso se integra dentro del flujo de desarrollo, permitiendo validar automáticamente el código y asegurar que cumpla con los estándares definidos por el equipo.
+
 </details>
 
 </details>

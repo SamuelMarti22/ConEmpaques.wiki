@@ -689,9 +689,10 @@ Archivos | camelCase
 
 Para garantizar la calidad, seguridad y consistencia del código, en este proyecto utilizamos **ESLint** como herramienta de análisis estático.
 
-Antes de subir cambios a la rama `develop`, se ejecuta ESLint para detectar errores potenciales, problemas de estilo y posibles vulnerabilidades. Esto permite corregir fallos de forma anticipada y mantener un código limpio y mantenible.
+ESLint se configura y utiliza durante el proceso de desarrollo, especialmente antes de subir cambios a la rama `develop`, con el fin de detectar errores potenciales, problemas de estilo y malas prácticas.
 
-Cabe destacar que este proceso se realiza en etapas previas al despliegue, ya que no se promueve código a producción sin haber pasado por estas validaciones, minimizando riesgos y asegurando el cumplimiento de buenas prácticas de desarrollo.
+Es importante tener en cuenta que ESLint es una herramienta de desarrollo, por lo que no se incluye ni se despliega en producción. Esto se debe a que no es necesaria en tiempo de ejecución y su inclusión podría representar riesgos innecesarios o exponer vulnerabilidades. Por ello, su uso se limita al entorno de desarrollo y validación previa del código.
+
 </details>
 
 </details>

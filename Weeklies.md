@@ -93,7 +93,7 @@ This week we shared our code progress and how we can collaborate on our already 
 <summary>Reuniones del Sprint 2</summary>
 <details>
 <summary>Weekly 8: April 8</summary>
-In this first meeting of Sprint 1, we were able to showcase the progress each of us had made. Almost all of it was related to researching the technologies and algorithms needed to address our problem.
+In this meeting we focused on discussing the progress of the functionalities we had.
 
 | Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -105,7 +105,7 @@ In this first meeting of Sprint 1, we were able to showcase the progress each of
 <details>
 <summary>Weekly 9: April 15</summary>
 
-This week we were able to share the results of our research and begin developing our application
+For this occasion, we had finished our functionalities and started testing, in addition to completing the deliverable.
 
 | Member| What work did you complete last week?| Are you facing any problems or issues?| What have you planned for this week?|
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|

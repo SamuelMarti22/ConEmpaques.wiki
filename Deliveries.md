@@ -2,7 +2,7 @@ In this section we will be assembling the different deliverables from the differ
 
 - [Sprint 0](#sprint-0)
 - [Sprint 1](#sprint-1)
-- Sprint 2
+- [Sprint 2](#sprint-2)
 - Sprint 3
 
 ---

@@ -696,3 +696,199 @@ Es importante tener en cuenta que ESLint es una herramienta de desarrollo, por l
 </details>
 
 </details>
+
+---
+
+<details>
+<summary> Sprint 2 </summary>
+
+# Sprint 2
+
+✔ Producto Software con la funcionalidad comprometida para el Sprint 2.
+
+✔ Actualización de los documentos de las entregas pasadas (solo si se considera necesario).
+
+✔ Backlog al día (¡Es necesario cerrar los Sprints!).
+
+✔ Evidencias de las ceremonias.
+
+✔ Segunda versión del Caso de Negocio.
+
+✔ Casos de Prueba diseñados y ejecutados para el Sprint 2.
+
+✔ Pruebas Automáticas de Software.
+
+✔ Protocolo para las Pruebas de Usabilidad.
+
+✔ Sustentación (hay sustentación para los clientes y para los profesores).
+
+---
+
+## Segunda versión del Caso de Negocio
+<details>
+<summary>Ver Contenido </summary>
+
+<details>
+<summary> <b>Sección 4: Finanzas</b> </summary>
+
+* **Presupuesto Pre-Operación**
+
+| Rubro | Unidad | Costo Unitario | Cantidad | Subtotal |
+|------|--------|----------------|----------|----------|
+| | | | | |
+| | | | | |
+| | | | | |
+| **TOTAL** | | | | |
+
+* **Presupuesto de la Operación**
+
+**Costos Fijos**
+
+| Rubro | Valor mensual |
+|------|---------------|
+| | |
+| | |
+| | |
+
+**Costos Variables**
+
+| Rubro | Valor por unidad o cliente |
+|------|-----------------------------|
+| | |
+| | |
+| | |
+
+</details>
+
+<details>
+<summary> <b>Sección 5: Riesgos</b> </summary>
+
+* **Inventario de Riesgos**
+
+| Código | Riesgo | Descripción |
+|--------|--------|-------------|
+| R1 | | |
+| R2 | | |
+| R3 | | |
+
+* **Matriz de Probabilidad e Impacto**
+
+(Agregar matriz o imagen correspondiente)
+
+* **Matriz RACI**
+
+| Actividad | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholders |
+|----------|--------------------|-------------------|----------------|--------------|
+| Identificar riesgos | | | | |
+| Analizar riesgos | | | | |
+| Mitigar riesgos | | | | |
+
+* **Estrategias de Mitigación**
+
+| Riesgo | Estrategia |
+|--------|-----------|
+| R1 | |
+| R2 | |
+| R3 | |
+
+</details>
+
+</details>
+
+---
+
+## Diseño de casos de Pruebas Funcionales
+
+<details>
+<summary>Ver Contenido </summary>
+
+<!-- Aquí van las nuevas HU del Sprint 2 -->
+
+**HU-XX**  
+Como ______ quiero ______ para ______.
+
+| ID | Nombre | Escenario | Resultado Esperado | Estado |
+|----|--------|----------|--------------------|--------|
+| CP-01 | | | | [ ] |
+| CP-02 | | | | [ ] |
+| CP-03 | | | | [ ] |
+
+---
+
+### Evidencias
+
+(Aquí van imágenes, links a videos, etc.)
+
+---
+
+### Conexión HU-CP-Errores
+
+(Aquí puedes documentar relación o dejarlo si lo usas después)
+
+</details>
+
+---
+
+## Pruebas Automáticas de Software
+
+<details>
+<summary> Ver Contenido </summary>
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| | | |
+| | | |
+| | | |
+
+---
+
+### Herramientas utilizadas
+
+- 
+
+---
+
+### Estrategia de pruebas
+
+- 
+
+---
+
+### Cobertura (Coverage)
+
+- 
+
+</details>
+
+---
+
+## Protocolo Pruebas de Usabilidad
+
+<details>
+<summary> Ver Contenido </summary>
+
+### Tareas
+
+- 
+- 
+- 
+
+---
+
+### Hipótesis y Preguntas
+
+- 
+- 
+- 
+
+---
+
+### Métricas de Evaluación
+
+- 
+- 
+- 
+
+</details>
+
+</details>

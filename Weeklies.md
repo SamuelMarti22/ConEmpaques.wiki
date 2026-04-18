@@ -85,3 +85,33 @@ This week we shared our code progress and how we can collaborate on our already 
 | **Samuel Martínez Arteaga**| This week I managed to capture and illustrate the delivery points on the interactive map, creating the visual part and exposing those points to the backend.| There were no problems with the implementation. | This week I'm going to get a little ahead on the work for Delivery 1.
 </details>
 </details>
+
+---
+
+# Sprint 2
+<details>
+<summary>Reuniones del Sprint 2</summary>
+<details>
+<summary>Weekly 8: April 8</summary>
+In this first meeting of Sprint 1, we were able to showcase the progress each of us had made. Almost all of it was related to researching the technologies and algorithms needed to address our problem.
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| Last week, I focused on understanding the project requirements and defining how the system would be structured using the MVC architecture. | No major issues so far, only some minor clarifications about requirements.| I plan to start implementing the base structure of the system and begin working on the delivery drivers module.|
+| **Laura Andrea Castrillón Fajardo**| I researched technologies that would allow us to assign delivery routes to the drivers.| No major issues so far, only some minor clarifications about requirements.| I hope to have defined the tools we will use for distributions points.
+| **Samuel Martínez Arteaga**| I was able to make progress with the research into the different technologies we need for the management of the interactive map.| There are no problems with the investigation. | I hope to have defined the tools we will use in the interactive map.
+
+</details>
+<details>
+<summary>Weekly 9: April 15</summary>
+
+This week we were able to share the results of our research and begin developing our application
+
+| Member| What work did you complete last week?| Are you facing any problems or issues?| What have you planned for this week?|
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| Last week, I started developing the delivery drivers module, including the creation of new drivers and initial work on update and delete functionalities. | No major issues, just ensuring proper organization following the MVC pattern.| I plan to complete the CRUD operations and add validations for business rules.|
+| **Laura Andrea Castrillón Fajardo**| I started developing the microservice to distribute the points.|I had to gain a solid understanding of the structure of a microservice in order to know how to develop it.| I plan to have the entire microservice architecture ready.
+| **Samuel Martínez Arteaga**| We finally decided that the tool for visualizing the map would be MapBox, and I researched its documentation to learn how to use it.| The MapBox tool is quite extensive with many features, however I have been able to learn its main operation. | This week I plan to begin implementing the interactive map using MapBox.
+
+</details>
+</details>

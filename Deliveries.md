@@ -1325,6 +1325,81 @@ Revise una ruta generada e identifique el orden en que se realizarán las entreg
 <details>
 <summary> E5 Supervisión de rutas </summary>
 
+## Muestra
+
+- usuarios logísticos
+
+---
+
+### Hipótesis #1: Comprensión integral de rutas y estado de entregas
+
+Si el sistema muestra las rutas en el mapa junto con el estado de cada punto (pendiente, en proceso, entregado) de forma clara y diferenciada, entonces los usuarios podrán comprender tanto el recorrido como el avance de la operación en tiempo real sin confusión.
+
+#### Preguntas previas
+1. ¿Cómo suele hacer seguimiento al progreso de una ruta?
+2. ¿Qué necesita ver en un mapa para entender tanto el recorrido como el estado de las entregas?
+
+#### Tarea #1
+**Escenario:**
+Desea supervisar una ruta en ejecución para entender tanto su recorrido como su avance.
+
+**Instrucción:**
+Observe una ruta en el mapa e identifique:
+- punto de inicio y fin  
+- recorrido general  
+- estado de los puntos de entrega  
+
+#### Preguntas durante
+1. ¿Puede identificar fácilmente el inicio y fin de la ruta?
+2. ¿Entiende el recorrido sin dificultad?
+3. ¿Puede diferenciar claramente el estado de cada punto?
+4. ¿Siente que tiene suficiente información para entender el progreso?
+
+#### Preguntas posteriores
+1. ¿Le resultó fácil entender tanto la ruta como su estado?
+2. ¿Qué le generó más dificultad: el recorrido o los estados?
+3. ¿Qué mejoraría de la visualización?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente recorrido y estados.
+- **Eficiencia:** Comprensión lograda en menos de 25 segundos.
+- **Satisfacción:** 80% consideran clara la visualización y útil para supervisión.
+
+---
+
+### Hipótesis #2: Consulta de historial de rutas con contexto operativo
+
+Si el sistema permite visualizar rutas históricas incluyendo información relevante como repartidor asignado y puntos de entrega, entonces los usuarios podrán analizar operaciones pasadas y entender cómo se ejecutaron sin perder contexto.
+
+#### Preguntas previas
+1. ¿En qué situaciones necesita revisar rutas anteriores?
+2. ¿Qué información considera importante al analizar una ruta pasada?
+
+#### Tarea #2
+**Escenario:**
+Desea revisar una operación pasada para entender cómo se ejecutó una ruta.
+
+**Instrucción:**
+Acceda al historial de rutas y analice una ruta específica, identificando:
+- repartidor asignado  
+- puntos de entrega  
+- recorrido general  
+
+#### Preguntas durante
+1. ¿Puede identificar fácilmente el repartidor de la ruta?
+2. ¿Entiende qué pedidos estaban incluidos?
+3. ¿Le resulta claro el contexto general de la operación?
+
+#### Preguntas posteriores
+1. ¿Le resultó útil la información mostrada para entender la ruta?
+2. ¿Sintió que faltaba información relevante?
+3. ¿Usaría esta funcionalidad para tomar decisiones o análisis?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente repartidor y pedidos de la ruta.
+- **Eficiencia:** Análisis realizado en menos de 30 segundos.
+- **Satisfacción:** 80% consideran útil la funcionalidad para revisión operativa.
+
 </details>
 
 <details>

@@ -1425,6 +1425,44 @@ Acceda al historial de rutas y analice una ruta específica, identificando:
 <details>
 <summary> E10 Autenticación y control de acceso </summary>
 
+## Muestra
+
+- usuarios del sistema
+
+---
+
+### Hipótesis #1: Comprensión y fluidez en el acceso a la plataforma
+
+Si el sistema presenta procesos claros de registro e inicio de sesión (mensajes, validaciones y retroalimentación), entonces los usuarios podrán acceder a la plataforma sin confusión ni errores, entendiendo fácilmente qué hacer en cada paso.
+
+#### Preguntas previas
+1. ¿Qué espera ver al registrarse o iniciar sesión en una plataforma?
+2. ¿Ha tenido problemas accediendo a sistemas anteriormente?
+
+#### Tarea #1
+**Escenario:**
+Desea acceder al sistema para comenzar a usar la plataforma.
+
+**Instrucción:**
+- Regístrese como nuevo usuario.
+- Cierre sesión.
+- Inicie sesión nuevamente con sus credenciales.
+
+#### Preguntas durante
+1. ¿Tiene claro qué información debe ingresar?
+2. ¿El sistema le indica correctamente si hay errores?
+3. ¿En algún momento dudó qué hacer?
+
+#### Preguntas posteriores
+1. ¿Le resultó fácil acceder al sistema?
+2. ¿Qué parte del proceso fue más confusa?
+3. ¿Sintió que el sistema le guiaba correctamente?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios completan registro e inicio de sesión sin errores.
+- **Eficiencia:** Acceso logrado en menos de 1 minuto.
+- **Satisfacción:** 80% consideran el proceso claro y guiado.
+
 </details>
 
 </details>

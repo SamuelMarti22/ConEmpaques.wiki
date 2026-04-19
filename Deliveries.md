@@ -1156,6 +1156,8 @@ Debe asignar rutas a los repartidores disponibles para iniciar la operación del
 - **Eficiencia:** Asignaciones realizadas en menos de 2 minutos.
 - **Satisfacción:** 80% perciben que el sistema previene errores y facilita la toma de decisiones.
 
+---
+
 ### Hipótesis #3: Comprensión visual de rutas asignadas
 
 Si el sistema muestra las rutas en el mapa con diferenciación visual (colores por repartidor) y permite filtrar por repartidor, entonces los usuarios podrán entender rápidamente la distribución de entregas y validar asignaciones sin confusión.
@@ -1163,8 +1165,6 @@ Si el sistema muestra las rutas en el mapa con diferenciación visual (colores p
 #### Preguntas previas
 1. ¿Cómo suele analizar rutas en un mapa?
 2. ¿Qué le ayuda a entender múltiples rutas al mismo tiempo?
-
----
 
 #### Tarea #3
 **Escenario:**

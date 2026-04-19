@@ -1405,6 +1405,110 @@ Acceda al historial de rutas y analice una ruta específica, identificando:
 <details>
 <summary> E6 Seguimiento de pedidos en tiempo real </summary>
 
+## Muestra
+
+- logísticos 
+
+---
+
+### Hipótesis #1: Confianza del cliente en el seguimiento en tiempo real
+
+Si el sistema actualiza automáticamente el estado del pedido y su ubicación en el mapa de forma consistente y comprensible, entonces el cliente podrá confiar en la información mostrada y reducir la necesidad de buscar confirmación por otros medios.
+
+#### Preguntas previas
+1. ¿Cómo hace seguimiento normalmente a sus pedidos?
+2. ¿Qué le genera desconfianza en el seguimiento de entregas?
+3. ¿Es más fácil hacer seguimiento de pedidos por parte de otra empresa?
+
+#### Tarea #1
+**Escenario:**
+Ha realizado un pedido y desea monitorear su entrega en tiempo real.
+
+**Instrucción:**
+Acceda a "vista de entregas" y observe los cambios en estado y ubicación durante un periodo corto de tiempo.
+
+#### Preguntas durante
+1. ¿Percibe que la información se actualiza correctamente?
+2. ¿Los cambios de estado son claros?
+3. ¿La ubicación le parece coherente con el estado?
+
+#### Preguntas posteriores
+1. ¿Confía en la información mostrada en tiempo real?
+2. ¿En qué momento dudaría de la información?
+3. ¿Qué le haría sentir mayor seguridad?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente cambios de estado y ubicación.
+- **Eficiencia:** Comprensión lograda en menos de 20 segundos.
+- **Satisfacción:** 80% confían en el seguimiento sin necesidad de soporte adicional.
+
+---
+
+### Hipótesis #2: Asociación clara entre repartidor, ubicación y ruta
+
+Si el sistema muestra la ubicación del repartidor en tiempo real junto con su relación clara a una ruta activa, entonces los logísticos podrán entender rápidamente qué está ocurriendo en la operación sin ambigüedad.
+
+#### Preguntas previas
+1. ¿Qué necesita ver para entender qué está haciendo un repartidor en tiempo real?
+2. ¿Ha tenido dificultades interpretando ubicaciones en el mapas?
+
+#### Tarea #2
+**Escenario:**
+Debe supervisar a los repartidores durante la ejecución de rutas.
+
+**Instrucción:**
+Observe el mapa e identifique:
+- ubicación actual de repartidores  
+- relación con su ruta activa  
+
+#### Preguntas durante
+1. ¿Puede entender fácilmente qué repartidor corresponde a cada ruta?
+2. ¿La ubicación le parece coherente con el recorrido?
+3. ¿Algo le genera duda o ambigüedad?
+
+#### Preguntas posteriores
+1. ¿Sintió que entendía lo que estaba pasando en la operación?
+2. ¿Qué haría más clara esta relación?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente repartidor y su ruta.
+- **Eficiencia:** Interpretación lograda en menos de 25 segundos.
+- **Satisfacción:** 80% perciben claridad en la supervisión.
+
+---
+
+### Hipótesis #3: Detección de progreso y posibles retrasos en tiempo real
+
+Si el sistema refleja el avance de las rutas en tiempo real de forma clara (progreso visible y estados actualizados), entonces los logísticos podrán detectar rápidamente retrasos o situaciones atípicas y tomar decisiones oportunas.
+
+#### Preguntas previas
+1. ¿Cómo identifica actualmente si una entrega está retrasada?
+2. ¿Qué señales le indican que algo no va bien en una ruta?
+
+#### Tarea #3
+**Escenario:**
+Debe monitorear varias rutas en ejecución para detectar posibles problemas.
+
+**Instrucción:**
+Observe el progreso de las rutas e identifique:
+- rutas avanzadas  
+- rutas con poco progreso  
+- posibles retrasos  
+
+#### Preguntas durante
+1. ¿Puede identificar fácilmente qué rutas van más avanzadas?
+2. ¿Le resulta evidente si una ruta está retrasada?
+3. ¿La información le permite anticiparse a problemas?
+
+#### Preguntas posteriores
+1. ¿Sintió que podía tomar decisiones con esta información?
+2. ¿Qué le ayudaría a detectar problemas más rápido?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente el estado de progreso de rutas.
+- **Eficiencia:** Evaluación realizada en menos de 30 segundos.
+- **Satisfacción:** 80% consideran útil la información para supervisión en tiempo real.
+
 </details>
 
 <details>

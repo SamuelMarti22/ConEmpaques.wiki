@@ -1514,6 +1514,109 @@ Observe el progreso de las rutas e identifique:
 <details>
 <summary> E7 Navegación del repartidores </summary>
 
+## Muestra
+
+- repartidores (o usuarios simulando rol de repartidor)
+- Uso en dispositivos móviles
+
+---
+
+### Hipótesis #1: Comprensión rápida de la secuencia de entregas
+
+Si el sistema presenta la lista de entregas en un orden claro y resalta el siguiente punto a visitar, entonces los repartidores podrán entender rápidamente qué deben hacer a continuación sin confusión.
+
+#### Preguntas previas
+1. ¿Cómo suele organizar el orden de sus entregas?
+2. ¿Qué necesita ver para saber cuál es su siguiente parada?
+
+#### Tarea #1
+**Escenario:**
+Está iniciando su ruta y necesita saber el orden de las entregas.
+
+**Instrucción:**
+Observe la lista de entregas e identifique:
+- el orden general  
+- el siguiente punto de entrega  
+
+#### Preguntas durante
+1. ¿Puede identificar fácilmente cuál es el siguiente destino?
+2. ¿El orden de la lista le resulta claro?
+3. ¿Hay algo que le genere duda sobre la secuencia?
+
+#### Preguntas posteriores
+1. ¿Le resultó fácil entender qué debía hacer primero?
+2. ¿Qué mejoraría de la visualización de la secuencia?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente el siguiente punto.
+- **Eficiencia:** Comprensión lograda en menos de 10 segundos.
+- **Satisfacción:** 80% consideran clara la secuencia.
+
+---
+
+### Hipótesis #2: Uso efectivo del mapa en contexto móvil
+
+Si el sistema muestra la ruta optimizada en un formato adaptado a dispositivos móviles, entonces los repartidores podrán utilizar el mapa durante la entrega sin dificultad ni necesidad de herramientas externas.
+
+#### Preguntas previas
+1. ¿Qué le resulta incómodo al usar mapas en el móvil?
+
+#### Tarea #2
+**Escenario:**
+Está en ruta y necesita apoyarse en el mapa para desplazarse.
+
+**Instrucción:**
+Visualice su ruta en el mapa desde un dispositivo móvil e identifique:
+- recorrido completo  
+- puntos de entrega  
+- inicio y fin  
+
+#### Preguntas durante
+1. ¿Puede usar el mapa sin dificultad?
+2. ¿Le resulta cómodo interactuar con la pantalla?
+3. ¿Necesitaría usar otra aplicación para guiarse?
+
+#### Preguntas posteriores
+1. ¿El mapa le resulta útil durante la entrega?
+2. ¿Qué le incomodó al usarlo en el móvil?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente la ruta en el mapa.
+- **Eficiencia:** Interacción fluida sin bloqueos ni confusión.
+- **Satisfacción:** 80% consideran usable el mapa en móvil.
+
+---
+
+### Hipótesis #3: Facilidad y claridad al registrar entregas realizadas
+
+Si el sistema permite marcar pedidos como entregados de forma rápida y muestra retroalimentación inmediata, entonces los repartidores podrán actualizar el estado sin errores ni interrupciones en su flujo de trabajo.
+
+#### Preguntas previas
+1. ¿Cómo registra normalmente que una entrega fue completada?
+2. ¿Qué tan importante es que este proceso sea rápido?
+
+#### Tarea #3
+**Escenario:**
+Ha llegado a un punto de entrega y necesita marcarlo como completado.
+
+**Instrucción:**
+Marque un pedido como entregado y observe los cambios en el sistema.
+
+#### Preguntas durante
+1. ¿Le resulta fácil encontrar la opción para marcar como entregado?
+2. ¿El sistema responde inmediatamente?
+3. ¿Tiene dudas sobre si la acción se realizó correctamente?
+
+#### Preguntas posteriores
+1. ¿Sintió que el proceso fue rápido y claro?
+2. ¿Qué mejoraría de esta acción?
+3. ¿Confía en que el estado se actualizó correctamente?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios marcan correctamente un pedido como entregado.
+- **Eficiencia:** Acción realizada en menos de 20 segundos.
+- **Satisfacción:** 80% consideran el proceso rápido y claro.
+
 </details>
 
 <details>

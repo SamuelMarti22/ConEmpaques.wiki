@@ -1622,6 +1622,112 @@ Marque un pedido como entregado y observe los cambios en el sistema.
 <details>
 <summary> E8 Monitoreo de repartidores </summary>
 
+## Muestra
+
+- logísticos (supervisión)
+- clientes (seguimiento sin login)
+
+---
+
+### Hipótesis #1: Comprensión rápida del estado operativo de repartidores
+
+Si el sistema presenta el estado de cada repartidor (disponible, en entrega, inactivo) de forma clara y resumida, entonces los logísticos podrán identificar rápidamente la disponibilidad y tomar decisiones sin revisar información adicional.
+
+#### Preguntas previas
+1. ¿Cómo identifica actualmente qué repartidores están disponibles?
+2. ¿Qué información necesita ver para tomar decisiones rápidas?
+
+#### Tarea #1
+**Escenario:**
+Debe evaluar rápidamente qué repartidores están disponibles para una nueva operación.
+
+**Instrucción:**
+Observe la lista de repartidores e identifique:
+- cuáles están disponibles  
+- cuáles están en entrega  
+- cuáles están inactivos  
+
+#### Preguntas durante
+1. ¿Puede diferenciar fácilmente los estados?
+2. ¿Algún estado le genera duda?
+3. ¿Necesita revisar otra información para entender la disponibilidad?
+
+#### Preguntas posteriores
+1. ¿Le resultó fácil identificar repartidores disponibles?
+2. ¿Qué mejoraría de esta visualización?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente los estados.
+- **Eficiencia:** Interpretación lograda en menos de 10 segundos.
+- **Satisfacción:** 80% consideran clara la información.
+
+---
+
+### Hipótesis #2: Acceso al seguimiento mediante código sin fricción
+
+Si el sistema permite ingresar un código de seguimiento con validaciones claras y mensajes comprensibles, entonces los clientes podrán acceder al estado de su pedido sin necesidad de iniciar sesión y sin confusión.
+
+#### Preguntas previas
+1. ¿Ha usado códigos de seguimiento antes?
+2. ¿Qué espera que pase al ingresar un código?
+
+#### Tarea #2
+**Escenario:**
+Desea consultar el estado de su pedido sin iniciar sesión.
+
+**Instrucción:**
+Ingrese un código de seguimiento (uno válido y uno inválido) y observe el resultado.
+
+#### Preguntas durante
+1. ¿Entiende qué debe ingresar?
+2. ¿El sistema le indica claramente si el código es inválido?
+3. ¿Tiene dudas sobre lo que ocurrió?
+
+#### Preguntas posteriores
+1. ¿Le resultó fácil acceder al seguimiento?
+2. ¿El mensaje de error fue claro?
+3. ¿Qué mejoraría del proceso?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios acceden correctamente con código válido y entienden el error con código inválido.
+- **Eficiencia:** Acceso logrado en menos de 20 segundos.
+- **Satisfacción:** 80% consideran el proceso claro y sin fricción.
+
+---
+
+### Hipótesis #3: Detección de inconsistencias en el estado de pedidos
+
+Si el sistema presenta cambios de estado del pedido de forma clara y oportuna, entonces los usuarios podrán identificar rápidamente inconsistencias o retrasos en la operación.
+
+#### Preguntas previas
+1. ¿Cómo detecta normalmente si un pedido tiene problemas?
+2. ¿Qué señales le indican que algo no va bien en una entrega?
+
+#### Tarea #3
+**Escenario:**
+Está monitoreando un pedido y desea identificar si hay algún problema en su ejecución.
+
+**Instrucción:**
+Observe el estado del pedido a lo largo del tiempo e identifique:
+- cambios de estado  
+- posibles retrasos  
+- comportamientos inusuales  
+
+#### Preguntas durante
+1. ¿Puede notar fácilmente cuándo el pedido cambia de estado?
+2. ¿Detectaría si algo no avanza como debería?
+3. ¿Hay algo que le genere duda o incertidumbre?
+
+#### Preguntas posteriores
+1. ¿Sintió que podía identificar problemas con la información mostrada?
+2. ¿Qué le ayudaría a detectar inconsistencias más rápido?
+3. ¿Confía en que el sistema le alertaría de un problema?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente situaciones de retraso o inconsistencia.
+- **Eficiencia:** Detección realizada en menos de 30 segundos.
+- **Satisfacción:** 80% consideran útil la información para detectar problemas.
+
 </details>
 
 <details>

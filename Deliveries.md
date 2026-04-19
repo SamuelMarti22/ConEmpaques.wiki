@@ -867,27 +867,104 @@ Como ______ quiero ______ para ______.
 <details>
 <summary> Ver Contenido </summary>
 
-### Tareas
+<details>
+<summary> E1 Visualización del mapa </summary>
 
-- 
-- 
-- 
+## Muestra
+
+- logísticos
+- clientes 
+- repartidores 
+
+### Hipótesis #1: Interacción básica y control del mapa
+
+Si el mapa permite interacción fluida (moverse, hacer zoom y explorar) sin retrasos ni comportamientos inesperados, entonces los usuarios podrán manipularlo sin frustración ni necesidad de aprendizaje previo, manteniendo una experiencia de uso natural.
+
+#### Preguntas previas
+1. ¿Qué suele hacer normalmente cuando usa un mapa (mover, hacer zoom, buscar)?
+2. ¿Ha tenido problemas usando mapas dentro de otras aplicaciones?
+
+#### Tarea #1
+**Escenario:**
+Se encuentra revisando el mapa antes de iniciar sus actividades y desea explorar la zona de operación.
+
+**Instrucción:**
+Manipule el mapa libremente (muévalo, haga zoom y explore diferentes zonas).
+
+#### Preguntas durante
+1. ¿El mapa responde como usted esperaba?
+2. ¿Hay algo que no funcione como en otros mapas que ha usado?
+3. ¿Siente algún retraso o dificultad al interactuar?
+
+#### Preguntas posteriores
+1. ¿Le resultó natural interactuar con el mapa?
+2. ¿Encontró algo incómodo o diferente a lo esperado?
+
+#### Criterios de evaluación
+- **Eficacia:** 5 de 5 usuarios logran interactuar con el mapa (zoom y desplazamiento) sin errores.
+- **Eficiencia:** Interacciones realizadas sin pausas prolongadas ni bloqueos (>2s).
+- **Satisfacción:** 80% de usuarios perciben la interacción como fluida y familiar.
+
+### Hipótesis #2: Identificación de pedidos mediante marcadores
+
+Si los pedidos se representan como marcadores visualmente diferenciados en el mapa, entonces los usuarios podrán identificar rápidamente las ubicaciones de entrega sin errores, mejorando la eficacia en la interpretación de la información.
+
+#### Preguntas previas
+1. ¿Cómo identifica normalmente ubicaciones de entrega en un mapa?
+2. ¿Qué elementos visuales le ayudan a diferenciar puntos en un mapa?
+
+#### Tarea #2
+**Escenario:**
+Debe revisar los pedidos asignados para el día y ubicar sus puntos de entrega.
+
+**Instrucción:**
+Identifique en el mapa los pedidos disponibles y sus ubicaciones.
+
+#### Preguntas durante
+1. ¿Puede identificar fácilmente los pedidos?
+2. ¿Qué cree que representa cada marcador?
+3. ¿Hay algo confuso en los íconos o colores?
+
+#### Preguntas posteriores
+1. ¿Tuvo dificultades para distinguir los pedidos?
+2. ¿Los marcadores le parecieron claros y útiles?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente los pedidos en el mapa.
+- **Eficiencia:** 4 de 5 usuarios lo logran en menos de 15 segundos.
+- **Satisfacción:** 80% consideran los marcadores claros y comprensibles.
 
 ---
 
-### Hipótesis y Preguntas
+### Hipótesis #3: Validez y confianza en las ubicaciones
 
-- 
-- 
-- 
+Si los marcadores corresponden a direcciones válidas y precisas, entonces los usuarios confiarán en la información mostrada y podrán planificar rutas sin verificar fuentes externas, mejorando la experiencia y reduciendo fricción.
 
----
+#### Preguntas previas
+1. ¿Qué tan importante es para usted que una dirección sea precisa en un mapa?
+2. ¿Ha tenido problemas antes con direcciones incorrectas?
 
-### Métricas de Evaluación
+#### Tarea #3
+**Escenario:**
+Necesita validar que los pedidos mostrados tienen ubicaciones correctas antes de planificar su ruta.
 
-- 
-- 
-- 
+**Instrucción:**
+Revise algunos pedidos en el mapa y determine si sus ubicaciones parecen correctas.
+
+#### Preguntas durante
+1. ¿Confía en las ubicaciones que está viendo?
+2. ¿Algo le hace dudar de la precisión?
+
+#### Preguntas posteriores
+1. ¿Sintió necesidad de verificar la información en otro medio?
+2. ¿Qué le daría más confianza en las ubicaciones?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios confirman correctamente la validez de las ubicaciones.
+- **Eficiencia:** Validación realizada en menos de 20 segundos.
+- **Satisfacción:** 80% reportan confianza en los datos mostrados.
+
+</details>
 
 </details>
 

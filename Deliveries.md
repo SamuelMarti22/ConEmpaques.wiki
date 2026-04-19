@@ -1193,6 +1193,133 @@ Desea revisar cómo quedaron distribuidas las rutas entre los repartidores.
 <details>
 <summary> E4 Generación y gestión de rutas óptimas </summary>
 
+## Muestra
+
+- usuarios logísticos
+
+---
+
+### Hipótesis #1: Confianza en la distribución automática de carga
+
+Si el sistema distribuye automáticamente los puntos de entrega entre repartidores disponibles respetando su capacidad, entonces los usuarios confiarán en que la carga de trabajo está balanceada sin necesidad de ajustes manuales.
+
+#### Preguntas previas
+1. ¿Cómo distribuye actualmente los pedidos entre repartidores?
+2. ¿Qué considera una distribución “justa” o equilibrada?
+
+#### Tarea #1
+**Escenario:**
+Debe crear pedidos y con ellos generar y asignar ruta, para que el sistema distribuya múltiples puntos de entrega entre varios repartidores para iniciar la operación.
+
+**Instrucción:**
+Ejecute la funcionalidad de asignación automática de rutas entre repartidores.
+
+#### Preguntas durante
+1. ¿Percibe que algún repartidor está sobrecargado, o su ruta a seguir es excesivamente larga?
+2. ¿Algo le genera duda o desconfianza en la distribución?
+
+#### Preguntas posteriores
+1. ¿Confía en que la distribución de trabajos adecuada?
+2. ¿Sentiría necesidad de ajustarla manualmente? ¿Por qué?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente que la carga está balanceada.
+- **Eficiencia:** Evaluación realizada en menos de 30 segundos.
+- **Satisfacción:** 80% confían en la distribución automática.
+
+---
+
+### Hipótesis #2: Comprensión y validación de rutas optimizadas
+
+Si el sistema genera rutas optimizadas minimizando la distancia y mostrando claramente el recorrido, entonces los usuarios podrán entender y validar rápidamente que las rutas son eficientes sin necesidad de herramientas externas.
+
+#### Preguntas previas
+1. ¿Cómo determina actualmente si una ruta es eficiente?
+2. ¿Qué espera ver para confiar en una ruta generada automáticamente?
+
+#### Tarea #2
+**Escenario:**
+El sistema ha generado rutas automáticamente para cada repartidor.
+
+**Instrucción:**
+Revise las rutas generadas en el sistema y evalúe su eficiencia.
+
+#### Preguntas durante
+1. ¿Le resulta claro el recorrido de cada ruta?
+2. ¿Percibe que la ruta sigue un orden lógico?
+3. ¿Preferiría utilizar una ruta generada por otra aplicación?
+
+#### Preguntas posteriores
+1. ¿Confía en que la ruta minimiza la distancia?
+2. ¿Qué le ayudaría a entender mejor la optimización?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios interpretan correctamente las rutas generadas.
+- **Eficiencia:** Comprensión lograda en menos de 40 segundos.
+- **Satisfacción:** 80% consideran las rutas claras y lógicas.
+
+---
+
+### Hipótesis #3: Claridad en la asignación automática de rutas
+
+Si el sistema asigna automáticamente una ruta a cada repartidor respetando restricciones (una sola ruta activa, disponibilidad, horario), entonces los usuarios podrán entender y validar las asignaciones sin confusión ni necesidad de intervención manual.
+
+#### Preguntas previas
+1. ¿Qué problemas ha tenido al asignar rutas manualmente?
+2. ¿Qué espera de una asignación automática?
+
+#### Tarea #3
+**Escenario:**
+El sistema ha asignado automáticamente rutas a los repartidores.
+
+**Instrucción:**
+Revise las asignaciones y verifique qué ruta corresponde a cada repartidor.
+
+#### Preguntas durante
+1. ¿Puede identificar fácilmente qué ruta pertenece a cada repartidor?
+2. ¿El sistema le deja claro si hay restricciones (por ejemplo, rutas duplicadas)?
+3. ¿Hay algo que no entienda en la asignación?
+
+#### Preguntas posteriores
+1. ¿Confirma que no es posible asignarle una ruta a un repartidor con ruta ya asignada?
+2. ¿Qué mejoraría de la claridad del proceso?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente las asignaciones.
+- **Eficiencia:** Validación realizada en menos de 30 segundos.
+- **Satisfacción:** 80% perciben claridad en la asignación.
+
+---
+
+### Hipótesis #4: Comprensión de la secuencia y trazabilidad de las rutas
+
+Si el sistema muestra el orden de los puntos de entrega dentro de cada ruta de forma clara, entonces los usuarios podrán entender la secuencia de distribución y validar la lógica del recorrido sin confusión.
+
+#### Preguntas previas
+1. ¿Qué tan importante es para usted conocer el orden de las entregas?
+2. ¿Cómo valida normalmente una secuencia de ruta?
+
+#### Tarea #4
+**Escenario:**
+Debe verificar el orden de los puntos de entrega dentro de una ruta.
+
+**Instrucción:**
+Revise una ruta generada e identifique el orden en que se realizarán las entregas.
+
+#### Preguntas durante
+1. ¿Puede seguir fácilmente el orden de la ruta?
+2. ¿Le resulta claro cuál es el siguiente punto?
+3. ¿Hay algo confuso en la secuencia?
+
+#### Preguntas posteriores
+1. ¿Confía en el orden de las entregas?
+2. ¿Qué mejoraría para entender mejor la secuencia?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios identifican correctamente el orden de la ruta.
+- **Eficiencia:** Comprensión lograda en menos de 30 segundos.
+- **Satisfacción:** 80% consideran clara la secuencia de entregas.
+
 </details>
 
 <details>

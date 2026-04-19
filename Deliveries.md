@@ -876,6 +876,8 @@ Como ______ quiero ______ para ______.
 - clientes 
 - repartidores 
 
+---
+
 ### Hipótesis #1: Interacción básica y control del mapa
 
 Si el mapa permite interacción fluida (moverse, hacer zoom y explorar) sin retrasos ni comportamientos inesperados, entonces los usuarios podrán manipularlo sin frustración ni necesidad de aprendizaje previo, manteniendo una experiencia de uso natural.
@@ -904,6 +906,8 @@ Manipule el mapa libremente (muévalo, haga zoom y explore diferentes zonas).
 - **Eficacia:** 5 de 5 usuarios logran interactuar con el mapa (zoom y desplazamiento) sin errores.
 - **Eficiencia:** Interacciones realizadas sin pausas prolongadas ni bloqueos (>2s).
 - **Satisfacción:** 80% de usuarios perciben la interacción como fluida y familiar.
+
+---
 
 ### Hipótesis #2: Identificación de pedidos mediante marcadores
 
@@ -963,6 +967,261 @@ Revise algunos pedidos en el mapa y determine si sus ubicaciones parecen correct
 - **Eficacia:** 4 de 5 usuarios confirman correctamente la validez de las ubicaciones.
 - **Eficiencia:** Validación realizada en menos de 20 segundos.
 - **Satisfacción:** 80% reportan confianza en los datos mostrados.
+
+</details>
+
+<details>
+<summary> E2 Gestión logística de pedidos </summary>
+
+## Muestra
+
+- logísticos con experiencia en gestión de pedidos
+
+
+---
+
+### Hipótesis #1: Registro de puntos de entrega sin fricción
+
+Si el formulario para agregar puntos de entrega presenta los campos de manera clara y en un orden lógico, entonces los usuarios podrán registrar un punto completo sin errores ni omisiones, reduciendo el tiempo de ingreso de información.
+
+#### Preguntas previas
+1. ¿Cómo registra actualmente la información de entregas o pedidos?
+2. ¿Qué información considera indispensable al crear un punto de entrega?
+
+#### Tarea #1
+**Escenario:**
+Debe registrar un nuevo punto de entrega para un cliente.
+
+**Instrucción:**
+Agregue un punto de entrega con la siguiente información:
+- Cliente: Empresa XYZ  
+- Celular: 3001234567  
+- Dirección: (una dirección real en Colombia)  
+- Peso: 5 kg  
+- Descripción: Entrega de productos electrónicos  
+
+#### Preguntas durante
+1. ¿Hay algún campo que no entienda?
+2. ¿Duda en qué información debe ingresar en algún momento?
+3. ¿Hay algo que le haga detenerse o pensar demasiado?
+
+#### Preguntas posteriores
+1. ¿Le resultó fácil completar el formulario?
+2. ¿Qué campo le generó más dificultad?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios completan el formulario correctamente sin errores.
+- **Eficiencia:** 4 de 5 usuarios lo completan en menos de 60 segundos.
+- **Satisfacción:** 80% consideran el formulario claro y fácil de usar.
+
+---
+
+### Hipótesis #2: Búsqueda y validación de direcciones
+
+Si el sistema permite buscar direcciones en texto y las convierte automáticamente en ubicaciones válidas, entonces los usuarios podrán ingresar direcciones correctas sin necesidad de conocimientos técnicos, aumentando la confianza en los datos.
+
+#### Preguntas previas
+1. ¿Cómo suele buscar direcciones cuando usa aplicaciones como mapas?
+2. ¿Ha tenido problemas ingresando direcciones en sistemas?
+
+#### Tarea #2
+**Escenario:**
+Debe ingresar la dirección de un nuevo punto de entrega.
+
+**Instrucción:**
+Escriba una dirección real en Colombia y selecciónela desde el sistema.
+
+#### Preguntas durante
+1. ¿El sistema le sugiere direcciones útiles?
+2. ¿Está seguro de que la dirección seleccionada es correcta?
+3. ¿Algo le genera duda en este proceso?
+
+#### Preguntas posteriores
+1. ¿Confía en que la dirección quedó bien registrada?
+2. ¿Qué mejoraría del proceso de búsqueda?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios ingresan una dirección válida correctamente.
+- **Eficiencia:** 4 de 5 usuarios completan la acción en menos de 30 segundos.
+- **Satisfacción:** 80% confían en la precisión de la dirección registrada.
+
+---
+
+### Hipótesis #3: Edición de puntos de entrega sin errores
+
+Si el sistema permite editar fácilmente la información de un punto de entrega y refleja los cambios de forma inmediata, entonces los usuarios podrán corregir errores sin afectar su flujo de trabajo.
+
+#### Preguntas previas
+1. ¿Con qué frecuencia necesita modificar información de pedidos?
+2. ¿Qué tan importante es poder editar rápidamente un punto de entrega?
+
+#### Tarea #3
+**Escenario:**
+Se da cuenta de que un pedido tiene información incorrecta.
+
+**Instrucción:**
+Edite un punto de entrega existente cambiando el número de celular y la descripción.
+
+#### Preguntas durante
+1. ¿Le fue fácil encontrar la opción de editar?
+2. ¿Tiene claro qué información está modificando?
+3. ¿Algo le genera inseguridad al hacer el cambio?
+
+#### Preguntas posteriores
+1. ¿Sintió que los cambios se guardaron correctamente?
+2. ¿Qué mejoraría del proceso de edición?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios editan correctamente el punto de entrega.
+- **Eficiencia:** 4 de 5 usuarios realizan la edición en menos de 40 segundos.
+- **Satisfacción:** 80% perciben el proceso como claro y confiable.
+
+</details>
+
+<details>
+<summary> E3 Gestión de repartidores </summary>
+
+## Muestra
+
+- usuarios logísticos
+
+---
+
+### Hipótesis #1: Gestión integral y comprensible de repartidores
+
+Si el sistema presenta de forma clara y organizada toda la información relevante del repartidor (datos generales, capacidad, tipo de vehículo y restricciones operativas), entonces los usuarios podrán crear, editar y eliminar repartidores correctamente sin cometer errores que afecten la operación.
+
+#### Preguntas previas
+1. ¿Qué información considera necesaria para gestionar correctamente un repartidor?
+2. ¿Ha tenido problemas por información incompleta o incorrecta en otros sistemas?
+
+#### Tarea #1
+**Escenario:**
+Debe registrar y administrar repartidores para asegurar la operación del día.
+
+**Instrucción:**
+- Cree un nuevo repartidor ingresando todos los datos requeridos.
+- Modifique la información de un repartidor existente.
+- Intente eliminar un repartidor (uno con entregas activas y otro sin ellas).
+
+#### Preguntas durante
+1. ¿Tiene claro qué información debe ingresar?
+2. ¿Algún campo le genera duda o no entiende su propósito?
+3. ¿El sistema le explica claramente las restricciones (por ejemplo, eliminación)?
+
+#### Preguntas posteriores
+1. ¿Sintió que la información del repartidor es suficiente para operar?
+2. ¿Qué dato considera que falta o podría ser más claro?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios gestionan correctamente repartidores sin omitir datos clave.
+- **Eficiencia:** Tareas completadas en menos de 2 minutos.
+- **Satisfacción:** 80% perciben la información como clara y suficiente para la operación.
+
+--- 
+
+### Hipótesis #2: Asignación de rutas basada en disponibilidad real y restricciones operativas
+
+Si el sistema integra claramente el el horario del repartidor (activo/inactivo), junto con restricciones operativas (capacidad, asignaciones previas y estado actual), entonces los usuarios podrán asignar rutas correctamente sin cometer errores, confiando en que el sistema previene asignaciones inválidas.
+
+#### Preguntas previas
+1. ¿Cómo controla actualmente la disponibilidad de repartidores?
+2. ¿Qué factores considera al asignar rutas a repartidores?
+3. ¿Ha tenido problemas asignando tareas a personal no disponible?
+
+#### Tarea #2
+**Escenario:**
+Debe asignar rutas a los repartidores disponibles para iniciar la operación del día.
+
+**Instrucción:**
+- Asigne y modifique horarios de varios repartidores, identificando cuáles quedan activos e inactivos.
+- Asigne rutas a repartidores disponibles.
+- Intente asignar una ruta a un repartidor fuera de horario o no disponible.
+- Intente asignar múltiples rutas a un mismo repartidor.
+- Considere la capacidad del repartidor al realizar la asignación.
+
+#### Preguntas durante
+1. ¿Algo le genera duda al definir horarios?
+2. ¿Puede identificar fácilmente qué repartidores están disponibles?
+3. ¿El sistema le impide realizar asignaciones incorrectas?
+4. ¿Entiende por qué no puede asignar una ruta en ciertos casos?
+
+#### Preguntas posteriores
+1. ¿Qué haría más claro este proceso de gestión de horarios?
+2. ¿Confía en que las asignaciones realizadas son correctas?
+3. ¿El sistema le ayudó a evitar errores?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios asignan rutas respetando disponibilidad, horario y capacidad.
+- **Eficiencia:** Asignaciones realizadas en menos de 2 minutos.
+- **Satisfacción:** 80% perciben que el sistema previene errores y facilita la toma de decisiones.
+
+### Hipótesis #3: Comprensión visual de rutas asignadas
+
+Si el sistema muestra las rutas en el mapa con diferenciación visual (colores por repartidor) y permite filtrar por repartidor, entonces los usuarios podrán entender rápidamente la distribución de entregas y validar asignaciones sin confusión.
+
+#### Preguntas previas
+1. ¿Cómo suele analizar rutas en un mapa?
+2. ¿Qué le ayuda a entender múltiples rutas al mismo tiempo?
+
+---
+
+#### Tarea #3
+**Escenario:**
+Desea revisar cómo quedaron distribuidas las rutas entre los repartidores.
+
+**Instrucción:**
+- Observe todas las rutas en el mapa.
+- Seleccione un repartidor específico y analice su ruta.
+
+#### Preguntas durante
+1. ¿Puede diferenciar fácilmente las rutas?
+2. ¿Le resulta claro qué ruta pertenece a cada repartidor?
+3. ¿El filtro por repartidor le ayuda?
+
+#### Preguntas posteriores
+1. ¿Le resultó fácil entender la distribución de rutas?
+2. ¿Qué mejoraría de la visualización?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios interpretan correctamente las rutas asignadas.
+- **Eficiencia:** Comprensión lograda en menos de 30 segundos.
+- **Satisfacción:** 80% consideran clara la visualización.
+
+</details>
+
+<details>
+<summary> E4 Generación y gestión de rutas óptimas </summary>
+
+</details>
+
+<details>
+<summary> E5 Supervisión de rutas </summary>
+
+</details>
+
+<details>
+<summary> E6 Seguimiento de pedidos en tiempo real </summary>
+
+</details>
+
+<details>
+<summary> E7 Navegación del repartidores </summary>
+
+</details>
+
+<details>
+<summary> E8 Monitoreo de repartidores </summary>
+
+</details>
+
+<details>
+<summary> E9 Métricas e historial </summary>
+
+</details>
+
+<details>
+<summary> E10 Autenticación y control de acceso </summary>
 
 </details>
 

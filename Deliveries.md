@@ -1733,6 +1733,113 @@ Observe el estado del pedido a lo largo del tiempo e identifique:
 <details>
 <summary> E9 Métricas e historial </summary>
 
+## Muestra
+
+- 5 usuarios
+- 2 administradores
+- 3 logísticos con experiencia en operación
+
+---
+
+### Hipótesis #1: Comprensión y utilidad de las estadísticas generales
+
+Si el sistema presenta estadísticas agregadas de forma visual y clara, entonces los usuarios podrán interpretar rápidamente el estado general de la operación y obtener una visión global sin necesidad de analizar datos detallados.
+
+#### Preguntas previas
+1. ¿Qué indicadores revisa normalmente para entender cómo va una operación?
+2. ¿Prefiere ver datos en tablas o en gráficos? ¿Por qué?
+
+#### Tarea #1
+**Escenario:**
+Desea obtener una visión general del estado del sistema logístico.
+
+**Instrucción:**
+Observe el dashboard e identifique:
+- volumen de pedidos  
+- número de entregas  
+- estado general de la operación  
+
+#### Preguntas durante
+1. ¿Entiende qué representa cada gráfica o indicador?
+2. ¿Hay algo que le genere confusión?
+3. ¿Puede identificar rápidamente si la operación va bien o mal?
+
+#### Preguntas posteriores
+1. ¿Le resultó útil esta vista general?
+2. ¿Qué información le hizo falta?
+3. ¿Tomaría decisiones con base en esta información?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios interpretan correctamente las estadísticas.
+- **Eficiencia:** Comprensión lograda en menos de 20 segundos.
+- **Satisfacción:** 80% consideran útil la vista general.
+
+---
+
+### Hipótesis #2: Exploración eficiente del historial de entregas
+
+Si el sistema permite navegar el historial de entregas de forma organizada (por fecha, repartidor u otros filtros), entonces los usuarios podrán encontrar y analizar operaciones pasadas sin esfuerzo excesivo.
+
+#### Preguntas previas
+1. ¿Cómo suele buscar información histórica en sistemas?
+2. ¿Qué filtros considera más útiles?
+
+#### Tarea #2
+**Escenario:**
+Desea analizar una entrega pasada para entender cómo se ejecutó.
+
+**Instrucción:**
+Busque una entrega específica en el historial utilizando los filtros disponibles.
+
+#### Preguntas durante
+1. ¿Le resulta fácil encontrar la información?
+2. ¿Los filtros son claros y útiles?
+3. ¿Hay algo que le haga perder tiempo?
+
+#### Preguntas posteriores
+1. ¿Le resultó eficiente la búsqueda?
+2. ¿Qué mejoraría para encontrar información más rápido?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios encuentran correctamente una entrega.
+- **Eficiencia:** Búsqueda realizada en menos de 30 segundos.
+- **Satisfacción:** 80% consideran fácil navegar el historial.
+
+---
+
+### Hipótesis #3: Interpretación de métricas para toma de decisiones
+
+Si el sistema presenta métricas de desempeño (tiempos de entrega, rendimiento por repartidor, etc.) de forma clara y comparable, entonces los usuarios podrán identificar patrones y tomar decisiones informadas sobre la operación.
+
+#### Preguntas previas
+1. ¿Qué métricas considera más importantes en logística?
+2. ¿Ha tomado decisiones basadas en datos antes?
+
+#### Tarea #3
+**Escenario:**
+Desea evaluar el desempeño de la operación logística.
+
+**Instrucción:**
+Analice las métricas del sistema e identifique:
+- repartidores con mejor y peor desempeño  
+- tiempos de entrega  
+- posibles mejoras en la operación  
+
+#### Preguntas durante
+1. ¿Puede identificar fácilmente diferencias entre repartidores?
+2. ¿Entiende qué significan las métricas?
+3. ¿Hay algo que le genere duda?
+
+#### Preguntas posteriores
+1. ¿Le sirven estas métricas para tomar decisiones?
+2. ¿Qué información adicional necesitaría?
+3. ¿Confía en los datos mostrados?
+
+#### Criterios de evaluación
+- **Eficacia:** 4 de 5 usuarios interpretan correctamente las métricas.
+- **Eficiencia:** Análisis realizado en menos de 40 segundos.
+- **Satisfacción:** 80% consideran útil la información para decisiones.
+
 </details>
 
 <details>

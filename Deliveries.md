@@ -733,14 +733,34 @@ Es importante tener en cuenta que ESLint es una herramienta de desarrollo, por l
 
 * **Presupuesto Pre-Operación**
 
-| Rubro | Unidad | Costo Unitario | Cantidad | Subtotal |
-|------|--------|----------------|----------|----------|
-| | | | | |
-| | | | | |
-| | | | | |
-| **TOTAL** | | | | |
+#### Costos Indirectos
 
-* **Presupuesto de la Operación**
+| RUBRO                          | UNIDAD  | COSTO UNITARIO (USD) | CANTIDAD | SUBTOTAL (USD) |
+|--------------------------------|--------|----------------------|----------|----------------|
+| Equipos de desarrollo (PC)     | Único   |         810          | 3        | 2430         |
+| Internet desarrolladores       | Mensual | 15                   | 3        | 45             |
+
+#### Costos Técnicos
+
+| RUBRO                              | UNIDAD  | COSTO UNITARIO (USD) | CANTIDAD | SUBTOTAL (USD) |
+|-----------------------------------|--------|----------------------|----------|----------------|
+| Servidor AWS (EC2 + almacenamiento) | Mensual | 20                   | 1        | 20             |
+| Mantener app en play store | Mensual | 20                   | 1        | 20             |
+| API Geoencoding + search box                 | Mensual     | Free    | 500    | 0            |
+| API Geoencoding + search box                 | Mensual     | > 500    | 12    | 12            |
+| Mapbox (mapas + geojson)         | Mensual | Free                   | 50000        | 0             |
+| Mapbox (mapas + geojson)         | Mensual | > 10000                   | 10        | 10             |
+| Dominio (Hostinger)              | Anual   | 12                   | 1        | 12             |
+| Certificado SSL                  | Anual   | 0 (incluido/free)    | 1        | 0              |
+
+#### Costos Operativos
+
+| RUBRO                              | UNIDAD  | COSTO UNITARIO (USD) | CANTIDAD | SUBTOTAL (USD) |
+|-----------------------------------|--------|----------------------|----------|----------------|
+| Repartidor| Mensual | 20                   | 1        | 490             | 490
+| Datos moviles del repartidor   | Mensual     | 1    | 12    | 12            |
+| Mantenimiento app                 | Semestral     |     | 1    | 150            | 150
+
 
 **Costos Fijos**
 
@@ -834,229 +854,13 @@ Como ______ quiero ______ para ______.
 <details>
 <summary> Ver Contenido </summary>
 
-<details>
-<summary> Servidor </summary>
-
-## Gestión de horarios de repartidores
-
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
-| Consulta de horarios de un repartidor | Unitaria | Se prueba el controlador de forma aislada utilizando mocks de la base de datos, validando entradas, existencia del usuario y respuestas sin interacción real con otros módulos |
-| Manejo de errores en consulta de horarios | Unitaria | Se validan escenarios de error (id inválido, usuario inexistente, errores inesperados), asegurando robustez del controlador ante entradas incorrectas |
-| Creación de horarios | Unitaria | Se valida la lógica de negocio del controlador (formato de datos, rangos de horas, solapamientos) sin depender de servicios externos, usando mocks |
-| Reglas de negocio en creación de horarios (validaciones y solapamientos) | Unitaria | Se comprueba que las restricciones del dominio se cumplan correctamente antes de persistir datos, lo cual corresponde a lógica interna aislada |
-| Actualización de horarios | Unitaria | Se prueba la modificación de datos validando entradas, existencia del recurso y conflictos, todo de forma aislada con mocks |
-| Control de solapamientos en actualización | Unitaria | Se valida una regla crítica del negocio (no permitir traslapes) dentro del controlador sin necesidad de integración real con base de datos |
-| Eliminación de horarios | Unitaria | Se verifica la eliminación lógica mediante mocks, validando parámetros y existencia sin interacción real con la base de datos |
-| Validación de recepción de rutas por repartidor | Unitaria | Se prueba la lógica que determina si un repartidor puede recibir una ruta, evaluando múltiples condiciones (horario, disponibilidad, rutas existentes) de forma aislada |
-| Validaciones de entrada en recepción de rutas (fecha, hora, formatos) | Unitaria | Se asegura que los datos de entrada cumplan formatos correctos antes de procesar la lógica, evitando errores en ejecución |
-| Reglas de disponibilidad del repartidor (ocupado, sin horario, disponible) | Unitaria | Se validan diferentes escenarios del estado del repartidor, cubriendo completamente la lógica de decisión sin necesidad de pruebas de integración |
+| | | |
+| | | |
+| | | |
 
 ---
-
-## Gestión de repartidores
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Creación de repartidores | Unitaria | Se prueba el controlador de forma aislada utilizando mocks de Prisma, validando creación exitosa, manejo de errores y restricciones como unicidad de email |
-| Validaciones en creación de repartidores | Unitaria | Se asegura que los datos de entrada cumplan con las reglas de negocio antes de ser procesados, evitando inconsistencias en el sistema |
-| Eliminación de repartidores | Unitaria | Se valida la lógica de eliminación incluyendo reglas de negocio como la restricción de no eliminar repartidores con entregas activas, utilizando transacciones mockeadas |
-| Reglas de negocio en eliminación (entregas activas) | Unitaria | Se comprueba que el sistema respete restricciones críticas del dominio antes de eliminar datos, sin necesidad de conexión real a la base de datos |
-| Actualización de repartidores | Unitaria | Se prueba la modificación de datos validando existencia, transformación de datos (email, password) y persistencia mediante mocks |
-| Validaciones en actualización de repartidores | Unitaria | Se verifica que los campos enviados cumplan con formatos y restricciones antes de ejecutar la actualización |
-| Consulta de repartidores (listado y por id) | Unitaria | Se valida la obtención de datos desde el controlador, simulando respuestas de base de datos y verificando estados como éxito y no encontrado |
-| Manejo de errores en consulta de repartidores | Unitaria | Se cubren casos de id inválido y registros inexistentes, asegurando respuestas adecuadas del sistema |
-| Consulta de repartidores disponibles por fecha | Unitaria | Se prueba la lógica de filtrado por fecha utilizando mocks, sin depender de lógica externa ni base de datos real |
-| Validaciones de fecha en disponibilidad de repartidores | Unitaria | Se asegura que los parámetros de entrada relacionados con fechas cumplan formatos correctos, evitando errores en la lógica de negocio |
-
----
-
-## Autenticación
-
-### pruebas de Controlador
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Autenticación de usuarios logísticos | Unitaria | Se prueba el controlador de forma aislada utilizando mocks del servicio de autenticación, validando el flujo completo de login sin dependencias externas |
-| Validaciones de entrada en login logístico | Unitaria | Se asegura que los campos requeridos (email y password) estén presentes antes de procesar la solicitud, evitando errores en la lógica interna |
-| Manejo de errores en login logístico | Unitaria | Se validan diferentes escenarios de error como credenciales inválidas, usuario no encontrado y errores internos, garantizando respuestas HTTP correctas |
-| Autenticación de repartidores | Unitaria | Se valida el proceso de login específico para repartidores mediante mocks del servicio, asegurando correcta integración entre controlador y lógica de negocio |
-| Validaciones de entrada en login de repartidores | Unitaria | Se comprueba que los datos enviados cumplan con los requisitos mínimos antes de ejecutar la lógica de autenticación |
-| Manejo de errores en login de repartidores | Unitaria | Se cubren escenarios de error como credenciales incorrectas y usuarios inexistentes, asegurando robustez del sistema |
-| Autenticación de clientes por código de pedido | Unitaria | Se prueba el acceso del cliente mediante código único, validando la respuesta del sistema sin necesidad de acceso real a base de datos |
-| Validaciones de entrada en login de clientes | Unitaria | Se asegura que el código de pedido sea proporcionado antes de procesar la solicitud |
-| Manejo de errores en login de clientes | Unitaria | Se validan errores como pedido no encontrado y fallos internos del sistema, garantizando respuestas controladas |
-
-### Pruebas de servicio
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Autenticación de usuarios logísticos (servicio) | Unitaria | Se prueba la lógica del servicio de autenticación de forma aislada, simulando la base de datos con mocks y validando credenciales y respuesta esperada |
-| Validación de credenciales en login logístico | Unitaria | Se verifica que el sistema detecte contraseñas incorrectas y lance errores específicos del dominio sin depender de controladores |
-| Manejo de errores en autenticación logística | Unitaria | Se valida el lanzamiento de errores personalizados cuando el usuario no existe, asegurando control adecuado de excepciones |
-| Búsqueda de usuarios por rol en autenticación | Unitaria | Se comprueba que las consultas a base de datos incluyan filtros correctos (como rol), garantizando coherencia en la lógica de negocio |
-| Autenticación de repartidores (servicio) | Unitaria | Se prueba la lógica de autenticación específica para repartidores, validando interacción con la base de datos simulada |
-| Manejo de errores en autenticación de repartidores | Unitaria | Se asegura que el sistema responda correctamente ante usuarios inexistentes o errores de autenticación |
-| Autenticación de clientes por código de pedido (servicio) | Unitaria | Se valida la lógica que consulta datos mediante SQL directo, utilizando mocks para simular resultados sin ejecutar consultas reales |
-| Manejo de resultados de consulta en login cliente | Unitaria | Se prueban diferentes escenarios de respuesta de la base de datos (vacío, null, múltiples resultados), garantizando comportamiento correcto |
-| Validación de consulta SQL en autenticación de cliente | Unitaria | Se asegura que la consulta a base de datos se ejecute correctamente con los parámetros esperados |
-| Manejo de errores en autenticación de clientes | Unitaria | Se valida el lanzamiento de errores cuando no se encuentra información asociada al código de pedido |
-| Clases de error personalizadas | Unitaria | Se verifica que las clases de error mantengan nombres y mensajes adecuados, garantizando consistencia en el manejo de excepciones |
-
----
-
-## Enrutamiento (Routing)
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Obtención de rutas óptimas (controller) | Unitaria | Se prueba el controlador de forma aislada utilizando mocks del servicio de routing y del transformador a GeoJSON, validando el contrato HTTP sin ejecutar lógica real |
-| Manejo de errores en obtención de rutas (controller) | Unitaria | Se valida que el controlador responda con código 500 cuando el servicio de routing falla |
-| Integración con microservicio de optimización de rutas | Integración | Se prueba la comunicación con el servicio externo mediante fetch mockeado, validando construcción del request y procesamiento de la respuesta |
-| Normalización de capacidades de repartidores | Unitaria | Se verifica la transformación de datos internos al formato requerido por el microservicio (idRepartidor, capacidadRepartidor) |
-| Validación de estructura de respuesta del microservicio | Integración | Se comprueba que la respuesta contenga el formato esperado (rutas), lanzando error en caso contrario |
-| Manejo de errores HTTP del microservicio de routing | Integración | Se validan distintos escenarios de error HTTP (422, 500, 503, etc.), asegurando correcta propagación del mensaje |
-| Manejo de errores de red en routing | Integración | Se verifica el comportamiento cuando fetch falla, garantizando mensajes de error controlados |
-| Validación de reglas de negocio en generación de rutas | Unitaria | Se comprueba que se detecten escenarios inválidos como rutas vacías o capacidad insuficiente |
-| Transformación de rutas a formato GeoJSON | Unitaria | Se prueba la conversión de rutas a estructura GeoJSON (Feature/LineString) sin dependencias externas |
-| Manejo de geometría en rutas (GeoJSON) | Unitaria | Se valida el uso de coordenadas reales o valores por defecto cuando no existen datos de geometría |
-
----
-
-## Transformación y geolocalización (GeoJSON)
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Optimización de rutas (controller) | Unitaria | Se prueba el controlador de forma aislada utilizando mocks del servicio de routing y transformación a GeoJSON, validando el contrato HTTP sin ejecutar lógica real |
-| Manejo de errores en optimización de rutas (controller) | Unitaria | Se valida que el controlador responda correctamente ante fallos del servicio, garantizando códigos HTTP adecuados |
-| Integración con microservicio de optimización de rutas | Integración | Se prueba la interacción con un servicio externo mediante fetch mockeado, validando construcción de request, envío de datos y procesamiento de respuesta |
-| Normalización de datos para optimización de rutas | Unitaria | Se verifica la transformación de datos internos al formato requerido por el microservicio, asegurando consistencia en la comunicación |
-| Validación de respuestas del microservicio de routing | Integración | Se comprueba que el sistema maneje correctamente respuestas válidas, inválidas o incompletas provenientes del servicio externo |
-| Manejo de errores de red y HTTP en routing | Integración | Se validan distintos escenarios de error (fallos de red, respuestas HTTP con error, formatos incorrectos), asegurando robustez frente a dependencias externas |
-| Validación de reglas de negocio en generación de rutas | Unitaria | Se comprueba que el sistema detecte condiciones inválidas como rutas vacías o capacidad insuficiente antes de retornar resultados |
-| Transformación de rutas a formato GeoJSON | Unitaria | Se prueba la lógica de conversión de datos a formato GeoJSON sin dependencias externas, asegurando correcta serialización |
-| Manejo de geometría en rutas (GeoJSON) | Unitaria | Se valida el comportamiento ante rutas con y sin coordenadas, incluyendo valores por defecto para garantizar consistencia de salida |
-
-## Gestión de rutas (CRUD y lógica de negocio)
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Listado de rutas (controller) | Unitaria | Se prueba el controlador de forma aislada mockeando el service, validando respuesta HTTP y estructura `{ rutasGuardadas }` |
-| Manejo de errores en listado de rutas (controller) | Unitaria | Se valida que el controlador capture errores del service y responda con código 500 y mensaje adecuado |
-| Validación de datos al guardar rutas (controller) | Unitaria | Se comprueba que el controlador rechace requests incompletos o con formato inválido (fecha, hora, rutas vacías, etc.) |
-| Manejo de conflictos al guardar rutas (controller) | Unitaria | Se valida que errores de negocio como repartidores duplicados o ya asignados se traduzcan a códigos HTTP correctos (409) |
-| Eliminación de rutas (controller) | Unitaria | Se verifica validación de parámetros y correcta delegación al service con respuesta HTTP esperada |
-| Consulta de rutas por repartidor (controller) | Unitaria | Se prueba que el controlador procese parámetros correctamente y devuelva la información esperada |
-| Consulta de detalle de ruta (controller) | Unitaria | Se valida la obtención de información detallada y manejo de errores cuando el ID es inválido |
-| Actualización de estado de puntos (controller) | Unitaria | Se verifica validación de inputs y correcta llamada al service para actualizar estados |
-| Finalización y cancelación de rutas (controller) | Unitaria | Se comprueba que el controlador gestione correctamente cambios de estado y errores asociados |
-| Guardado de rutas con persistencia en MySQL y MongoDB | Integración | Se prueba la interacción con ambas bases de datos mockeadas, validando consistencia en la persistencia |
-| Validación de fecha de reparto (service) | Unitaria | Se comprueba que fechas inválidas sean rechazadas antes de ejecutar lógica de negocio |
-| Cálculo de carga y resumen de rutas | Unitaria | Se verifica la agregación de pesos y número de pedidos, ignorando valores inválidos como NaN |
-| Validación de repartidores duplicados en lote | Unitaria | Se asegura que no se asignen múltiples rutas al mismo repartidor dentro de la misma operación |
-| Validación de rutas existentes por fecha | Integración | Se verifica que no se creen rutas duplicadas para un mismo repartidor en una fecha determinada |
-| Validación de puntos de entrega en rutas | Unitaria | Se comprueba que todos los puntos referenciados en una ruta existan en el lote recibido |
-| Eliminación de rutas en múltiples fuentes de datos | Integración | Se valida que la eliminación impacte tanto en MySQL como en MongoDB de forma consistente |
-| Transformación de datos combinados (MySQL + Mongo) | Integración | Se prueba la unión de datos de ambas fuentes para construir la respuesta final del sistema |
-| Manejo de geometría en rutas | Unitaria | Se valida el tratamiento de coordenadas inválidas o inexistentes asegurando consistencia en la salida |
-| Depuración de rutas antiguas | Integración | Se verifica la eliminación de registros vencidos en ambas bases de datos según reglas de negocio |
-| Consulta de rutas por repartidor (service) | Integración | Se comprueba la consulta filtrada por fecha y repartidor, incluyendo agregación de datos |
-| Consulta de detalle de ruta | Integración | Se valida la construcción completa del detalle combinando datos relacionales y documentos |
-| Actualización de estado de ruta | Unitaria | Se prueba el cambio de estado en base de datos y manejo de casos donde la ruta no existe |
-| Actualización de estado de puntos de entrega | Integración | Se verifica la actualización de múltiples documentos en MongoDB |
-| Finalización de rutas | Integración | Se comprueba que el sistema actualice estado de ruta y puntos de entrega de forma consistente |
-| Cancelación de rutas | Unitaria | Se valida el cambio de estado a cancelada y manejo de errores cuando la ruta no existe |
-
-## WebSockets
-
-### Handlers de WebSocket
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Inicialización de sesión de tracking (driver:start) | Unitaria | Se prueba el handler de sockets de forma aislada mockeando servicios, validando creación de sesión, unión a room y almacenamiento de datos en el socket |
-| Manejo de errores al iniciar tracking (driver:start) | Unitaria | Se verifica que ante fallos al obtener la room se emita un evento de error al cliente |
-| Validación de datos en envío de ubicación (driver:location) | Unitaria | Se comprueba que el handler valide la existencia de idRepartidor e idRuta antes de procesar la ubicación |
-| Registro de posición del repartidor | Unitaria | Se valida que la posición enviada se almacene correctamente en el store con timestamp generado |
-| Emisión de actualizaciones de ubicación | Integración | Se prueba la interacción entre socket y rooms para emitir eventos `location:update` a los clientes suscritos |
-| Emisión de hitos de entrega (milestones) | Unitaria | Se verifica la lógica que dispara eventos según el ETA (≤ 2 min, ≤ 10 min), asegurando comportamiento en tiempo real |
-| Unión de cliente a ruta (client:join) | Integración | Se valida la conexión del cliente a la room correspondiente y la sincronización inicial de datos |
-| Sincronización de última ubicación al cliente | Unitaria | Se comprueba que, si existe una última posición, esta se envíe inmediatamente al cliente |
-| Manejo de ausencia de última ubicación | Unitaria | Se valida que no se emita información cuando no existe posición previa, evitando datos inconsistentes |
-| Manejo de errores al unirse a una ruta (client:join) | Unitaria | Se verifica que errores en la obtención de la room generen eventos de error adecuados |
-| Finalización de tracking del repartidor (driver:finish) | Integración | Se prueba la eliminación de sesión y emisión de eventos a la room notificando finalización |
-| Manejo de errores al finalizar tracking | Unitaria | Se valida que errores en la obtención de la room sean manejados correctamente mediante eventos de error |
-| Manejo de desconexión de socket (disconnect) | Unitaria | Se asegura que el handler no falle ante desconexiones, independientemente de si existe o no un idRepartidor asociado |
-
-### Gestión de rooms (Socket.IO)
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Unión de socket a room (entrarARoom) | Integración | Se prueba la interacción entre Socket.IO y la base de datos (mock de Prisma), validando que el socket se una correctamente a la room correspondiente |
-| Validación de existencia de socket (entrarARoom) | Unitaria | Se verifica que la función no ejecute lógica innecesaria cuando el socket no existe en la colección activa |
-| Manejo de errores al obtener room (entrarARoom) | Integración | Se valida que errores provenientes de la base de datos se propaguen correctamente sin ejecutar acciones sobre el socket |
-| Obtención de room por ID de ruta | Integración | Se prueba la consulta a base de datos para recuperar la room asociada a una ruta, asegurando correcta comunicación con Prisma |
-| Validación de ruta inexistente en obtenerRoom | Unitaria | Se comprueba que el sistema lance un error cuando no existe la ruta solicitada |
-| Validación de room nula en obtenerRoom | Unitaria | Se asegura que una ruta sin room asignada sea tratada como error, evitando inconsistencias en sockets |
-| Manejo de errores de base de datos en obtenerRoom | Integración | Se verifica que fallos en la consulta a Prisma se propaguen correctamente al caller |
-| Salida de socket de room (abandonarRoom) | Integración | Se valida que el socket abandone correctamente la room mediante integración con Socket.IO y consulta previa a base de datos |
-| Validación de socket inexistente (abandonarRoom) | Unitaria | Se comprueba que la función no intente abandonar una room si el socket no está registrado |
-| Manejo de errores al abandonar room | Integración | Se valida que errores al consultar la room se propaguen sin ejecutar acciones sobre el socket |
-
----
-
-## Almacenamiento de tracking
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Creación de sesiones de tracking (crearSession) | Unitaria | Se valida la inicialización correcta de una sesión en memoria, asegurando estructura de datos consistente sin dependencias externas |
-| Sobrescritura de sesiones existentes | Unitaria | Se comprueba que una sesión con el mismo ID se actualiza correctamente, evitando inconsistencias en el estado |
-| Normalización de keys (número vs string) | Unitaria | Se verifica que el store maneje correctamente identificadores independientemente de su tipo, evitando errores de acceso |
-| Obtención de última posición (obtenerUltimaPosicion) | Unitaria | Se prueba la lógica de recuperación de la posición más reciente, incluyendo casos sin datos |
-| Manejo de sesiones inexistentes | Unitaria | Se valida que el sistema retorne valores seguros (null) cuando no hay datos, evitando fallos en ejecución |
-| Obtención de sesión completa (obtenerSession) | Unitaria | Se asegura que el store retorne correctamente la información almacenada sin alteraciones |
-| Eliminación de sesiones (eliminarSession) | Unitaria | Se prueba la eliminación de datos en memoria y que no genere errores si la sesión no existe |
-| Agregado de posiciones (agregarPosicion) | Unitaria | Se valida la inserción de nuevas posiciones dentro de la sesión, asegurando consistencia de datos |
-| Límite y orden de posiciones en memoria | Unitaria | Se comprueba que solo se mantengan las últimas 3 posiciones ordenadas por timestamp, optimizando uso de memoria |
-| Descarte de posiciones antiguas | Unitaria | Se asegura que el sistema elimina correctamente datos obsoletos al superar el límite definido |
-
----
-
-## Tracking de rutas
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Validación de parámetro rutaId | Unitaria | Se verifica que el controlador valide correctamente entradas inválidas (strings, negativos, cero), evitando procesamiento innecesario |
-| Consulta de detalle de ruta | Unitaria | Se prueba el uso del servicio de rutas mediante mocks, asegurando correcta obtención de datos sin depender de servicios reales |
-| Manejo de ruta inexistente | Unitaria | Se valida que el sistema responda con 404 cuando no se encuentra la ruta, garantizando consistencia en la API |
-| Inicialización de tracking (crearSession) | Unitaria | Se comprueba que se crea la sesión correctamente en el store con los datos del repartidor y puntos de entrega |
-| Actualización de estado de ruta | Unitaria | Se valida que el controlador invoque correctamente el servicio para cambiar el estado de la ruta |
-| Actualización de puntosEntrega (EN_BODEGA → EN_ENTREGA) | Unitaria | Se asegura la correcta aplicación de reglas de negocio sobre los estados de entrega antes de iniciar tracking |
-| Persistencia de cambios en MongoDB | Integración | Se verifica que los cambios en puntosEntrega se guarden correctamente mediante el modelo, simulando interacción con base de datos |
-| Obtención de room de socket | Unitaria | Se prueba la integración con el servicio de rooms usando mocks, asegurando correcta asociación de la ruta con sockets |
-| Respuesta exitosa al iniciar tracking | Unitaria | Se valida que el controlador retorne la estructura HTTP correcta con datos esperados |
-| Manejo de errores en inicio de tracking | Unitaria | Se comprueba que errores del servicio sean capturados y devueltos como respuesta 500 |
-| Obtención de ubicación del repartidor | Unitaria | Se valida que el controlador retorne correctamente la última posición desde el store |
-| Manejo de ausencia de ubicación | Unitaria | Se asegura que el sistema responda con 404 cuando no hay datos disponibles |
-| Manejo de errores al obtener ubicación | Unitaria | Se prueba la robustez del controlador ante fallos inesperados del store |
-| Formateo de respuesta de ubicación | Unitaria | Se verifica que la respuesta incluya datos adicionales como tiempo relativo ("hace"), mejorando la experiencia del cliente |
-
----
-
-## Vista cliente
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Validación de parámetro código de pedido | Unitaria | Se verifica que el controlador valide correctamente la entrada, evitando consultas innecesarias a la base de datos |
-| Manejo de código vacío o inválido | Unitaria | Se asegura que entradas vacías o con solo espacios sean rechazadas con respuesta adecuada |
-| Consulta de punto de entrega en base de datos | Integración | Se prueba la interacción con el modelo de MongoDB mediante mocks, validando la estructura de la consulta |
-| Manejo de punto de entrega inexistente | Unitaria | Se valida que el sistema responda con 404 cuando no se encuentra el pedido |
-| Manejo de rutas sin puntos de entrega | Unitaria | Se comprueba que el sistema maneje correctamente casos donde la ruta existe pero no contiene datos relevantes |
-| Respuesta exitosa con punto de entrega | Unitaria | Se valida que el controlador retorne correctamente la información esperada del punto de entrega |
-| Manejo de errores de base de datos | Integración | Se asegura que fallos en la consulta sean capturados y respondidos con código 500 |
-| Construcción correcta de la query | Unitaria | Se verifica que la consulta a MongoDB utilice los parámetros correctos y filtros adecuados |
-| Normalización del código de pedido (trim) | Unitaria | Se comprueba que el controlador elimine espacios innecesarios antes de realizar la consulta |
-| Manejo de múltiples coincidencias | Unitaria | Se valida que el sistema retorne solo el primer punto de entrega cuando existen múltiples resultados |
-
-</details>
 
 ### Herramientas utilizadas
 

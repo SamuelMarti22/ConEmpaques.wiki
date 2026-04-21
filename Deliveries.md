@@ -949,7 +949,6 @@ Como ______ quiero ______ para ______.
 | Consulta de detalle de ruta (controller) | Unitaria | Se valida la obtención de información detallada y manejo de errores cuando el ID es inválido |
 | Actualización de estado de puntos (controller) | Unitaria | Se verifica validación de inputs y correcta llamada al service para actualizar estados |
 | Finalización y cancelación de rutas (controller) | Unitaria | Se comprueba que el controlador gestione correctamente cambios de estado y errores asociados |
-
 | Guardado de rutas con persistencia en MySQL y MongoDB | Integración | Se prueba la interacción con ambas bases de datos mockeadas, validando consistencia en la persistencia |
 | Validación de fecha de reparto (service) | Unitaria | Se comprueba que fechas inválidas sean rechazadas antes de ejecutar lógica de negocio |
 | Cálculo de carga y resumen de rutas | Unitaria | Se verifica la agregación de pesos y número de pedidos, ignorando valores inválidos como NaN |

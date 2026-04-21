@@ -740,6 +740,8 @@ Es importante tener en cuenta que ESLint es una herramienta de desarrollo, por l
 | Equipos de desarrollo (PC)     | Único   |         810          | 3        | 2430         |
 | Internet desarrolladores       | Mensual | 15                   | 3        | 45             |
 
+Total: 2475 
+
 #### Costos Técnicos
 
 | RUBRO                              | UNIDAD  | COSTO UNITARIO (USD) | CANTIDAD | SUBTOTAL (USD) |
@@ -747,36 +749,41 @@ Es importante tener en cuenta que ESLint es una herramienta de desarrollo, por l
 | Servidor AWS (EC2 + almacenamiento) | Mensual | 20                   | 1        | 20             |
 | Mantener app en play store | Mensual | 20                   | 1        | 20             |
 | API Geoencoding + search box                 | Mensual     | Free    | 500    | 0            |
-| API Geoencoding + search box                 | Mensual     | > 500    | 12    | 12            |
+| API Geoencoding + search box                 | Mensual     | > 500    |     | 12            |
 | Mapbox (mapas + geojson)         | Mensual | Free                   | 50000        | 0             |
 | Mapbox (mapas + geojson)         | Mensual | > 10000                   | 10        | 10             |
 | Dominio (Hostinger)              | Anual   | 12                   | 1        | 12             |
 | Certificado SSL                  | Anual   | 0 (incluido/free)    | 1        | 0              |
 
+Total: 54 
+
 #### Costos Operativos
 
 | RUBRO                              | UNIDAD  | COSTO UNITARIO (USD) | CANTIDAD | SUBTOTAL (USD) |
 |-----------------------------------|--------|----------------------|----------|----------------|
-| Repartidor| Mensual | 20                   | 1        | 490             | 490
+| Repartidor| Mensual |   490        | 1             | 490
 | Datos moviles del repartidor   | Mensual     | 1    | 12    | 12            |
-| Mantenimiento app                 | Semestral     |     | 1    | 150            | 150
+| Mantenimiento app                 | Semestral     |  1   | 1    | 150            | 150
+
+Total: 640
 
 
 **Costos Fijos**
 
 | Rubro | Valor mensual |
 |------|---------------|
-| | |
-| | |
-| | |
+| Servidor AWS (EC2 + almacenamiento) | 20 |
+| Dominio (Hostinger)  | 2 |
+| API Geoencoding + search box  | 12 |
+| API Geoencoding + search box  | 10 |
+| Mantenimiento app | 25 |
 
 **Costos Variables**
 
 | Rubro | Valor por unidad o cliente |
 |------|-----------------------------|
-| | |
-| | |
-| | |
+| Repartidor | 490 |
+| Datos moviles del repartidor | 12 |
 
 </details>
 

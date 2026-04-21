@@ -778,12 +778,16 @@ Total: 640
 | API Geoencoding + search box  | 10 |
 | Mantenimiento app | 25 |
 
+Total: 69
+
 **Costos Variables**
 
 | Rubro | Valor por unidad o cliente |
 |------|-----------------------------|
 | Repartidor | 490 |
 | Datos moviles del repartidor | 12 |
+
+Total: 502
 
 </details>
 
@@ -793,10 +797,19 @@ Total: 640
 * **Inventario de Riesgos**
 
 | Código | Riesgo | Descripción |
-|--------|--------|-------------|
-| R1 | | |
-| R2 | | |
-| R3 | | |
+|--------|--------|------------|
+| R1 | Falla del servidor | Interrupción del servicio debido a caída del servidor en la nube, afectando la disponibilidad de la aplicación. |
+| R2 | Falta de conexión a internet del repartidor | El repartidor no puede acceder a la aplicación debido a problemas de conectividad móvil.|
+| R3 | Descarga del dispositivo móvil | El dispositivo del repartidor se apaga por falta de batería, interrumpiendo la operación. |
+| R4 | Falla en APIs externas | Servicios externos como Google Maps o Mapbox presentan fallas o indisponibilidad. |
+| R5 | Error en etiquetado de paquetes | Un paquete es asignado o etiquetado incorrectamente, generando errores en la entrega. |
+| R6 | Cliente no disponible | El cliente no responde o no se encuentra en el lugar de entrega al momento de la llegada del repartidor. |
+| R7 | Errores en geolocalización | Coordenadas incorrectas o imprecisas generan rutas erróneas o entregas fallidas. |
+| R8 | Sobrecarga del sistema | Alto número de usuarios provoca lentitud o caída del sistema. |
+| R9 | Pérdida de datos | Fallos en la base de datos pueden generar pérdida de información de pedidos o usuarios. |
+| R10 | Problemas de seguridad | Accesos no autorizados o vulnerabilidades en la aplicación. |
+| R11 | Errores en despliegue | Fallas al actualizar el sistema pueden dejar la aplicación inestable o fuera de servicio. |
+| R12 | Dependencia de infraestructura cloud | Problemas en AWS afectan completamente la disponibilidad del sistema. |
 
 * **Matriz de Probabilidad e Impacto**
 

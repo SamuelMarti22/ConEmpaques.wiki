@@ -816,7 +816,7 @@ Total: 502
 | PROBABILIDAD \ IMPACTO | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
 |-----------------------|-------------|----------|----------|---------|--------------|
 | **Seguro**            | R6 | Riesgo Moderado | Riesgo Alto | Riesgo Extremo | Riesgo Extremo |
-| **Muy Probable**      | Riesgo Mínimo | R7 | R7 | R3 | Riesgo Extremo |
+| **Muy Probable**      | Riesgo Mínimo | Riesgo Bajo | R7 | R3 | Riesgo Extremo |
 | **Posible**           | Riesgo Mínimo | Riesgo Bajo | R2 | R8 | R5 - R11 |
 | **Poco Probable**     | Riesgo Mínimo | Riesgo Bajo | Riesgo Bajo | R9 | R4 - R10|
 | **Raro**              | Riesgo Mínimo | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | R1 - R12 |
@@ -824,19 +824,38 @@ Total: 502
 
 * **Matriz RACI**
 
-| Actividad | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholders |
-|----------|--------------------|-------------------|----------------|--------------|
-| Identificar riesgos | | | | |
-| Analizar riesgos | | | | |
-| Mitigar riesgos | | | | |
+| Código | Riesgo | PO | SM | TL | Stakeholders |
+|--------|--------|----|----|----|--------------|
+| R1 | Falla del servidor | I | C | R | I |
+| R2 | Falta de internet del repartidor | I | R | C | I |
+| R3 | Descarga del celular | I | R | C | I |
+| R4 | Falla en APIs externas | I | C | R | I |
+| R5 | Error en etiquetado de paquetes | A | R | C | I |
+| R6 | Cliente no disponible | A | R | I | C |
+| R7 | Error en geolocalización | I | C | R | I |
+| R8 | Sobrecarga del sistema | I | C | R | I |
+| R9 | Pérdida de datos | I | C | R | I |
+| R10 | Problemas de seguridad | I | C | R | I |
+| R11 | Errores en despliegue | I | C | R | I |
+| R12 | Falla de infraestructura cloud | I | C | R | I |
 
 * **Estrategias de Mitigación**
 
 | Riesgo | Estrategia |
 |--------|-----------|
-| R1 | |
-| R2 | |
-| R3 | |
+| R1 | Implementar monitoreo del servidor, reinicio automático y uso de instancias redundantes en la nube para garantizar alta disponibilidad.|
+| R2 | Permitir funcionamiento parcial offline o reintentos automáticos cuando se recupere la conexión del repartidor. |
+| R3 | Establecer políticas de uso del dispositivo (carga previa) y notificaciones de batería baja en la aplicación. |
+| R4 | Implementar manejo de errores, reintentos automáticos y uso de APIs alternativas en caso de falla. |
+| R5 | Validar el etiquetado mediante códigos QR o verificación doble antes del despacho. |
+| R6 | Definir protocolos de contacto (llamada, espera limitada) y reprogramación de entrega. |
+| R7 | Validar coordenadas y permitir ajuste manual de ubicación por parte del usuario o repartidor. |
+| R8 | Escalar recursos en la nube automáticamente (auto-scaling) y optimizar consultas al sistema. |
+| R9 | Implementar backups automáticos periódicos y replicación de la base de datos. |
+| R10 | Aplicar medidas de seguridad como autenticación, cifrado de datos y auditorías periódicas. |
+| R11 | Usar entornos de prueba (staging) y despliegues controlados antes de pasar a producción. |
+| R12 | Diseñar arquitectura tolerante a fallos y considerar multi-región o proveedores alternativos. |
+
 
 </details>
 

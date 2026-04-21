@@ -813,7 +813,14 @@ Total: 502
 
 * **Matriz de Probabilidad e Impacto**
 
-(Agregar matriz o imagen correspondiente)
+| PROBABILIDAD \ IMPACTO | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
+|-----------------------|-------------|----------|----------|---------|--------------|
+| **Seguro**            | R6 | Riesgo Moderado | Riesgo Alto | Riesgo Extremo | Riesgo Extremo |
+| **Muy Probable**      | Riesgo Mínimo | R7 | R7 | R3 | Riesgo Extremo |
+| **Posible**           | Riesgo Mínimo | Riesgo Bajo | R2 | R8 | R5 - R11 |
+| **Poco Probable**     | Riesgo Mínimo | Riesgo Bajo | Riesgo Bajo | R9 | R4 - R10|
+| **Raro**              | Riesgo Mínimo | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | R1 - R12 |
+
 
 * **Matriz RACI**
 

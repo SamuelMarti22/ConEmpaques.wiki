@@ -1344,22 +1344,17 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Módulo de hook de repartidores (useRepartidores)
+## Módulo de visión cliente
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
-| Carga de repartidores ordenados por id | Unidad | Se valida que el hook procese correctamente la respuesta del backend, ordenando los datos antes de almacenarlos |
-| Limpieza de error tras carga exitosa | Unidad | Se asegura que el estado de error se reinicie cuando la operación es exitosa |
-| Manejo de error en carga inicial | Unidad | Se comprueba que el hook capture y exponga correctamente errores del backend |
-| Creación de repartidor exitosa | Unidad | Se valida que el nuevo repartidor se agregue al estado local y se actualice correctamente la lista |
-| Desactivación de estado procesando tras creación | Unidad | Se asegura que el estado de procesamiento finalice correctamente después de la operación |
-| Manejo de error en creación de repartidor | Unidad | Se verifica que el hook lance errores y restablezca el estado al fallar |
-| Actualización de repartidor por id | Unidad | Se comprueba que el hook reemplace correctamente el registro actualizado en el estado |
-| Limpieza de error tras actualización exitosa | Unidad | Se asegura consistencia del estado eliminando errores previos |
-| Manejo de error en actualización | Unidad | Se valida que los errores del backend sean propagados correctamente |
-| Eliminación de repartidor del estado local | Unidad | Se comprueba que el elemento eliminado desaparezca correctamente del estado |
-| Manejo de error en eliminación | Unidad | Se asegura que el hook maneje correctamente errores al eliminar |
-| Finalización de estado procesando en todas las operaciones | Unidad | Se valida que el estado `procesando` siempre vuelva a false tras cualquier operación |
+| Normalización de estado EN_ENTREGA a "En camino" | Integración | Se valida que los estados internos del sistema se traduzcan correctamente a valores entendibles por el usuario |
+| Visualización de información del cliente y código de entrega | Integración | Se comprueba que los datos del usuario autenticado se muestren correctamente en la interfaz |
+| Representación de pedido entregado con progreso completo | Integración | Se asegura que el flujo visual refleje correctamente cuando una entrega ha finalizado |
+| Representación de estado pendiente con paso activo | Integración | Se valida que el progreso del pedido se ubique correctamente según su estado |
+| Manejo de estado fallido con estilos visuales | Integración | Se comprueba que los errores se representen de forma clara mediante estilos diferenciados |
+| Renderizado con usuario nulo (estado por defecto) | Integración | Se asegura que la aplicación maneje correctamente la ausencia de sesión sin romper la UI |
+| Cierre de sesión y redirección a login | Integración | Se valida la interacción del usuario para salir del sistema y la correcta navegación posterior |
 
 ## Módulo de visión logística
 

@@ -1128,6 +1128,86 @@ Como ______ quiero ______ para ______.
 
 </details>
 
+<details>
+<summary>Servicio de Enrutamiento</summary>
+
+## API de optimización de rutas (test_api)
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Verificación de salud del servicio (/health) | Integración | Se prueba el endpoint HTTP completo utilizando TestClient, validando que el servicio esté disponible sin mocks |
+| Optimización de rutas con request válido | Integración | Se valida el flujo completo del endpoint /optimizar simulando el servicio de optimización mediante mocks, asegurando respuesta HTTP correcta |
+| Validación de estructura de respuesta | Integración | Se comprueba que el API retorne el formato esperado (rutas, geometría, distancia, tiempo), garantizando contrato con el cliente |
+| Manejo de request sin puntos de entrega | Integración | Se verifica que el sistema rechace entradas inválidas aunque pasen validación inicial de esquema (Pydantic) |
+| Manejo de request sin repartidores | Integración | Se valida que el endpoint controle correctamente escenarios donde no hay capacidad de distribución |
+| Manejo de capacidad insuficiente | Integración | Se prueba que errores de negocio (ValueError del servicio) se traduzcan correctamente a códigos HTTP (422) |
+| Validación de request incompleto | Integración | Se asegura que el framework (FastAPI/Pydantic) rechace automáticamente payloads incompletos con código 422 |
+| Validación de alias en parámetros (idRepartidor) | Integración | Se comprueba que el mapeo de campos (alias) funcione correctamente entre el request y el modelo interno |
+| Serialización de modelos de respuesta | Integración | Se valida que los modelos (OptimizacionResponse, RutaRepartidor) se conviertan correctamente a JSON |
+| Manejo de tipos de datos en respuesta | Integración | Se verifica que los tipos retornados (int, float, list) sean consistentes con el contrato del API|
+
+---
+## Servicio de optimización (test_service)
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Ejecución completa del método `optimizar` | Unitaria | Se valida que el servicio orqueste correctamente los servicios internos (matrix, routing, geometry) mediante mocks, sin dependencias externas |
+| Llamadas a servicios internos (matriz, routing, geometría) | Unitaria | Se comprueba que los métodos `get_matriz_distancias`, `get_matriz_tiempos` y `resolver_rutas` sean invocados correctamente |
+| Cálculo de tiempo estimado de rutas | Unitaria | Se valida que el servicio actualice correctamente el `tiempo_estimado` a partir de la matriz de tiempos |
+| Integración lógica entre servicios internos | Unitaria | Se verifica la correcta combinación de resultados entre matrix_service, routing_service y geometry_service |
+| Generación de geometría de rutas | Unitaria | Se asegura que el servicio de geometría sea invocado y su resultado se integre correctamente en la respuesta final |
+
+---
+
+## Cálculo de tiempo
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Cálculo de tiempo para ruta válida | Unitaria | Se prueba la función interna `__calcular_tiempo` validando la suma correcta de tiempos entre depósito y puntos de entrega |
+| Cálculo de tiempo con ruta inversa | Unitaria | Se valida que el orden de las paradas afecte correctamente el resultado del tiempo total |
+| Cálculo de tiempo con una sola parada | Unitaria | Se comprueba que el cálculo funcione correctamente cuando solo existe un punto de entrega |
+| Cálculo de tiempo con múltiples paradas | Unitaria | Se valida el cálculo acumulativo de tiempos en rutas con varios puntos de entrega |
+
+---
+
+## Casos borde en cálculo de tiempo
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Manejo de rutas con un solo punto | Unitaria | Se asegura que el sistema calcule correctamente el tiempo desde el depósito sin errores |
+| Manejo de rutas con múltiples puntos | Unitaria | Se valida que el algoritmo escale correctamente con múltiples nodos en la ruta |
+| Consistencia en índices de matriz de tiempos | Unitaria | Se comprueba que la correspondencia entre IDs de puntos y posiciones en la matriz sea correcta |
+
+---
+
+## Modelos de dominio
+
+### Modelo PuntoEntrega
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Creación de punto de entrega válido | Unitaria | Se verifica que el modelo almacene correctamente los atributos (id, latitud, longitud, peso) |
+
+### Modelo CapacidadRepartidor
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Creación con alias (`idRepartidor`, `capacidadRepartidor`) | Unitaria | Se valida que el modelo soporte correctamente aliases definidos en el esquema |
+| Creación sin alias (`id`, `capacidad`) | Unitaria | Se comprueba compatibilidad con nombres internos del modelo sin uso de alias |
+
+---
+
+## Fixtures y datos de entrada
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Creación de request válido de optimización | Unitaria | Se asegura que el objeto `OptimizacionRequest` se construya correctamente con datos de prueba |
+| Inicialización de puntos de entrega | Unitaria | Se valida que los fixtures generen datos consistentes para pruebas repetibles |
+| Inicialización de capacidades de repartidores | Unitaria | Se comprueba que los datos de capacidades sean válidos para la lógica del servicio |
+| Simulación de matrices de distancia y tiempo | Unitaria | Se garantiza que los mocks representen correctamente la estructura esperada por el servicio |
+
+</details>
+
 ---
 
 ### Herramientas utilizadas

@@ -901,9 +901,9 @@ Como ______ quiero ______ para ______.
 <summary> Ver Contenido </summary>
 
 <details>
-<summary>server</summary>
+<summary>Servidor</summary>
 
-## Pruebas de horarios por repartidor
+## Gestión de horarios de repartidores
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -920,7 +920,7 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Pruebas de gestión de repartidores
+## Gestión de repartidores
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -937,7 +937,7 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Pruebas de auth
+## Autenticación
 
 ### Pruebas de Controlador
 
@@ -971,7 +971,7 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Pruebas de enrutamiento
+## Enrutamiento (Routing)
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -988,7 +988,7 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Pruebas geoCodificacion
+## Transformación y geolocalización (GeoJSON)
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -1004,7 +1004,7 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Pruebas de rutas
+## Gestión de rutas (CRUD y lógica de negocio)
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -1036,9 +1036,9 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## web sockets
+## WebSockets
 
-### handle test
+### Handlers de WebSocket
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -1056,7 +1056,7 @@ Como ______ quiero ______ para ______.
 | Manejo de errores al finalizar tracking | Unitaria | Se valida que errores en la obtención de la room sean manejados correctamente mediante eventos de error |
 | Manejo de desconexión de socket (disconnect) | Unitaria | Se asegura que el handler no falle ante desconexiones, independientemente de si existe o no un idRepartidor asociado |
 
-### pruebas de sockets
+### Gestión de rooms (Socket.IO)
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -1073,7 +1073,7 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Pruebas de almacenamiento de traking
+## Almacenamiento de tracking
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -1090,7 +1090,7 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Pruebas de tracking
+## Tracking de rutas
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -1111,7 +1111,7 @@ Como ______ quiero ______ para ______.
 
 ---
 
-## Pruebas vista cliente
+## Vista cliente
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|

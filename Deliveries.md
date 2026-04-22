@@ -861,40 +861,6 @@ Total: 502
 
 </details>
 
----
-
-## Diseño de casos de Pruebas Funcionales
-
-<details>
-<summary>Ver Contenido </summary>
-
-<!-- Aquí van las nuevas HU del Sprint 2 -->
-
-**HU-XX**  
-Como ______ quiero ______ para ______.
-
-| ID | Nombre | Escenario | Resultado Esperado | Estado |
-|----|--------|----------|--------------------|--------|
-| CP-01 | | | | [ ] |
-| CP-02 | | | | [ ] |
-| CP-03 | | | | [ ] |
-
----
-
-### Evidencias
-
-(Aquí van imágenes, links a videos, etc.)
-
----
-
-### Conexión HU-CP-Errores
-
-(Aquí puedes documentar relación o dejarlo si lo usas después)
-
-</details>
-
----
-
 ## Pruebas Automáticas de Software
 
 <details>

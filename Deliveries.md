@@ -1208,6 +1208,171 @@ Como ______ quiero ______ para ______.
 
 </details>
 
+<details>
+<summary>Cliente</summary>
+
+## Módulo de entregas (client)
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Carga inicial de rutas | Integración | Se valida el flujo completo del componente al realizar fetch, mostrando estado de carga y posteriormente las rutas |
+| Visualización de rutas activas | Integración | Se comprueba que las rutas con estado "en ruta" se rendericen correctamente en la interfaz |
+| Integración con visualización en mapa | Integración | Se verifica que la función `visualizarRutasEnMapa` sea llamada con los parámetros correctos según el estado de la UI |
+| Manejo de estado sin rutas activas | Integración | Se valida que el sistema muestre mensaje informativo y limpie el mapa cuando no hay rutas disponibles |
+| Renderizado del botón "Ver todas" | Unitaria | Se asegura que el botón aparezca cuando no hay rutas activas, permitiendo interacción del usuario |
+| Selección de ruta | Integración | Se prueba la interacción del usuario al seleccionar una ruta, verificando cambios en el estado (`aria-pressed`) |
+| Deselección de ruta | Integración | Se valida que al volver a hacer clic sobre una ruta seleccionada, esta se deseleccione correctamente |
+| Cambio entre rutas seleccionadas | Integración | Se comprueba que el usuario pueda cambiar entre distintas rutas activas y que el estado se actualice correctamente |
+| Restablecimiento de vista ("Ver todas") | Integración | Se verifica que al presionar "Ver todas" se limpie la selección y se actualice el mapa |
+| Filtrado de rutas activas para el mapa | Unitaria | Se valida que solo las rutas con estado "en ruta" sean consideradas para visualización |
+| Manejo de respuesta asincrónica (fetch pendiente) | Integración | Se prueba el comportamiento del componente mientras la promesa de fetch no ha sido resuelta |
+| Manejo de error en fetch | Integración | Se verifica que el sistema maneje correctamente errores HTTP mostrando estado seguro y registrando errores en consola |
+| Mock de componentes externos (MapaInteractivo, RutaResumenCard) | Unitaria | Se asegura aislamiento del componente bajo prueba evitando dependencias visuales o complejas |
+| Renderizado dinámico de rutas | Integración | Se valida que múltiples rutas se muestren correctamente según la respuesta del backend |
+| Interacción accesible con rutas (aria-pressed) | Unitaria | Se comprueba que el estado de selección sea accesible mediante atributos ARIA |
+
+---
+
+## Historial de rutas (módulo client)
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Visualización de skeletons durante carga inicial | Unitaria | Se valida el estado de carga mientras la promesa de fetch no se resuelve, asegurando feedback visual al usuario |
+| Renderizado de rutas tras respuesta exitosa | Integración | Se comprueba que los datos obtenidos del API se rendericen correctamente en la interfaz |
+| Manejo de error HTTP en carga inicial | Integración | Se valida que el sistema muestre mensajes adecuados cuando el backend responde con error |
+| Manejo de errores de red | Integración | Se asegura que fallos de conectividad sean capturados y mostrados al usuario |
+| Visualización de estado vacío (sin rutas) | Integración | Se verifica que la UI muestre mensajes adecuados cuando no hay datos disponibles |
+| Llamado correcto al endpoint de rutas | Integración | Se valida que el fetch se realice a la URL esperada al montar el componente |
+| Conteo de rutas encontradas | Unitaria | Se comprueba que el contador refleje correctamente la cantidad de rutas cargadas |
+| Cambio de contador al modo pedidos | Unitaria | Se valida que el contador cambie dinámicamente según el contexto (rutas vs pedidos) |
+| Filtrado por nombre de repartidor | Unitaria | Se asegura que el buscador filtre correctamente por atributos del repartidor |
+| Filtrado por código de seguimiento | Unitaria | Se valida la búsqueda por identificadores únicos de pedidos |
+| Manejo de búsqueda sin coincidencias | Unitaria | Se comprueba que el sistema muestre estado vacío cuando no hay resultados |
+| Filtrado de pedidos por estado | Unitaria | Se valida la lógica de filtrado sobre atributos específicos de pedidos |
+| Filtrado por fecha de reparto | Unitaria | Se comprueba que el filtro por fecha funcione correctamente sobre las rutas |
+| Población del select de repartidores | Unitaria | Se asegura que el selector incluya todos los repartidores disponibles |
+| Filtrado por repartidor seleccionado | Unitaria | Se valida que la selección en el dropdown filtre correctamente los datos |
+| Selección de ruta cambia a modo pedidos | Integración | Se comprueba la interacción entre componentes y cambio de vista al seleccionar una ruta |
+| Visualización de pedidos de una ruta | Integración | Se valida que los pedidos asociados a una ruta se muestren correctamente |
+| Aparición del botón "Limpiar filtros" | Unitaria | Se verifica que el botón aparezca solo cuando hay filtros activos |
+| Deselección de ruta oculta botón limpiar | Unitaria | Se asegura que la UI vuelva al estado original al deseleccionar |
+| Renderizado de información de pedidos | Unitaria | Se comprueba que datos como cliente y dirección se muestren correctamente |
+| Visualización del nombre del repartidor en pedidos | Unitaria | Se valida la consistencia de datos entre rutas y pedidos |
+| Selección de pedido filtra su ruta asociada | Integración | Se prueba la navegación inversa desde pedido hacia su ruta correspondiente |
+| Ocultamiento de botón limpiar sin filtros | Unitaria | Se asegura que el botón no aparezca en estado inicial |
+| Activación de botón limpiar al buscar | Unitaria | Se valida que el sistema detecte filtros activos en el buscador |
+| Reset de filtros con botón limpiar | Integración | Se comprueba que todos los filtros se reinicien correctamente |
+| Presencia de botones de vista (Grid/Lista) | Unitaria | Se valida que las opciones de visualización estén disponibles en la UI |
+| Cambio a vista lista | Unitaria | Se verifica que la clase CSS correspondiente se aplique correctamente |
+| Recarga manual de datos | Integración | Se prueba que el botón recargar dispare nuevamente la consulta al API |
+| Modo inicial en rutas | Unitaria | Se asegura que la vista por defecto sea rutas |
+| Cambio de placeholder según modo | Unitaria | Se valida que el input de búsqueda se adapte al contexto |
+| Cambio de descripción del encabezado | Unitaria | Se comprueba que el texto informativo cambie según el modo activo |
+
+---
+
+## Módulo de gestión de horarios de repartidores (useHorariosRepartidor)
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Carga de horarios ordenados por día, hora e id | Unidad | Se valida la lógica interna del hook asegurando consistencia en el ordenamiento de datos recibidos del API |
+| Manejo de errores en carga de horarios | Unidad | Se comprueba que el hook capture errores del backend, actualice el estado de error y los propague correctamente |
+| Creación de horario y actualización del estado local | Unidad | Se verifica que al crear una nueva franja se agregue correctamente al estado y se limpie cualquier error previo |
+| Manejo de error al crear horario | Unidad | Se valida que fallos del API no dejen el estado en procesamiento y lancen el error correspondiente |
+| Actualización de horario existente | Unidad | Se comprueba que el hook reemplace correctamente la franja modificada sin afectar las demás |
+| Manejo de error al actualizar horario | Unidad | Se asegura que errores del backend no rompan el estado interno ni dejen flags activos |
+| Eliminación de horario del estado local | Unidad | Se valida que al eliminar una franja se actualice correctamente el estado sin necesidad de recargar |
+| Manejo de error al eliminar horario | Unidad | Se verifica que fallos en eliminación no dejen el estado inconsistente |
+| Reseteo completo del estado con limpiarHorarios | Unidad | Se asegura que el hook pueda volver a su estado inicial eliminando datos, errores y flags |
+| Manejo de estados de carga y procesamiento | Unidad | Se valida que los flags cargandoHorarios y procesandoHorarios reflejen correctamente el ciclo de vida de las operaciones |
+
+---
+
+## Módulo de autenticación (login)
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Cambio entre modo cliente y usuario | Integración | Se valida la interacción del usuario con la UI y el cambio dinámico de vistas dentro del componente |
+| Visualización de estados de carga y error | Integración | Se comprueba que el estado global de autenticación se refleje correctamente en la interfaz (inputs deshabilitados y mensajes) |
+| Validación de código vacío para cliente | Integración | Se asegura que no se envíen solicitudes inválidas al backend y se muestre feedback adecuado al usuario |
+| Autenticación de cliente y redirección | Integración | Se valida el flujo completo desde ingreso de código hasta navegación a la vista correspondiente |
+| Autenticación de usuario logístico y redirección | Integración | Se comprueba el flujo completo de login con credenciales y redirección al módulo logístico |
+| Manejo de errores en login logístico | Integración | Se verifica que errores en autenticación sean capturados y no generen navegación incorrecta |
+| Manejo de errores en login de cliente | Integración | Se valida que fallos en autenticación de cliente se manejen correctamente sin romper el flujo de la app |
+
+---
+
+## Módulo de gestión de repartidores
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Renderizado de lista de repartidores y acciones | Integración | Se valida que la UI muestre correctamente los datos provenientes del hook junto con las acciones disponibles |
+| Visualización de estado de carga | Integración | Se comprueba que el sistema informe adecuadamente cuando los datos están siendo cargados |
+| Manejo de estado vacío | Integración | Se asegura que la interfaz muestre un mensaje claro cuando no existen repartidores registrados |
+| Visualización de errores del hook | Integración | Se valida que los errores del backend o lógica se reflejen correctamente en la UI |
+| Deshabilitación de acciones durante procesamiento | Integración | Se comprueba que se bloqueen interacciones mientras se ejecutan operaciones críticas |
+| Apertura de diálogo para crear repartidor | Integración | Se valida la interacción con SweetAlert y la correcta configuración del formulario |
+| Validación de campos obligatorios en creación | Integración | Se asegura que no se envíen datos incompletos al backend |
+| Validación de correo duplicado en creación | Integración | Se comprueba la lógica de negocio para evitar registros con emails repetidos |
+| Validación de formato y valores de capacidad | Integración | Se verifica que la capacidad del vehículo cumpla restricciones mínimas |
+| Cancelación de creación de repartidor | Integración | Se asegura que no se ejecuten acciones si el usuario cancela la operación |
+| Creación exitosa de repartidor | Integración | Se valida el flujo completo incluyendo llamada al hook y confirmación visual |
+| Manejo de error al crear repartidor | Integración | Se comprueba que fallos en backend se comuniquen correctamente al usuario |
+| Validación de cambios en edición | Integración | Se asegura que no se envíen actualizaciones si no hay modificaciones |
+| Edición de repartidor exitosa | Integración | Se valida la actualización de datos y la confirmación visual al usuario |
+| Validaciones en edición (nombre, correo, duplicados, capacidad) | Integración | Se comprueba la consistencia de reglas de negocio en la modificación de datos |
+| Cancelación de edición | Integración | Se asegura que no se ejecuten cambios si el usuario cancela |
+| Eliminación de repartidor con confirmación | Integración | Se valida el flujo completo de eliminación con confirmación del usuario |
+| Manejo de error en actualización | Integración | Se verifica que errores al editar no rompan la experiencia del usuario |
+| Manejo de error en eliminación | Integración | Se asegura que fallos al eliminar se comuniquen correctamente |
+| Cancelación de eliminación | Integración | Se valida que no se eliminen registros sin confirmación explícita |
+
+---
+
+## Hook de repartidores
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Carga de repartidores ordenados por id | Unidad | Se valida que los datos obtenidos del backend sean correctamente ordenados antes de almacenarse |
+| Manejo de error en carga de repartidores | Unidad | Se comprueba que cuando la API responde con error, este se capture y se refleje en el estado |
+| Creación de repartidor exitosa | Unidad | Se valida que un nuevo repartidor se agregue correctamente al estado local |
+| Manejo de error en creación de repartidor | Unidad | Se asegura que errores en la API no dejen el estado en un estado inconsistente |
+| Actualización de repartidor por id | Unidad | Se comprueba que un repartidor existente sea reemplazado correctamente en el estado |
+| Manejo de error en actualización | Unidad | Se valida que los errores durante la actualización sean propagados correctamente |
+| Eliminación de repartidor | Unidad | Se asegura que el repartidor sea removido correctamente del estado local |
+| Manejo de error en eliminación | Unidad | Se comprueba que fallos en la eliminación no afecten negativamente el estado del sistema |
+
+---
+
+## Módulo de hook de repartidores (useRepartidores)
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Carga de repartidores ordenados por id | Unidad | Se valida que el hook procese correctamente la respuesta del backend, ordenando los datos antes de almacenarlos |
+| Limpieza de error tras carga exitosa | Unidad | Se asegura que el estado de error se reinicie cuando la operación es exitosa |
+| Manejo de error en carga inicial | Unidad | Se comprueba que el hook capture y exponga correctamente errores del backend |
+| Creación de repartidor exitosa | Unidad | Se valida que el nuevo repartidor se agregue al estado local y se actualice correctamente la lista |
+| Desactivación de estado procesando tras creación | Unidad | Se asegura que el estado de procesamiento finalice correctamente después de la operación |
+| Manejo de error en creación de repartidor | Unidad | Se verifica que el hook lance errores y restablezca el estado al fallar |
+| Actualización de repartidor por id | Unidad | Se comprueba que el hook reemplace correctamente el registro actualizado en el estado |
+| Limpieza de error tras actualización exitosa | Unidad | Se asegura consistencia del estado eliminando errores previos |
+| Manejo de error en actualización | Unidad | Se valida que los errores del backend sean propagados correctamente |
+| Eliminación de repartidor del estado local | Unidad | Se comprueba que el elemento eliminado desaparezca correctamente del estado |
+| Manejo de error en eliminación | Unidad | Se asegura que el hook maneje correctamente errores al eliminar |
+| Finalización de estado procesando en todas las operaciones | Unidad | Se valida que el estado `procesando` siempre vuelva a false tras cualquier operación |
+
+## Módulo de visión logística
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Renderizado de vista por defecto (Planeación) | Integración | Se valida que el módulo cargue inicialmente la vista principal esperada al iniciar |
+| Navegación a módulo de repartidores | Integración | Se comprueba que la interacción con el menú permite cambiar correctamente entre vistas |
+| Navegación a vista de entregas | Integración | Se asegura que el usuario pueda acceder al módulo de entregas desde el header |
+| Navegación a dashboard | Integración | Se valida que el sistema permita visualizar métricas y estadísticas desde la navegación principal |
+| Navegación a historial de rutas | Integración | Se comprueba que el usuario pueda acceder al historial y que el contenido se renderice correctamente |
+
+</details>
+
 ---
 
 ### Herramientas utilizadas

@@ -1372,19 +1372,33 @@ Como ______ quiero ______ para ______.
 
 ### Herramientas utilizadas
 
-- 
+- Para la implementación de pruebas en el proyecto se tomó la decisión de utilizar Vitest tanto en el cliente como en el servidor desarrollados con Node.js, TypeScript y React, mientras que para el servicio independiente de routing_service se emplea pytest.
+
+La elección de Vitest se basó principalmente en la necesidad de mantener una uniformidad en la escritura y estructura de las pruebas a lo largo del proyecto principal. En lugar de utilizar herramientas distintas como Mocha para backend y otra librería diferente para frontend, se optó por una única solución que permite trabajar con una misma sintaxis, reduciendo la curva de aprendizaje y facilitando el mantenimiento del código de pruebas.
+
+Por otro lado, en el caso del routing_service, se decidió utilizar pytest debido a que este servicio está desarrollado en Python, y pytest es una herramienta robusta, ampliamente adoptada y especialmente adecuada para este entorno.
 
 ---
 
 ### Estrategia de pruebas
 
-- 
+- La estrategia de pruebas se basa en la validación de los principales comportamientos del sistema mediante la cobertura de casos relevantes, casos límite y escenarios esperados.
+
+Se implementarán pruebas unitarias separando las responsabilidades por capas, especialmente entre controllers y servicios, con el objetivo de validar cada componente de forma aislada. Para esto, en el cliente y servidor se utilizará Vitest, mientras que en el routing_service se empleará pytest.
 
 ---
 
 ### Cobertura (Coverage)
 
-- 
+- Cobertura del server
+<img width="868" height="896" alt="image" src="https://github.com/user-attachments/assets/f0560312-780c-4310-87a0-aa51f5d0b9ef" />
+
+- Cobertura del client
+<img width="1183" height="891" alt="image" src="https://github.com/user-attachments/assets/0589f439-2ff2-4cb7-a4eb-a6e40e7cfff3" />
+
+- Covertura de routing_service
+<img width="1035" height="647" alt="image" src="https://github.com/user-attachments/assets/4f096232-818b-42c8-b348-59436723b0b5" />
+
 
 </details>
 

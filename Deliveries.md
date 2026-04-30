@@ -2477,7 +2477,7 @@ El sistema guarda estos puntos **por fecha**. Esto significa:
 ---
 
 🎥 Video: Preparación de la operación  
-*https://youtu.be/VIDEO_PREPARACION*
+*https://youtu.be*
 
 ---
 
@@ -2507,7 +2507,7 @@ Cuando la ruta ya quedó creada, la vas a ver en la sección de **Rutas asignada
 ---
 
 🎥 Video: Generación de rutas  
-*https://youtu.be/VIDEO_PLANIFICACION*
+*https://youtu.be*
 
 ---
 
@@ -2541,7 +2541,7 @@ Aquí es donde ves toda la operación en un vistazo:
 ---
 
 🎥 Video: Supervisión en el mapa  
-*https://youtu.be/VIDEO_MAPA_SUPERVISION*
+*https://youtu.be*
 
 ---
 
@@ -2580,7 +2580,7 @@ Todo se actualiza al momento.
 ---
 
 🎥 Video: Ejecución del repartidor  
-*https://youtu.be/VIDEO_REPARTIDOR*
+*https://youtu.be*
 
 ---
 
@@ -2624,7 +2624,7 @@ Todo público y sin autenticación. El cliente solo necesita el código que le d
 ---
 
 🎥 Video: Seguimiento en tiempo real  
-*https://youtu.be/VIDEO_TIEMPO_REAL*
+*https://youtu.be*
 
 ---
 
@@ -2658,7 +2658,7 @@ Aquí **no estás operando, estás analizando**:
 ---
 
 🎥 Video: Análisis con Dashboard  
-*https://youtu.be/VIDEO_DASHBOARD*
+*https://youtu.be*
 
 ---
 

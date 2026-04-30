@@ -3,7 +3,7 @@ In this section we will be assembling the different deliverables from the differ
 - [Sprint 0](#sprint-0)
 - [Sprint 1](#sprint-1)
 - [Sprint 2](#sprint-2)
-- Sprint 3
+- [Sprint 3](#sprint-3)
 
 ---
 <details>
@@ -2394,5 +2394,13 @@ Desea acceder al sistema para comenzar a usar la plataforma.
 </details>
 
 </details>
+
+</details>
+
+---
+<details>
+<summary> Sprint 3 </summary>
+
+# Sprint 3
 
 </details>

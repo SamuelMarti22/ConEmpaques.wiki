@@ -2409,6 +2409,23 @@ Desea acceder al sistema para comenzar a usar la plataforma.
 
 <details>
 <summary> Ver contenido </summary>
+
+### Análisis
+El proyecto demuestra ser viable tanto técnica como operativamente.
+
+Desde el punto de vista técnico, se cuenta con un equipo de desarrollo con experiencia en múltiples tecnologías (React, Node.js, AWS, entre otras), lo que permite implementar y mantener la solución propuesta sin limitaciones significativas. Además, la arquitectura planteada utiliza servicios en la nube y APIs externas ya consolidadas, lo que reduce la complejidad de infraestructura y facilita la escalabilidad del sistema.
+
+En cuanto a la viabilidad operativa, el sistema responde a una necesidad real del mercado: la optimización de procesos logísticos y de distribución en empresas. El producto MVP permite gestionar rutas, pedidos y tiempos de entrega, lo que mejora la eficiencia operativa de los clientes. Asimismo, se identificaron riesgos relevantes (como fallas de servidor, dependencia de APIs o problemas de conectividad), pero estos cuentan con estrategias de mitigación claras, lo que fortalece la factibilidad del proyecto.
+
+Adicionalmente, los costos operativos y técnicos son relativamente bajos en comparación con el valor que puede generar la solución, lo que favorece su implementación en pequeñas y medianas empresas.
+
+### Conclusión
+La conclusión del Caso de Negocio es coherente con el análisis de viabilidad y costo-beneficio realizado. El proyecto no solo es técnicamente posible y operativamente funcional, sino que también representa una oportunidad económicamente sostenible.  
+
+La relación entre costos y beneficios es favorable, ya que la inversión inicial y los costos de mantenimiento son bajos frente al potencial de generar eficiencia, reducción de tiempos y mejora en la toma de decisiones para los clientes.  
+
+En consecuencia, se concluye que el proyecto es viable y recomendable para su implementación, con un alto potencial de crecimiento y adaptación a diferentes contextos empresariales.
+
 </details>
 
 ---

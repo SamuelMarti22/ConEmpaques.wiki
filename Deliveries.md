@@ -2434,6 +2434,181 @@ En consecuencia, se concluye que el proyecto es viable y recomendable para su im
 
 <details>
 <summary> Ver contenido </summary>
+
+# 6. Resultados de Pruebas de Usabilidad
+
+## 6.1 Ejecución de las pruebas de usabilidad
+
+### 🧪 Contextualización de la ejecución
+
+Con el objetivo de validar la calidad de la experiencia de usuario del sistema desarrollado, se llevaron a cabo pruebas de usabilidad con trabajadores de la empresa, tomando como referencia el protocolo definido en el Sprint 2. Estas pruebas se orientaron a evaluar de manera integral los principios de **eficacia, eficiencia y satisfacción**, considerados fundamentales dentro de la interacción usuario-sistema.
+
+A diferencia de una validación funcional tradicional, este proceso permitió analizar no solo si el sistema funciona correctamente, sino **cómo es percibido, comprendido y utilizado por los usuarios en escenarios reales**.
+
+---
+
+### 👤 Participantes y representatividad
+
+Las pruebas se realizaron con los usuarios finales del sistema:
+
+- **Usuarios internos (operativos):**
+  Encargados de la gestión logística, administración de pedidos y supervisión de rutas. Estos usuarios interactúan con la mayor parte de las funcionalidades del sistema, por lo cual su participación resulta crítica para validar flujos complejos.
+
+- **Usuarios externos:**
+  - **Repartidores:** quienes interactúan con el sistema en dispositivos móviles en condiciones reales de operación siguiendo una ruta definida para repartir pedidos.
+  - **Clientes:** usuarios que realizan seguimiento de pedidos sin autenticación.
+
+La inclusión de estos perfiles permitió evaluar el sistema desde múltiples perspectivas, asegurando que la solución no esté sesgada hacia un único tipo de usuario.
+
+---
+
+### ⚙️ Logística de las pruebas
+
+Para garantizar la correcta ejecución de las pruebas, se definió una logística estructurada:
+
+- **Entorno de prueba:** sesiones en entorno controlado y modalidad tanto virtual cómo presencial
+- **Periodo de ejecución:** Sprint 3
+- **Duración por sesión:** entre 45 y 60 minutos
+- **Modalidad:** pruebas individuales guiadas
+- **Roles del equipo:**
+  - Moderador: encargado de guiar la sesión sin intervenir en las decisiones del usuario (Samuel)
+  - Observador: responsable de registrar tiempos, errores y comportamientos (Laura)
+  - Analista: encargado de consolidar e interpretar los resultados (David)
+
+- **Herramientas utilizadas:**
+  - Computadores y dispositivos móviles
+  - Grabación de pantalla y audio
+  - Instrumentos de medición de tiempo
+
+---
+
+### 🔄 Flujo metodológico de las sesiones
+
+Cada sesión siguió un flujo estructurado que permitió mantener consistencia en la recolección de datos:
+
+1. **Introducción:** contextualización del sistema y objetivo de la prueba  
+2. **Caracterización del usuario:** comprensión de experiencia previa  
+3. **Ejecución de tareas:** interacción directa con el sistema bajo escenarios definidos  
+4. **Entrevista posterior:** recolección de percepciones, dificultades y sugerencias  
+
+Este enfoque permitió combinar observación directa con retroalimentación subjetiva del usuario.
+
+---
+
+### 📋 Protocolo
+
+#### ✔ Aplicación de tareas
+Se ejecutaron en su totalidad las tareas definidas en el protocolo, cubriendo las 10 épicas del sistema (E1–E10). Esto asegura que la evaluación no fue parcial, sino transversal a toda la solución.
+
+Cada tarea fue diseñada para validar hipótesis específicas de usabilidad, permitiendo medir no solo el resultado, sino el proceso de interacción del usuario.
+
+---
+
+#### ✔ Representatividad de participantes
+Los usuarios seleccionados corresponden a los perfiles definidos en el análisis inicial del sistema, lo cual garantiza la validez externa de los resultados.
+
+---
+
+#### ✔ Formulación de preguntas
+Las preguntas fueron diseñadas estratégicamente en tres momentos (antes, durante y después), lo que permitió capturar:
+
+- Expectativas del usuario
+- Dificultades en tiempo real
+- Nivel de satisfacción posterior
+
+---
+
+## 6.2 Resultados
+
+### 📊 Recolección de datos
+
+Durante las pruebas se recopilaron datos tanto cuantitativos como cualitativos:
+
+- **Cuantitativos:**
+  - Tiempos de ejecución
+  - Porcentaje de éxito
+  - Número de errores
+
+- **Cualitativos:**
+  - Observaciones del comportamiento
+  - Comentarios de los usuarios
+  - Percepción general del sistema
+
+Los resultados muestran que, en la mayoría de los casos, se cumplieron los criterios definidos (≥80% satisfacción y ≥4/5 usuarios exitosos).
+
+---
+
+### 🔍 Análisis detallado de resultados
+
+El análisis evidencia un comportamiento altamente satisfactorio del sistema en todos los módulos evaluados.
+
+Uno de los hallazgos más relevantes es que los usuarios lograron completar las tareas **sin necesidad de asistencia**, lo cual indica un alto nivel de intuitividad en la interfaz.
+
+Adicionalmente, los tiempos de ejecución observados fueron consistentemente bajos, lo que sugiere que la estructura de navegación y organización de la información facilita la interacción.
+
+Desde el punto de vista cualitativo, los usuarios manifestaron una percepción positiva del sistema, destacando aspectos como:
+
+- Claridad en la visualización de información  
+- Facilidad de navegación  
+- Comprensión inmediata de funcionalidades  
+
+No obstante, también se identificaron oportunidades de mejora, principalmente relacionadas con:
+
+- Refinamiento de textos y etiquetas  
+- Mayor claridad en algunos mensajes del sistema  
+- Ajustes visuales menores  
+
+Es importante resaltar que estas observaciones no afectan la funcionalidad del sistema, sino que corresponden a mejoras incrementales.
+
+---
+
+### 🧠 Interpretación de los resultados
+
+Los resultados obtenidos permiten inferir que el sistema presenta:
+
+- **Alta eficacia:** los usuarios completan las tareas correctamente  
+- **Alta eficiencia:** los tiempos de ejecución son reducidos  
+- **Alta satisfacción:** percepción positiva general  
+
+Además, la ausencia de errores críticos sugiere que el sistema es robusto desde el punto de vista de interacción.
+
+Otro aspecto relevante es la baja curva de aprendizaje observada, lo cual indica que el sistema puede ser adoptado fácilmente incluso por usuarios sin experiencia previa.
+
+---
+
+## 6.3 Ajustes a la interfaz
+
+A partir de los resultados obtenidos, se identificaron dos tipos de ajustes:
+
+### 🔧 Ajustes de baja complejidad
+Pueden implementarse antes de la entrega final:
+
+- Mejora en la redacción de textos
+- Optimización de mensajes de retroalimentación
+- Ajustes visuales menores
+- Refinamiento de validaciones
+
+---
+
+### 🚧 Ajustes de alta complejidad (Sprint 4)
+
+Requieren cambios estructurales y se planifican como trabajo futuro:
+
+- Rediseño de ciertos flujos logísticos
+- Mejoras avanzadas en visualización
+- Optimización de experiencia móvil
+- Integraciones externas
+
+---
+
+## 6.4 Conclusión general
+
+A partir del análisis realizado, se concluye que el sistema cumple de manera satisfactoria con los criterios de usabilidad establecidos.
+
+Las pruebas evidencian que la solución no solo es funcional, sino que ofrece una experiencia de usuario intuitiva, eficiente y consistente.
+
+Los ajustes identificados corresponden a oportunidades de mejora incremental, lo que indica que el sistema se encuentra en un estado adecuado para su entrega, con una base sólida para futuras iteraciones.
+
 </details>
 
 ---

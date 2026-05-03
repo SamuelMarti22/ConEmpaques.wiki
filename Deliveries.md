@@ -2403,8 +2403,28 @@ Desea acceder al sistema para comenzar a usar la plataforma.
 
 # Sprint 3
 
+---
+
+## Viabilidad del Proyecto
+
 <details>
-<summary> Tutorial </summary>
+<summary> Ver contenido </summary>
+</details>
+
+---
+
+## Resultados Pruebas de Usabilidad
+
+<details>
+<summary> Ver contenido </summary>
+</details>
+
+---
+
+## Manual de Usuario
+
+<details>
+<summary> Ver contenido </summary>
 
 # 🚚 Con Empaques
 
@@ -2715,6 +2735,13 @@ R: 30 días. Después se eliminan automáticamente para liberar espacio.
 **P: ¿Necesito internet para usar la app del repartidor?**  
 R: Sí, pero solo para sincronización inicial. El mapa funciona con GPS local.
 
+</details>
+
+---
+
+## Despliegue de la Aplicación
+<details>
+<summary> Ver contenido </summary>
 </details>
 
 </details>

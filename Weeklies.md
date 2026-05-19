@@ -115,3 +115,47 @@ For this occasion, we had finished our functionalities and started testing, in a
 
 </details>
 </details>
+
+
+---
+
+# Sprint 3
+<details>
+<summary>Reuniones del Sprint 3</summary>
+<details>
+<summary>Weekly 10: April 29</summary>
+In this meeting we defined what is needed to complete the application 100%.
+
+| Member                             | What work did you complete last week?                                                                                               | Are you facing any problems or issues?                                                                                       | What have you planned for this week?                                                                                                                       |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| Last week, I worked on preparing visual elements for the map display, including order status indicators and the general view of the application. | I am not facing any problems or issues at the moment.| This week, I plan to study and evaluate which framework would be most suitable for implementing unit testing.|
+| **Laura Andrea Castrillón Fajardo**| I researched technologies that would allow us to assign delivery routes to the drivers.| No major issues so far, only some minor clarifications about requirements.| I hope to have defined the tools we will use for distributions points.
+| **Samuel Martínez Arteaga**| This week I've been able to finish up my things from the last sprint. | There are no problems . | I've defined the new features for the sprint that's about to begin.
+
+</details>
+<details>
+<summary>Weekly 11: May 8</summary>
+
+We are making progress on the last features and hotfixes that we still need to implement.
+
+| Member| What work did you complete last week?| Are you facing any problems or issues?| What have you planned for this week?|
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| Last week, I made significant improvements to the route management functionality for the logistics module. I also implemented several unit tests using Vitest on both the server and client sides, and worked on a route and order history feature. | I faced some difficulties when performing mathematical operations with dates, and also when defining tests, as I reached a point where it became challenging to continue increasing test coverage and meaningful test cases.| This week, I plan to support the delivery module and improve the existing unit tests to make them more robust and comprehensive.
+| **Laura Andrea Castrillón Fajardo**| I started developing the microservice to distribute the points.|I had to gain a solid understanding of the structure of a microservice in order to know how to develop it.| I plan to have the entire microservice architecture ready.
+| **Samuel Martínez Arteaga**| This week I finished my main features.| There was no mayor problems. | Next week I'll be focusing on the pending hotfixes.
+
+</details>
+
+<details>
+<summary>Weekly 12: May 15</summary>
+
+We consider our functionalities complete, with only minor hotfixes remaining and the project deployment using Docker and GitHub actions.
+
+| Member| What work did you complete last week?| Are you facing any problems or issues?| What have you planned for this week?|
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**| Last week, I made significant improvements to the route management functionality for the logistics module. I also implemented several unit tests using Vitest on both the server and client sides, and worked on a route and order history feature. | I faced some difficulties when performing mathematical operations with dates, and also when defining tests, as I reached a point where it became challenging to continue increasing test coverage and meaningful test cases.| This week, I plan to support the delivery module and improve the existing unit tests to make them more robust and comprehensive.
+| **Laura Andrea Castrillón Fajardo**| I started developing the microservice to distribute the points.|I had to gain a solid understanding of the structure of a microservice in order to know how to develop it.| I plan to have the entire microservice architecture ready.
+| **Samuel Martínez Arteaga**| I'm very happy to have finished all my pending tasks regarding features and hotfixes for the entire application.| There was no mayor problems. | I'm focused on implementing some DevOps and finalizing the delivery details.
+
+</details>
+</details>

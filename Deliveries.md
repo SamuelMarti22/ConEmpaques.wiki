@@ -2534,7 +2534,29 @@ Durante las pruebas se recopilaron datos tanto cuantitativos como cualitativos:
   - Comentarios de los usuarios
   - Percepción general del sistema
 
-Los resultados muestran que, en la mayoría de los casos, se cumplieron los criterios definidos (≥80% satisfacción y ≥4/5 usuarios exitosos).
+Como criterio general de aceptación, se estableció que:
+
+- **Al menos 4 de cada 5 usuarios debían completar exitosamente las tareas propuestas**
+- **El nivel de satisfacción debía ser igual o superior al 80%**
+
+Los resultados obtenidos evidencian que dichos criterios fueron cumplidos satisfactoriamente en la mayoría de los escenarios evaluados.
+
+---
+
+### 📊 Tabla de ejecución y resultados
+
+| Épica / Módulo | Hipótesis evaluada | Evidencia de ejecución | Resultados obtenidos | Cumplimiento de criterios | Observaciones y análisis |
+|---|---|---|---|---|---|
+| **E1 – Interacción con mapa** | El usuario logra interactuar correctamente con el mapa y comprender la información visual presentada | Los usuarios navegaron sobre el mapa, identificaron rutas y visualizaron puntos logísticos sin asistencia | La mayoría de usuarios completó las tareas en tiempos reducidos y sin errores críticos | ✅ Más de 4/5 usuarios completaron la tarea exitosamente <br> ✅ Satisfacción superior al 80% | Se evidenció facilidad de navegación y comprensión visual. Los usuarios interpretaron correctamente los marcadores y rutas mostradas |
+| **E2 – Gestión logística de pedidos** | El usuario puede registrar y gestionar pedidos de manera eficiente | Se realizaron tareas de creación, edición y validación de pedidos | Los usuarios lograron completar las tareas exitosamente en tiempos consistentes | ✅ Criterios de eficacia y satisfacción cumplidos | La estructura de formularios resultó intuitiva. Se sugirió mejorar algunos mensajes de validación y retroalimentación |
+| **E3 – Gestión de repartidores** | El usuario administra repartidores sin dificultades operativas | Se ejecutaron tareas de registro, visualización y supervisión de repartidores | No se presentaron errores relevantes durante la ejecución | ✅ Más del 80% de satisfacción general | Los usuarios identificaron rápidamente las funcionalidades disponibles y comprendieron correctamente los estados asociados |
+| **E4 – Generación y asignación de rutas** | El usuario comprende y confía en la asignación automática de rutas | Se generaron rutas y se asignaron pedidos automáticamente | Las tareas fueron completadas satisfactoriamente por la totalidad de usuarios evaluados | ✅ 100% de éxito en tareas evaluadas | La funcionalidad generó percepción positiva debido a la rapidez y claridad de los resultados. Se destacó la utilidad de la optimización automática |
+| **E5 – Supervisión de rutas** | El usuario puede monitorear el estado de las rutas activas | Los usuarios visualizaron estados y progreso de rutas en tiempo real | Se logró identificar correctamente el estado operativo de las rutas | ✅ Cumplimiento satisfactorio de los criterios definidos | La interfaz permitió comprender rápidamente el estado general de las entregas. No se detectaron bloqueos en la navegación |
+| **E6 – Seguimiento en tiempo real** | El cliente puede realizar seguimiento de pedidos sin complejidad | Se accedió al seguimiento de pedidos desde la interfaz pública | Los usuarios localizaron la información en pocos segundos | ✅ Satisfacción superior al criterio mínimo establecido | La experiencia fue percibida como clara y directa. La información presentada resultó comprensible incluso para usuarios sin experiencia técnica |
+| **E7 – Navegación móvil para repartidores** | El repartidor puede utilizar la aplicación móvil durante el recorrido | Los repartidores realizaron navegación y seguimiento desde dispositivos móviles | La interacción fue exitosa y sin errores críticos | ✅ Más de 4/5 usuarios completaron correctamente las tareas | La experiencia móvil fue estable y comprensible. Se sugirieron pequeños ajustes visuales relacionados con distribución de elementos |
+| **E8 – Monitoreo de repartidores** | El usuario puede visualizar el estado operativo de los repartidores | Se verificaron estados, ubicación y actividad de repartidores | Los usuarios completaron la tarea sin asistencia | ✅ Cumplimiento general de eficacia y satisfacción | La información operativa fue interpretada correctamente y permitió seguimiento adecuado de actividades |
+| **E9 – Métricas e historial** | El usuario interpreta correctamente métricas y estadísticas del sistema | Los usuarios accedieron a dashboards y reportes históricos | La mayoría comprendió correctamente los indicadores presentados | ✅ Más del 80% de usuarios interpretaron correctamente la información | Se destacó la claridad general del dashboard. Algunos usuarios sugirieron mejorar la organización visual de ciertos gráficos |
+| **E10 – Autenticación y control de acceso** | El usuario accede al sistema de manera sencilla y segura | Se realizaron procesos de inicio de sesión y validación de acceso | No se presentaron errores relevantes en autenticación | ✅ Criterios mínimos de usabilidad cumplidos | El flujo fue considerado claro e intuitivo. Los usuarios identificaron fácilmente los campos y acciones requeridas |
 
 ---
 

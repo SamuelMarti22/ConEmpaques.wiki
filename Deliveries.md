@@ -2966,6 +2966,7 @@ R: Sí, pero solo para sincronización inicial. El mapa funciona con GPS local.
 ## Despliegue de la Aplicación
 <details>
 <summary> Ver contenido </summary>
+
 </details>
 
 </details>

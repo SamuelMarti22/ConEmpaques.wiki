@@ -2818,8 +2818,11 @@ Todo se actualiza al momento.
 
 ---
 
-🎥 Video: Ejecución del repartidor  
-*https://youtu.be*
+🎥 Video: Ejecución del repartidor en dispositivo movil
+*https://drive.google.com/file/d/1p2Fi1-vLjyyO4pyiZWxYPo7htbLTirbM/view?usp=drive_link*
+
+🎥 Video: Ejecución del repartidor en dispositivo de escritorio
+*https://drive.google.com/file/d/1p2Fi1-vLjyyO4pyiZWxYPo7htbLTirbM/view?usp=drive_link*
 
 ---
 

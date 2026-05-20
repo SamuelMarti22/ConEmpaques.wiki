@@ -2969,7 +2969,23 @@ R: Sí, pero solo para sincronización inicial. El mapa funciona con GPS local.
 ## Despliegue de la Aplicación
 <details>
 <summary> Ver contenido </summary>
+Una vez finalizado el desarrollo de las funcionalidades principales de la aplicación, se inició el proceso de despliegue con el objetivo de garantizar portabilidad, escalabilidad y facilidad de mantenimiento del sistema. Para ello, se tomó la decisión de utilizar contenedores Docker como tecnología principal de despliegue.
 
+En primera instancia, se diseñó y configuró un archivo Dockerfile independiente para cada uno de los servicios de la arquitectura: el frontend, el backend y el microservicio encargado del sistema de routing. Esto permitió encapsular las dependencias y configuraciones específicas de cada componente, asegurando un entorno de ejecución consistente.
+
+Posteriormente, se modificó el archivo docker-compose.yml con el fin de integrar las nuevas imágenes Docker que serían generadas para cada servicio como las bases de datos de mysql y mongodb. Gracias a esta configuración, fue posible orquestar toda la aplicación desde un único punto, facilitando tanto el despliegue como las pruebas locales y remotas.
+
+Con la estructura de contenedores establecida, se creó un repositorio en Docker Hub para almacenar y distribuir las imágenes generadas del proyecto. A continuación, se implementó un flujo de integración y despliegue continuo mediante GitHub Actions. Para ello, se configuraron workflows y secrets en GitHub, permitiendo automatizar el proceso de construcción, actualización y publicación de imágenes cada vez que se realizaban cambios en el repositorio principal.
+
+Después de configurar el pipeline de automatización, se realizaron múltiples pruebas para verificar el correcto funcionamiento del proceso completo de integración continua. Durante esta etapa se identificaron diversos errores relacionados con dependencias, configuración de contenedores y manejo de variables de entorno. Cada uno de estos inconvenientes fue analizado y corregido progresivamente hasta lograr una ejecución estable.
+
+En cuanto a la infraestructura de despliegue, inicialmente se creó y configuró una instancia virtual en Google Cloud Platform (GCP). Sin embargo, tras ejecutar diferentes pruebas de rendimiento, se concluyó que la aplicación requería una mayor capacidad de procesamiento y memoria de la que ofrecían las instancias disponibles para el proyecto, lo que ocasionaba problemas de desempeño.
+
+Debido a esto, se decidió migrar las pruebas de despliegue hacia Amazon Web Services (AWS), donde la aplicación presentó un comportamiento considerablemente más estable y eficiente. No obstante, durante esta etapa surgieron múltiples dificultades relacionadas principalmente con la gestión de variables de entorno y la comunicación entre servicios.
+
+Finalmente, mediante ajustes en la configuración del archivo docker-compose, el uso adecuado de secrets en GitHub y la corrección de parámetros de despliegue, se logró estabilizar completamente la aplicación. Tras realizar las verificaciones correspondientes, se comprobó que todos los servicios funcionaban correctamente y que el pipeline automatizado respondía de manera satisfactoria ante nuevas actualizaciones del proyecto.
+
+El proceso representó un reto técnico importante para el equipo, ya que implicó resolver problemas de infraestructura, automatización y configuración distribuida. Sin embargo, el resultado final permitió obtener un despliegue funcional, automatizado y preparado para futuras escalas y mejoras del sistema.
 </details>
 
 </details>

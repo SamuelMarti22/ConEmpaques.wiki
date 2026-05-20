@@ -2686,6 +2686,11 @@ Ve al módulo de **Repartidores** y crea cada uno con:
 
 ---
 
+🎥 Video: Registro repartidores  
+*https://drive.google.com/file/d/1qQwYMW2vfHYTmTBgXkLb52P8B5ebZ9hY/view?usp=sharing*
+
+---
+
 ## 2️⃣ Crear puntos de entrega para hoy
 
 Ahora ve a **Planeación de Rutas** y selecciona la fecha en que harás las entregas (probablemente hoy).
@@ -2711,7 +2716,7 @@ El sistema guarda estos puntos **por fecha**. Esto significa:
 ---
 
 🎥 Video: Preparación de la operación  
-*https://youtu.be*
+*https://drive.google.com/file/d/1WGpGc7t0G_q_vSW8SPb58-9aclZhja25/view?usp=sharing*
 
 ---
 
@@ -2741,7 +2746,7 @@ Cuando la ruta ya quedó creada, la vas a ver en la sección de **Rutas asignada
 ---
 
 🎥 Video: Generación de rutas  
-*https://youtu.be*
+*https://drive.google.com/file/d/1u2bAlT2sRJarJfk-BhEC-IEXO5ROLmqP/view?usp=sharing*
 
 ---
 
@@ -2775,7 +2780,7 @@ Aquí es donde ves toda la operación en un vistazo:
 ---
 
 🎥 Video: Supervisión en el mapa  
-*https://youtu.be*
+*https://drive.google.com/file/d/1XLY1zu_npPfbRch-wcL_J1f4B2_LjgWD/view?usp=sharing*
 
 ---
 
@@ -2834,6 +2839,11 @@ Si algo se queda estancado, puedes revisarlo con el repartidor.
 
 ---
 
+🎥 Video: Seguimiento en tiempo real logístico  
+*https://drive.google.com/file/d/1XLY1zu_npPfbRch-wcL_J1f4B2_LjgWD/view?usp=sharing*
+
+---
+
 ### 📦 Como cliente:
 
 El cliente **no necesita cuenta de usuario**. Simplemente:
@@ -2857,8 +2867,8 @@ Todo público y sin autenticación. El cliente solo necesita el código que le d
 
 ---
 
-🎥 Video: Seguimiento en tiempo real  
-*https://youtu.be*
+🎥 Video: Seguimiento en tiempo real cliente  
+*https://drive.google.com/file/d/1uIZddiNnJ_p54Gpbgvdq1MO9GsCAZAwj/view?usp=sharing*
 
 ---
 
@@ -2892,7 +2902,7 @@ Aquí **no estás operando, estás analizando**:
 ---
 
 🎥 Video: Análisis con Dashboard  
-*https://youtu.be*
+*https://drive.google.com/file/d/1FJo2VEtlWRfmYnUrZn_ztwieDC_K9Ss0/view?usp=sharing*
 
 ---
 

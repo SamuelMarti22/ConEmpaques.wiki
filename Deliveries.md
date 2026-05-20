@@ -2672,7 +2672,6 @@ El flujo es lineal y predecible: planificas → ejecutas → monitoreas → anal
 
 Ve al módulo de **Repartidores** y crea cada uno con:
 - **Nombre** e identificación
-- **Tipo de vehículo** (Moto, Carro, Bicicleta, etc.)
 - **Capacidad de carga** (en kg)
 - **Horario de operación** (si es relevante)
 - **Estado: Disponible** o No disponible

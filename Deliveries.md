@@ -2642,324 +2642,539 @@ Los ajustes identificados corresponden a oportunidades de mejora incremental, lo
 
 # 🚚 Con Empaques
 
-## 📌 Introducción
+# 📌 Introducción
 
-Este sistema te permite gestionar la operación logística completa: desde la planificación de entregas hasta el monitoreo en tiempo real. Está diseñado para tres roles principales:
+Con Empaques es una plataforma de gestión logística que permite planificar, ejecutar y supervisar operaciones de entrega en tiempo real.
 
-- **Logístico**: Planifica, genera rutas y supervisa la operación
-- **Repartidor**: Ejecuta las entregas usando la app móvil
-- **Cliente**: Consulta el estado de su pedido sin necesidad de registro
+El sistema está diseñado para cubrir todo el flujo operativo:
+📦 planificación → 🛣️ generación de rutas → 🚴 ejecución → 🗺️ monitoreo → 📊 análisis.
 
-El flujo es lineal y predecible: planificas → ejecutas → monitoreas → analizas.
+La plataforma cuenta con tres roles principales:
 
----
+- 👨‍💼 **Logístico:** Planifica pedidos, genera rutas y supervisa la operación.
+- 🚴 **Repartidor:** Ejecuta las entregas usando la aplicación móvil o web.
+- 📦 **Cliente:** Consulta el estado y seguimiento de su pedido sin necesidad de registro.
 
-## 🎯 Antes de empezar: conceptos clave
+A continuación encontrarás manuales separados para cada rol del sistema.
 
-- **Fecha de reparto**: Toda operación está ligada a una fecha. Los puntos se guardan por fecha específica en el navegador.
-- **Puntos de entrega**: Son los pedidos con dirección, cliente y peso. Se crean antes de generar rutas.
-- **Repartidores disponibles**: Solo participan en la generación de rutas si están marcados como disponibles y no cuentan con una ruta asignada en ese momento.
-- **Estados de entrega**: Las entregas pasan por estados específicos que se actualizan en tiempo real.
-- **Datos en tiempo real**: El mapa se actualiza automáticamente cuando hay cambios via WebSocket.
+## Manual del Logístico
+<details>
+<summary> Ver contenido </summary>
 
----
+# 🚚 Con Empaques — Manual del Logístico
 
-# ⚡ Flujo completo en 7 pasos
+# 📌 Introducción
 
-## 1️⃣ Registrar repartidores
+Este manual está diseñado para el rol logístico dentro de Con Empaques.  
+Desde aquí vas a encargarte de toda la operación de distribución: crear pedidos, organizar repartidores, generar rutas, supervisar entregas y revisar resultados.
 
-**¿Por qué primero?** Porque sin repartidores no hay rutas que generar.
+El flujo normal del sistema es:
 
-Ve al módulo de **Repartidores** y crea cada uno con:
-- **Nombre** e identificación
-- **Capacidad de carga** (en kg)
-- **Horario de operación** (si es relevante)
-- **Estado: Disponible** o No disponible
-
-⚠️ **Importante**: 
-- Solo los repartidores marcados como "Disponible" aparecen en la generación de rutas
-- Si un repartidor ya tiene ruta activa (estado: EN_PROCESO), se excluye automáticamente de nuevas asignaciones
-- Puedes modificar la disponibilidad en cualquier momento antes de generar rutas
-
-💡 Mantener este dato actualizado es crítico para la eficiencia del sistema.
+📦 Planificas → 🚴 asignas → 🛣️ generas rutas → 🗺️ supervisas → 📊 analizas
 
 ---
 
-🎥 Video: Registro repartidores  
-*https://drive.google.com/file/d/1qQwYMW2vfHYTmTBgXkLb52P8B5ebZ9hY/view?usp=sharing*
+# 🎯 Antes de empezar
+
+## 📅 Fecha de reparto
+
+Toda la operación funciona por fecha.
+
+Cada pedido y ruta queda asociado a un día específico, por lo que:
+- los pedidos de hoy no se mezclan con los de mañana
+- puedes cambiar entre fechas sin perder información
+- el sistema carga automáticamente los datos de la fecha seleccionada
 
 ---
 
-## 2️⃣ Crear puntos de entrega para hoy
+## 🚴 Repartidores disponibles
 
-Ahora ve a **Planeación de Rutas** y selecciona la fecha en que harás las entregas (probablemente hoy).
+Solo participan en la generación de rutas los repartidores que:
 
-En la sección de **Puntos de Entrega**, llena el formulario con:
+✅ estén disponibles  
+✅ estén dentro de horario  
+✅ no tengan una ruta activa asignada  
 
-- **Cliente**: Nombre o razón social (obligatorio)
-- **Contacto**: Teléfono del cliente (obligatorio)
-- **Dirección**: Tan específica como sea posible (obligatorio)
-- **Código de seguimiento**: Para que el cliente consulte su pedido (se crea de forma automática)
-- **Peso del producto**: En kg (obligatorio)
-- **Descripción**: Qué se entrega (obligatorio)
+---
 
-Cuando escribas la dirección, el sistema la ubica en el mapa.
+## ⚡ Datos en tiempo real
 
-💡 **Cuidado con las direcciones**: Si están mal escritas o son muy vagas, el sistema las ubicará incorrectamente. Vale la pena revisarlas antes de generar rutas.
+El sistema actualiza automáticamente:
+- ubicación de repartidores
+- estados de pedidos
+- avance de rutas
+- entregas completadas
 
-El sistema guarda estos puntos **por fecha**. Esto significa:
-- Los puntos de hoy están separados de los de mañana
-- Puedes cambiar de fecha y no "perderás" lo que habías creado
-- Cuando recargues la página, los puntos de la fecha seleccionada se cargan automáticamente
+No necesitas recargar la página.
+
+---
+
+# 1️⃣ Registrar repartidores
+
+Dirígete al módulo **Repartidores**.
+
+Desde ahí puedes:
+- crear repartidores
+- modificar información
+- cambiar disponibilidad
+- revisar capacidad de carga
+
+Cuando abras el formulario, llena:
+- nombre
+- identificación
+- tipo de vehículo
+- capacidad de carga
+- disponibilidad
+
+⚠️ Importante:
+
+- si un repartidor ya tiene una ruta activa, el sistema lo excluye automáticamente
+- solo repartidores disponibles participan en la generación de rutas
+
+💡 Mantener esta información actualizada es clave para evitar errores operativos.
+
+---
+
+🎥 Video: Registro de repartidores  
+https://drive.google.com/file/d/1qQwYMW2vfHYTmTBgXkLb52P8B5ebZ9hY/view?usp=sharing
+
+---
+
+# 2️⃣ Crear puntos de entrega
+
+Ahora ve a **Planeación de Rutas**.
+
+Primero selecciona la fecha de reparto.
+
+Después empieza a registrar pedidos llenando:
+- cliente
+- contacto
+- dirección
+- peso
+- descripción
+
+El sistema genera automáticamente el código de seguimiento.
+
+Mientras escribes la dirección:
+- el sistema intenta ubicarla automáticamente en el mapa
+- y transforma la dirección en coordenadas válidas
+
+💡 Entre más específica sea la dirección, mejor será la precisión de las rutas.
+
+⚠️ Direcciones mal escritas pueden afectar la optimización.
 
 ---
 
 🎥 Video: Preparación de la operación  
-*https://drive.google.com/file/d/1WGpGc7t0G_q_vSW8SPb58-9aclZhja25/view?usp=sharing*
+https://drive.google.com/file/d/1WGpGc7t0G_q_vSW8SPb58-9aclZhja25/view?usp=sharing
 
 ---
 
-## 3️⃣ Generar rutas (el corazón del sistema)
+# 3️⃣ Generar rutas automáticamente
 
-Una vez tengas repartidores disponibles y puntos de entrega listos, ve a **Generar Rutas**.
+Cuando ya tengas:
+- pedidos registrados
+- y repartidores disponibles
 
-En ese momento el sistema hace todo automáticamente:
+dirígete a **Generar Rutas**.
 
-1. ✅ Analiza todos los puntos de entrega
-2. ✅ Considera la capacidad de cada repartidor
-3. ✅ **Optimiza los recorridos**
-4. ✅ Distribuye los pedidos de forma eficiente
-5. ✅ Define el **orden de entrega** para cada repartidor
+El sistema automáticamente:
 
-El resultado: **rutas listas para ejecutar**, sin intervención manual.
+✅ analiza pedidos  
+✅ revisa capacidades  
+✅ balancea carga  
+✅ optimiza recorridos  
+✅ asigna repartidores  
 
-Cuando la ruta ya quedó creada, la vas a ver en la sección de **Rutas asignadas**. Ahí puedes revisar las rutas del día que seleccionaste y elegir una en particular para verla sola en el mapa.
+Estados posibles:
 
-**Estados de la ruta después de generar:**
-- 🟡 **PENDIENTE**: Ruta creada, esperando inicio
-- 🟢 **EN_PROCESO**: Repartidor está en la ruta
-- ✅ **ENTREGADA**: Todos los puntos fueron entregados
+🟡 PENDIENTE  
+🟢 EN_PROCESO  
+✅ ENTREGADA  
 
-💡 Si algo cambia (un repartidor se queda sin disponibilidad, hay nuevos pedidos), simplemente genera rutas nuevamente. El sistema recalcula.
+💡 Si cambian pedidos o disponibilidad, puedes generar rutas nuevamente y el sistema recalcula automáticamente.
 
 ---
 
 🎥 Video: Generación de rutas  
-*https://drive.google.com/file/d/1u2bAlT2sRJarJfk-BhEC-IEXO5ROLmqP/view?usp=sharing*
+https://drive.google.com/file/d/1u2bAlT2sRJarJfk-BhEC-IEXO5ROLmqP/view?usp=sharing
 
 ---
 
-## 4️⃣ Supervisar en el mapa (tu vista principal)
+# 4️⃣ Supervisar la operación en el mapa
 
-Después de generar rutas, ve a **Mapa de Rutas**.
+Después de generar rutas, entra a **Mapa de Rutas**.
 
-Aquí es donde ves toda la operación en un vistazo:
+Aquí puedes ver:
 
-**En el mapa verás:**
-- 🔵 **Puntos de entrega** (cada uno con su estado visual)
-- 📍 **Rutas trazadas** (líneas entre puntos optimizadas)
-- 🚴 **Repartidores** (su posición actual en tiempo real)
-- 🚩 **Destinos** (siguiente punto del repartidor)
+🔵 puntos de entrega  
+📍 rutas trazadas  
+🚴 repartidores activos  
+🚩 siguiente destino  
 
-**Estados de cada punto de entrega:**
-- ⚪ **EN_BODEGA**: En bodega, pendiente de salida
-- 🟡 **PENDIENTE**: Listo para entregar
-- 🟠 **EN_ENTREGA**: Repartidor en camino al punto
-- 🟢 **EN_CAMINO**: En la ruta general (similar a EN_ENTREGA)
-- ✅ **ENTREGADO**: Completado exitosamente
-- 🔴 **FALLIDO**: Hubo un problema (cliente no estaba, dirección incorrecta, etc.)
+Estados visuales:
 
-**Cómo usar esta vista:**
-- Puedes mover el mapa y acercarlo o alejarlo
-- Si haces clic en un punto, ves sus datos
-- Si eliges una ruta o un repartidor, el mapa se enfoca solo en ese recorrido
+⚪ EN_BODEGA  
+🟡 PENDIENTE  
+🟠 EN_ENTREGA  
+🟢 EN_CAMINO  
+✅ ENTREGADO  
+🔴 FALLIDO  
 
-💡 Usa esta pantalla para revisar cómo va el día. Si una ruta no avanza, conviene revisar con el repartidor.
+Puedes:
+- mover el mapa
+- hacer zoom
+- seleccionar rutas
+- enfocarte en un repartidor específico
+
+💡 Esta es la pantalla principal de monitoreo operativo.
 
 ---
 
 🎥 Video: Supervisión en el mapa  
-*https://drive.google.com/file/d/1XLY1zu_npPfbRch-wcL_J1f4B2_LjgWD/view?usp=sharing*
+https://drive.google.com/file/d/1XLY1zu_npPfbRch-wcL_J1f4B2_LjgWD/view?usp=sharing
 
 ---
 
-## 5️⃣ Ejecución: el repartidor usa la app móvil
+# 5️⃣ Seguimiento en tiempo real
 
-El repartidor abre su app (en el teléfono) y ve la **lista de entregas ordenadas** de ese día.
+Mientras los repartidores trabajan, puedes monitorear:
 
-No tiene que pensar: simplemente sigue el orden que el sistema le propone.
+🚗 movimiento de repartidores  
+📊 cambios de estado  
+📈 progreso de rutas  
+⏱️ avance operativo  
 
-### Cuando llega a un punto:
+Todo se actualiza automáticamente.
 
-1. Selecciona el pedido en su lista
-2. El sistema le muestra la dirección exacta y contacto del cliente
-3. Confirma llegada → el punto cambia a **EN_ENTREGA**
-4. Marca el resultado:
-   - ✅ **ENTREGADO**: Se completó la entrega
-   - ❌ **FALLIDO**: Hubo un problema (especifica el motivo)
-
-### Opciones al marcar FALLIDO:
-- Cliente no estaba
-- Dirección incorrecta
-- Pedido dañado
-- Cliente rechazó
-- Otro (especificar)
-
-**En ese exacto momento:**
-- ✅ El estado se actualiza en el sistema
-- 📍 El logístico lo ve cambiar en el mapa al instante
-- 📱 El cliente ve el cambio en su seguimiento
-- 🔔 El cliente recibe una notificación de actualización
-
-Todo se actualiza al momento.
-
-💡 El repartidor no necesita reportar por WhatsApp, SMS o llamada. Todo queda registrado en la app.
+💡 Si una ruta deja de avanzar durante mucho tiempo, probablemente existe un problema operativo.
 
 ---
 
-🎥 Video: Ejecución del repartidor en dispositivo movil
-*https://drive.google.com/file/d/1p2Fi1-vLjyyO4pyiZWxYPo7htbLTirbM/view?usp=drive_link*
-
-🎥 Video: Ejecución del repartidor en dispositivo de escritorio
-*https://drive.google.com/file/d/1p2Fi1-vLjyyO4pyiZWxYPo7htbLTirbM/view?usp=drive_link*
+🎥 Video: Seguimiento logístico  
+https://drive.google.com/file/d/1XLY1zu_npPfbRch-wcL_J1f4B2_LjgWD/view?usp=sharing
 
 ---
 
-## 6️⃣ Seguimiento en tiempo real: cliente y logístico
+# 6️⃣ Dashboard e historial
 
-### 👨‍💼 Como logístico:
+Cuando termina la operación puedes revisar:
 
-Te quedas en la vista de entregas viendo cómo se ejecuta el día. Desde ahí puedes revisar las rutas creadas para esa fecha y enfocarte en una sola si lo necesitas.
+📊 pedidos entregados  
+✅ porcentaje de éxito  
+⏱️ tiempos promedio  
+🚴 desempeño por repartidor  
+📉 entregas fallidas  
 
-Vas viendo:
-- 🚗 Movimiento de repartidores
-- 📊 Cambios de estado
-- 📈 Progreso general de la operación
-- ⏱️ Tiempo estimado y avance real
-
-Si algo se queda estancado, puedes revisarlo con el repartidor.
-
----
-
-🎥 Video: Seguimiento en tiempo real logístico  
-*https://drive.google.com/file/d/1XLY1zu_npPfbRch-wcL_J1f4B2_LjgWD/view?usp=sharing*
+También puedes:
+- filtrar por fechas
+- revisar rutas anteriores
+- comparar repartidores
+- analizar fallos frecuentes
 
 ---
 
-### 📦 Como cliente:
-
-El cliente **no necesita cuenta de usuario**. Simplemente:
-
-1. Va a la sección **Seguimiento**
-2. Escribe el **código de seguimiento** del pedido
-3. Ve en tiempo real:
-   - 📍 Estado actual (En bodega / Pendiente / En entrega / Entregado / Fallido)
-   - 🗺️ Ubicación aproximada del repartidor (sin revelar datos sensibles)
-   - ⏰ Hora estimada de entrega
-   - 🔔 Cambios en tiempo real
-
-Todo público y sin autenticación. El cliente solo necesita el código que le diste.
-
-**Estados que ve el cliente:**
-- **En bodega**: Su pedido está siendo preparado
-- **Pendiente**: En la ruta del repartidor, listo para entregar hoy
-- **En camino**: El repartidor está en su zona
-- **Entregado**: ✅ Pedido recibido
-- **Fallido**: ⚠️ No se pudo entregar (verá el motivo)
+🎥 Video: Dashboard e historial  
+https://drive.google.com/file/d/1FJo2VEtlWRfmYnUrZn_ztwieDC_K9Ss0/view?usp=sharing
 
 ---
 
-🎥 Video: Seguimiento en tiempo real cliente  
-*https://drive.google.com/file/d/1uIZddiNnJ_p54Gpbgvdq1MO9GsCAZAwj/view?usp=sharing*
+# 🔗 Tips importantes
+
+## ✅ Antes de generar rutas
+
+- revisa direcciones cuidadosamente
+- confirma disponibilidad
+- verifica capacidades reales
 
 ---
 
-## 7️⃣ Análisis posterior: dashboard e historial
+## ✅ Durante la operación
 
-Cuando la operación del día termina, ve a **Historial de Rutas** o **Dashboard**.
-
-Aquí **no estás operando, estás analizando**:
-
-**Verás:**
-- 📊 Total de pedidos planeados vs entregados
-- ✅ Tasa de éxito de entregas
-- ⏱️ Tiempo promedio de entrega
-- 🚴 Desempeño por repartidor
-- 🛣️ Rutas completadas
-- 📉 Puntos fallidos (con motivos)
-
-**Puedes:**
-- Filtrar por rango de fechas
-- Comparar desempeño entre repartidores
-- Revisar entregas fallidas y sus motivos
-- Exportar reportes
-- Identificar patrones
-
-💡 Usa esto para identificar mejoras:
-- ¿Dónde está el cuello de botella?
-- ¿Qué repartidor es más eficiente?
-- ¿Qué horarios tienen más entregas?
-- ¿Qué zonas tienen más problemas?
+- usa el mapa como pantalla principal
+- monitorea rutas detenidas
+- revisa fallos rápidamente
 
 ---
 
-🎥 Video: Análisis con Dashboard  
-*https://drive.google.com/file/d/1FJo2VEtlWRfmYnUrZn_ztwieDC_K9Ss0/view?usp=sharing*
+## ✅ Después de la operación
+
+- analiza métricas
+- identifica patrones
+- revisa zonas problemáticas
+
+</details>
+
+## Manual del Repartidor
+<details>
+<summary> Ver contenido </summary>
+
+# 🚴 Con Empaques — Manual del Repartidor
+
+# 📌 Introducción
+
+Este manual está diseñado para el repartidor.
+
+La aplicación te ayuda a:
+- visualizar tus entregas
+- seguir una ruta optimizada
+- actualizar pedidos en tiempo real
+- reportar novedades durante la entrega
+
+La idea es que simplemente sigas el orden que el sistema propone.
 
 ---
 
-## ⚙️ Notas técnicas importantes
+# 🎯 Antes de empezar
 
-- **Almacenamiento local**: Los puntos que creas se guardan por fecha en tu navegador. Así no se mezclan con los de otros días.
-- **Seguimiento público**: El cliente solo necesita el código de seguimiento para consultar su pedido.
-- **Rutas guardadas**: Cuando una ruta ya fue creada, la puedes consultar luego en **Rutas asignadas** usando el día correspondiente.
+## 📱 ¿Qué verás al ingresar?
 
----
+Cuando abras la aplicación:
+- verás tu ruta asignada
+- los pedidos organizados en orden
+- el siguiente punto recomendado
 
-## 🔗 Tips finales para máxima eficiencia
-
-✅ **Antes de generar rutas:**
-- Revisa bien las direcciones (geocodificación exacta es crítica)
-- Confirma que los repartidores estén marcados como disponibles
-- Verifica que la capacidad de carga sea realista
-- Prueba con una pequeña cantidad primero si es primera vez
-
-✅ **Durante la operación:**
-- Usa el mapa como tu vista principal
-- Crea alertas mentales si un repartidor está más de 10 min sin moverse
-- Mantén tu teléfono a mano para recibir actualizaciones
-- Si un cliente llama, dale el código de seguimiento para que vea el estado en vivo
-
-✅ **Después de cada día:**
-- Revisa el dashboard para identificar problemas
-- Detecta patrones (horarios lentos, repartidores menos eficientes, zonas problemáticas)
-- Ajusta la planificación para el próximo día
-- Documenta entregas fallidas para seguimiento
-
-✅ **Mantenimiento:**
-- Actualiza regularmente disponibilidad de repartidores
-- Verifica capacidades de vehículos
-- Revisa zonas problemáticas periódicamente
-- Mantén códigos de seguimiento únicos y fáciles
+La aplicación se actualiza automáticamente mientras trabajas.
 
 ---
 
-## ❓ Preguntas frecuentes
+# 1️⃣ Revisar la secuencia de entregas
 
-**P: ¿Qué pasa si un repartidor no está disponible?**  
-R: No aparecerá en la generación de rutas. Marca como disponible antes de generar.
+Cuando ingreses a la app verás la lista de pedidos del día.
 
-**P: ¿Puedo cambiar la fecha de una ruta después de crearla?**  
-R: No. Debes eliminarla y crear una nueva con la fecha correcta.
+Cada pedido muestra:
+- cliente
+- dirección
+- estado
+- posición dentro de la ruta
 
-**P: ¿Qué pasa si falla una entrega?**  
-R: Se marca como FALLIDO con motivo. El cliente lo verá y puedes reintentar después.
+💡 El orden ya fue optimizado automáticamente por el sistema.
 
-**P: ¿Cuánto tiempo conserva el sistema los datos?**  
-R: 30 días. Después se eliminan automáticamente para liberar espacio.
+No necesitas reorganizar manualmente las entregas.
 
-**P: ¿Necesito internet para usar la app del repartidor?**  
-R: Sí, pero solo para sincronización inicial. El mapa funciona con GPS local.
+---
+
+🎥 Video: Ejecución del repartidor en móvil  
+https://drive.google.com/file/d/1p2Fi1-vLjyyO4pyiZWxYPo7htbLTirbM/view?usp=drive_link
+
+---
+
+# 2️⃣ Visualizar la ruta en el mapa
+
+Desde la aplicación puedes abrir el mapa de tu ruta.
+
+Ahí verás:
+
+📍 puntos de entrega  
+🛣️ recorrido completo  
+🚩 siguiente destino  
+
+Puedes:
+- acercar el mapa
+- moverlo
+- revisar puntos específicos
+
+💡 El mapa está pensado para acompañarte durante toda la jornada.
+
+---
+
+🎥 Video: Ruta optimizada en móvil  
+https://drive.google.com/file/d/1p2Fi1-vLjyyO4pyiZWxYPo7htbLTirbM/view?usp=drive_link
+
+---
+
+# 3️⃣ Marcar pedidos como entregados
+
+Cuando llegues a un punto:
+- selecciona el pedido
+- revisa la información
+- confirma el resultado
+
+Opciones disponibles:
+
+✅ ENTREGADO  
+❌ FALLIDO  
+
+Si falla la entrega, puedes indicar motivos como:
+- cliente ausente
+- dirección incorrecta
+- pedido rechazado
+- pedido dañado
+
+Cuando actualizas el pedido:
+
+📍 cambia el estado automáticamente  
+📱 el cliente lo ve en tiempo real  
+🗺️ el logístico lo visualiza en el mapa  
+
+💡 No necesitas reportar manualmente por llamadas o mensajes.
+
+---
+
+🎥 Video: Actualización de entregas  
+https://drive.google.com/file/d/1p2Fi1-vLjyyO4pyiZWxYPo7htbLTirbM/view?usp=drive_link
+
+---
+
+# ⚡ Datos en tiempo real
+
+Mientras utilizas la aplicación:
+- tu ubicación se actualiza automáticamente
+- el avance de la ruta se sincroniza
+- los cambios llegan inmediatamente al sistema
+
+---
+
+# 🔗 Recomendaciones importantes
+
+## ✅ Durante la ruta
+
+- sigue el orden sugerido
+- revisa direcciones antes de salir
+- mantén internet activo
+- reporta novedades inmediatamente
+
+---
+
+## ✅ Si una entrega falla
+
+- selecciona el motivo correcto
+- agrega observaciones si es necesario
+- continúa con el siguiente punto
+
+---
+
+# ❓ Preguntas frecuentes
+
+## ¿Puedo cambiar el orden de las entregas?
+
+El sistema recomienda un orden optimizado.  
+Lo ideal es seguirlo para evitar retrasos.
+
+---
+
+## ¿Qué pasa si pierdo internet?
+
+La sincronización puede retrasarse hasta recuperar conexión.
+
+---
+
+## ¿Qué hago si no encuentro la dirección?
+
+Marca la entrega como FALLIDA e indica el motivo correspondiente.
+
+</details>
+
+## Manual del Cliente
+<details>
+
+<summary> Ver contenido </summary>
+
+# 📦 Con Empaques — Manual del Cliente
+
+# 📌 Introducción
+
+Este manual está diseñado para clientes que desean hacer seguimiento a sus pedidos.
+
+No necesitas:
+- crear cuenta
+- iniciar sesión
+- descargar aplicaciones adicionales
+
+Solo necesitas el código de seguimiento.
+
+---
+
+# 🎯 Cómo funciona el seguimiento
+
+Cada pedido tiene un código único.
+
+Con ese código puedes:
+- consultar el estado actual
+- visualizar el avance de la entrega
+- revisar ubicación aproximada
+- recibir actualizaciones en tiempo real
+
+---
+
+# 1️⃣ Consultar un pedido
+
+Dirígete a la sección **Seguimiento**.
+
+Ahí encontrarás un campo para ingresar el código.
+
+Escribe el código recibido y presiona consultar.
+
+Si el código es válido, podrás ver:
+- estado del pedido
+- avance de la entrega
+- ubicación aproximada
+- información actualizada en tiempo real
+
+⚠️ Si el código no existe, el sistema mostrará un mensaje de error.
+
+---
+
+🎥 Video: Seguimiento del cliente  
+https://drive.google.com/file/d/1uIZddiNnJ_p54Gpbgvdq1MO9GsCAZAwj/view?usp=sharing
+
+---
+
+# 2️⃣ Estados del pedido
+
+Los pedidos pueden pasar por distintos estados:
+
+⚪ EN_BODEGA → pedido preparado  
+🟡 PENDIENTE → listo para salir  
+🟢 EN_CAMINO → repartidor en ruta  
+✅ ENTREGADO → entrega completada  
+🔴 FALLIDO → ocurrió un problema  
+
+Si la entrega falla, también podrás ver el motivo reportado.
+
+---
+
+# 3️⃣ Seguimiento en tiempo real
+
+Mientras el repartidor avanza:
+- el estado cambia automáticamente
+- la información se actualiza sola
+- puedes revisar el progreso sin recargar la página
+
+💡 El sistema muestra una ubicación aproximada del pedido sin exponer datos sensibles del repartidor.
+
+---
+
+# 🔗 Recomendaciones importantes
+
+## ✅ Para hacer seguimiento correctamente
+
+- usa el código completo
+- revisa actualizaciones periódicamente
+- mantén abierta la vista de seguimiento
+
+---
+
+# ❓ Preguntas frecuentes
+
+## ¿Necesito crear cuenta?
+
+No. Solo necesitas el código de seguimiento.
+
+---
+
+## ¿Puedo ver la ubicación exacta del repartidor?
+
+No. El sistema muestra únicamente una ubicación aproximada.
+
+---
+
+## ¿Qué significa FALLIDO?
+
+Indica que ocurrió un problema durante la entrega.  
+El sistema mostrará el motivo reportado.
+
+</details>
 
 </details>
 

@@ -3176,19 +3176,19 @@ El sistema mostrará el motivo reportado.
 
 </details>
 
-# 📚 Manuales y presentaciones
+# Manuales y presentaciones
 
 Además de esta documentación, también puedes consultar las presentaciones visuales del sistema realizadas en Canva:
 
-- 👨‍💼 Manual del Logístico 
+- Manual del Logístico: 
 
 [LINK_PRESENTACION_LOGISTICO](https://www.canva.com/design/DAHKb6upGJc/0pSyOa2HCEihMNVTYA0D4g/edit)
 
-- 🚴 Manual del Repartidor 
+- Manual del Repartidor:
  
 [LINK_PRESENTACION_REPARTIDOR](https://www.canva.com/design/DAHKbyfGNlQ/qY893LpyPNyuF65ooEsYcQ/edit)
 
-- 📦 Manual del Cliente 
+- Manual del Cliente: 
 
 [LINK_PRESENTACION_CLIENTE](https://www.canva.com/design/DAHKb3UWxd0/NSS-Q6Xb4iYB1tIPmEhjmQ/edit)
 

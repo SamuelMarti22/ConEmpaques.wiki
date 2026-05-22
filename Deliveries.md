@@ -3176,9 +3176,9 @@ El sistema mostrará el motivo reportado.
 
 </details>
 
-# Manuales y presentaciones
+# Presentaciones
 
-Además de esta documentación, también puedes consultar las presentaciones visuales del sistema realizadas en Canva:
+Además de esta documentación, también puedes consultar los manuales por roles en Canva:
 
 - Manual del Logístico: 
 

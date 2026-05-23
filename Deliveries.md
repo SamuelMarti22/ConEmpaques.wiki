@@ -3199,6 +3199,14 @@ Además de esta documentación, también puedes consultar los manuales por roles
 ## Despliegue de la Aplicación
 <details>
 <summary> Ver contenido </summary>
+
+Link de la página: http://32.196.118.8/login
+
+Usuario admin: admin@gmail.com
+Contraseña: 123456789
+
+Código de pedido de ejemplo: PE-4F0AE0FC83
+
 Una vez finalizado el desarrollo de las funcionalidades principales de la aplicación, se inició el proceso de despliegue con el objetivo de garantizar portabilidad, escalabilidad y facilidad de mantenimiento del sistema. Para ello, se tomó la decisión de utilizar contenedores Docker como tecnología principal de despliegue.
 
 En primera instancia, se diseñó y configuró un archivo Dockerfile independiente para cada uno de los servicios de la arquitectura: el frontend, el backend y el microservicio encargado del sistema de routing. Esto permitió encapsular las dependencias y configuraciones específicas de cada componente, asegurando un entorno de ejecución consistente.
